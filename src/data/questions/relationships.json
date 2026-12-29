@@ -1,0 +1,422 @@
+[
+  {
+    "id": "rel-001",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "She says “I’m fine.” What is she?",
+    "answers": [
+      "Fine",
+      "Unavailable until Monday",
+      "Not fine",
+      "Slightly peckish"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The shorter the sentence, the longer the evening."
+  },
+  {
+    "id": "rel-002",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Who controls the thermostat?",
+    "answers": [
+      "The landlord, from a warm office in another city",
+      "The thermostat",
+      "Whoever is cold and holding a grudge",
+      "Science"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "There are two climates in this home, and both of them are wrong."
+  },
+  {
+    "id": "rel-003",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "He says “I’ll do it later.” When is later?",
+    "answers": [
+      "A date unknown to modern science",
+      "After lunch",
+      "In ten minutes",
+      "Tomorrow morning, first thing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The shelf has been leaning against the wall since the previous government."
+  },
+  {
+    "id": "rel-004",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "You bought your partner a vacuum cleaner for your anniversary. Where are you sleeping?",
+    "answers": [
+      "In a hotel suite she booked for two",
+      "In bed, showered with kisses",
+      "On the sofa, beside the vacuum",
+      "In the usual place, with a thank-you card"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It has seven suction levels. The atmosphere has one."
+  },
+  {
+    "id": "rel-005",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "A couple is choosing where to eat. How does the conversation end?",
+    "answers": [
+      "“I don’t mind.” “Me neither.” Toast at 11 p.m.",
+      "She books the first suggestion and everyone’s delighted",
+      "A quick, mutual decision",
+      "A blind vote"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nobody minded. Everybody minded. The restaurant closed."
+  },
+  {
+    "id": "rel-006",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What is the real purpose of decorative cushions?",
+    "answers": [
+      "Lumbar support",
+      "Soundproofing",
+      "Sitting on, which is encouraged at all hours of the day",
+      "To be removed every night by a man who doesn’t understand them"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There are nine. He has asked why once, and will not ask again."
+  },
+  {
+    "id": "rel-007",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "He liked his ex’s holiday photo at 2 a.m. What’s his defence?",
+    "answers": [
+      "“I admire the composition”",
+      "“My thumb slipped”",
+      "“I have no defence, Your Honour”",
+      "“I was reporting it”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His thumb slipped back to August 2019. Remarkable thumb."
+  },
+  {
+    "id": "rel-008",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "How does an argument about a wet towel usually end?",
+    "answers": [
+      "With something he said at a wedding in 2017",
+      "With both of them laughing and buying more towels",
+      "With a mature handshake",
+      "With the towel being hung up"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The towel was only the opening statement. The prosecution had a whole archive."
+  },
+  {
+    "id": "rel-009",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does “We need to talk” do to a man’s body?",
+    "answers": [
+      "Nothing, he loves talking",
+      "Shuts it down like an old laptop",
+      "Fills it with curiosity",
+      "Gently relaxes the shoulders"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He has already confessed to three things that were not on the agenda."
+  },
+  {
+    "id": "rel-010",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "You’ve been together ten years. What counts as a wild Friday night?",
+    "answers": [
+      "Starting a second episode",
+      "Meeting new people",
+      "Dancing until sunrise",
+      "A spontaneous flight to Rome"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "They both fell asleep before the opening credits and described it as “naughty”."
+  },
+  {
+    "id": "rel-011",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "She tells him about a problem at work. What did she want?",
+    "answers": [
+      "A five-point action plan",
+      "For him to listen, and absolutely not solve it",
+      "For him to email her boss from his work account",
+      "The number of a good lawyer"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He was three steps into the solution before he noticed the temperature had dropped."
+  },
+  {
+    "id": "rel-012",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "Who won the argument?",
+    "answers": [
+      "Nobody, they compromised",
+      "The person who was right",
+      "The person with the evidence, the dates and the receipts",
+      "Whoever got to be silent in the most noticeable way"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The cupboards were closed with extraordinary care. Everybody heard."
+  },
+  {
+    "id": "rel-013",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What does “Do I look fat in this?” really ask?",
+    "answers": [
+      "“Could you comment on the stitching at the back?”",
+      "“How much do you value your evening?”",
+      "“Is this the right size?”",
+      "“Do I look fat in this?”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There is one correct answer, and it had to be delivered before she finished the question."
+  },
+  {
+    "id": "rel-014",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "How long does a couple take to choose something to watch?",
+    "answers": [
+      "They agreed on Tuesday, in writing",
+      "Three minutes",
+      "One trailer each, then a fair coin toss",
+      "Until it’s time for bed"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "They watched forty minutes of menus. They gave it four stars."
+  },
+  {
+    "id": "rel-015",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "She says “You never listen to me.” What does he say?",
+    "answers": [
+      "“That’s an interesting point about listening”",
+      "“You’re right, tell me more”",
+      "“Hm?”",
+      "“I’ve written down everything since April”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It wasn’t the worst answer available. It was, however, the funniest exhibit."
+  },
+  {
+    "id": "rel-016",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What happens to his half of the bathroom shelf?",
+    "answers": [
+      "It becomes a corner with a razor in it",
+      "It stays his, as agreed",
+      "It doubles in size every year, like his moisturiser",
+      "He rents it out to a lodger"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He has one razor, one toothbrush and a view of forty-one serums."
+  },
+  {
+    "id": "rel-017",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Whose snoring is worse?",
+    "answers": [
+      "The other person’s",
+      "The neighbour’s, according to an independent study",
+      "Nobody’s, it’s the wind",
+      "Mine, sadly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She has recordings. He says they’ve been edited."
+  },
+  {
+    "id": "rel-018",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What’s the first thing said after “Don’t tell him I told you”?",
+    "answers": [
+      "Something about the weather",
+      "Nothing, she changed her mind",
+      "Everything, in detail, with dates",
+      "A short apology for bringing it up"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He found out within the hour. He’s now not telling anyone that he was told."
+  },
+  {
+    "id": "rel-019",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "He says “It was on sale.” What did he buy?",
+    "answers": [
+      "Three identical shirts for work, in sensible colours",
+      "A thoughtful gift for her mother",
+      "Vegetables",
+      "Something with a battery and no purpose"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It blows leaves. They live on the fourth floor."
+  },
+  {
+    "id": "rel-020",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What does “I’m not angry, I’m disappointed” do?",
+    "answers": [
+      "Ends the matter in a calm and adult way",
+      "Makes him wish she was angry",
+      "Clears the air",
+      "Nothing, he was wearing headphones the entire time"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Anger ends. Disappointment moves in and asks where you keep the mugs."
+  },
+  {
+    "id": "rel-021",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "How does he help with the wedding planning?",
+    "answers": [
+      "He builds a spreadsheet and chairs a weekly meeting",
+      "He negotiates with the caterer in fluent French",
+      "He leads on flowers, and has strong views about peonies",
+      "He says “yes” to one of two identical napkins"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "One was ivory and one was eggshell. He chose the wrong one."
+  },
+  {
+    "id": "rel-022",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "Couples share a single phone charger. What is it called?",
+    "answers": [
+      "A symbol of trust, blessed at the wedding",
+      "The front line",
+      "A cable",
+      "A sensible arrangement"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hers was on nine per cent. His was on eight. Lawyers were on standby."
+  },
+  {
+    "id": "rel-023",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What’s the most frightening message a man can receive from his wife?",
+    "answers": [
+      "“Ok.”",
+      "“I’ve made a list of everything I love about you”",
+      "“Buy bread”",
+      "“Running ten minutes late, start without me”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Two letters and a full stop. He’s read it thirty times and he’s driving home slowly."
+  },
+  {
+    "id": "rel-024",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "He packed the car boot himself. What may nobody do?",
+    "answers": [
+      "Ask how long the journey will take in heavy traffic",
+      "Drive",
+      "Add one more bag",
+      "Compliment him"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It’s not luggage. It’s a sculpture, and it’s finished."
+  },
+  {
+    "id": "rel-025",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does a couple say in the car after leaving a dinner party?",
+    "answers": [
+      "Everything they were holding in since the soup",
+      "Nothing, they’re tired and at peace",
+      "“What lovely people”",
+      "“We should have them over soon, how about this Saturday?”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The door closed. There was one second of silence. Then: “Did you SEE the bathroom?”"
+  },
+  {
+    "id": "rel-026",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What did he hear when she said “My sister might stay for a few days”?",
+    "answers": [
+      "“You’ll have help with the cooking”",
+      "“She’ll be gone by Friday, having paid for dinner”",
+      "“Say goodbye to the sofa until spring”",
+      "“We should buy a bigger house near the sea”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "She arrived with one bag and a lamp. Nobody brings a lamp for a few days."
+  },
+  {
+    "id": "rel-027",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "How do you know a couple has just had a fight at a restaurant?",
+    "answers": [
+      "They ask for the bill before the bread arrives",
+      "They’ve ordered separate starters",
+      "They’re sharing one dessert with two spoons",
+      "They’re being extremely nice to the waiter"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "“This is WONDERFUL, thank you SO much.” The bread is also being thanked. He isn’t."
+  },
+  {
+    "id": "rel-028",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does a husband call it when he looks after his own children?",
+    "answers": [
+      "Parenting",
+      "Babysitting",
+      "Tuesday",
+      "A privilege, though he’d never make a fuss about it"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He’d like it noted that they’re all alive, and that one of them is wearing trousers."
+  },
+  {
+    "id": "rel-029",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What is the true purpose of a joint bank account?",
+    "answers": [
+      "To find out about the other person’s lunches",
+      "Paying the rent together, and on the first of the month",
+      "Saving",
+      "Building a future on a foundation of trust"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“Who is ‘Big Tony’s Rib Shack’, and why eleven times?”"
+  },
+  {
+    "id": "rel-030",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "She corrected his story in front of friends. What was the mistake?",
+    "answers": [
+      "He’d left out the best part, which was about her",
+      "It happened to someone else, in a film they saw",
+      "It never happened",
+      "It was a Wednesday, not a Thursday"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The story was about nearly drowning. We’re still trying to establish the day."
+  }
+]

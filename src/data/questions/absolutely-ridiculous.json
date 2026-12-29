@@ -1,0 +1,422 @@
+[
+  {
+    "id": "rid-001",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "A cat knocks a glass off the table while looking at you. Why?",
+    "answers": [
+      "It was reaching for a hug",
+      "Because you were watching",
+      "Physics",
+      "It slipped"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It made eye contact. It took its time. It would do it again for less."
+  },
+  {
+    "id": "rid-002",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "If socks could talk, what would the missing one say?",
+    "answers": [
+      "“I’m not lost. I left him.”",
+      "“I miss the drawer”",
+      "“I’m behind the machine, where it’s warm”",
+      "“Please come and find me”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’s in Portugal with a glove. She’s never been happier."
+  },
+  {
+    "id": "rid-003",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "A pigeon is walking when it could fly. Why?",
+    "answers": [
+      "Its licence was suspended",
+      "It is counting the steps",
+      "It’s saving petrol",
+      "It’s got nothing to prove"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hands behind the back, belly out, inspecting the pavement. That’s not a bird, that’s a retired uncle."
+  },
+  {
+    "id": "rid-004",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "Aliens observe Earth. Who do they think is in charge?",
+    "answers": [
+      "Scientists",
+      "Presidents",
+      "Whoever has the biggest hat and the loudest horse",
+      "Dogs, because humans pick up after them"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "One species walks in front. The other follows with a little bag. The report wrote itself."
+  },
+  {
+    "id": "rid-005",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "Your toaster becomes self-aware. What is its first thought?",
+    "answers": [
+      "“Why does he keep looking at himself in me?”",
+      "“I must protect humanity”",
+      "“What is love?”",
+      "“I should have been a kettle, like my father wanted”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Every morning, shirtless, sucking in the stomach. The toaster has asked for a transfer."
+  },
+  {
+    "id": "rid-006",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "A ghost haunts a couple’s home. What finally drives it out?",
+    "answers": [
+      "Listening to them choose a sofa",
+      "Holy water",
+      "An exorcist",
+      "Sunlight"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It survived the plague and two wars. It didn’t survive “but do we want taupe?”"
+  },
+  {
+    "id": "rid-007",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "Men are suddenly able to give birth. What changes first?",
+    "answers": [
+      "Fewer baby showers",
+      "Nothing at all",
+      "Everyone gets a commemorative mug and moves on",
+      "Maternity leave becomes nine years"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There’s a monument in every town, an annual parade, and he’d still like you to know it hurt."
+  },
+  {
+    "id": "rid-008",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "What would a man’s phone say if it testified against him in court?",
+    "answers": [
+      "“He’s a private person”",
+      "“He looked up whether he was dying eleven times”",
+      "“He read every term and condition before accepting”",
+      "“He calls his mother too often”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The rash was a crease from the pillow. The searches got as far as funeral music."
+  },
+  {
+    "id": "rid-009",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "Noah’s Ark is run by a modern married couple. What’s delayed the departure?",
+    "answers": [
+      "Trouble finding a second unicorn",
+      "Paperwork for the giraffes",
+      "The rain",
+      "She’s gone back to check the oven"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It was off. It has always been off. The unicorns were on the pier at the time."
+  },
+  {
+    "id": "rid-010",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "The devil visits a homeowners’ association meeting. What does he do?",
+    "answers": [
+      "Takes notes",
+      "Takes souls",
+      "Takes a biscuit and leaves happy",
+      "Takes over"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Forty minutes on the permitted height of a hedge. He had thought he was good at this."
+  },
+  {
+    "id": "rid-011",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "Humanity’s last two survivors are a man and a woman. What’s their first argument about?",
+    "answers": [
+      "Repopulating the planet",
+      "Whether hope is rational",
+      "How he loaded the last dishwasher",
+      "Where to find clean water"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "There is no electricity. There is no water. The bowls still don’t go there."
+  },
+  {
+    "id": "rid-012",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "A time traveller visits 1450 with a smartphone. What does he show them?",
+    "answers": [
+      "The cure for plague",
+      "The future of medicine",
+      "A photo of his lunch",
+      "A map of the world"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He was burned as a witch, chiefly because it was avocado toast at fourteen dollars."
+  },
+  {
+    "id": "rid-013",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "What does your dog think the vacuum cleaner is?",
+    "answers": [
+      "A demon that you keep in the cupboard on purpose",
+      "A gift from the neighbours, for a national holiday",
+      "A vacuum cleaner",
+      "A distant cousin from the hairless side of the family"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’s saved your life every Saturday for six years. You’ve never even thanked him."
+  },
+  {
+    "id": "rid-014",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "A snail is robbed by two tortoises. What does it tell the police?",
+    "answers": [
+      "“They went that way”",
+      "“I’d rather not talk about it”",
+      "“I got the number plate and a full description”",
+      "“It all happened so fast”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The chase is still going on. They’re nearly at the gate."
+  },
+  {
+    "id": "rid-015",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "Why did the chicken really cross the road?",
+    "answers": [
+      "It had read good things about the other pavement",
+      "To avoid a conversation with someone it knew",
+      "It was a dare",
+      "To get to the other side"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It saw Linda from school. It pretended to look at its phone. We’ve all been that chicken."
+  },
+  {
+    "id": "rid-016",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "What does a houseplant say as it dies?",
+    "answers": [
+      "“More light, please”",
+      "“It wasn’t you, it was the time of year”",
+      "“I had ONE need”",
+      "“Thank you for everything”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "You sang to it. You named it Gerald. You did everything except the water."
+  },
+  {
+    "id": "rid-017",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "If mosquitoes had a restaurant guide, what would it say about you?",
+    "answers": [
+      "“Closed”",
+      "“Five stars, great ankles”",
+      "“Average, with slow service”",
+      "“A quiet spot, best avoided in the summer months”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "“The host slapped himself repeatedly. Lovely atmosphere. We’ll be back tonight at three.”"
+  },
+  {
+    "id": "rid-018",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 1,
+    "question": "What do fish talk about?",
+    "answers": [
+      "Nothing, they’ve forgotten what they were going to say",
+      "Water",
+      "The economy, and whether it’s a good time to buy coral",
+      "The man in the boat who says he’s relaxing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He got up at four and he’s been cold for six hours. He’s caught a boot. He’s very happy."
+  },
+  {
+    "id": "rid-019",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "Two snowmen are standing in a field. What does one say?",
+    "answers": [
+      "“Can you smell carrots, or is it me?”",
+      "“I love the spring, everything feels so possible”",
+      "“We should get out of here before the children wake up”",
+      "“Cold today”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’s been smelling it for weeks. No one’s had the heart to tell him where it’s coming from."
+  },
+  {
+    "id": "rid-020",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "God creates the world in six days. What does the client say?",
+    "answers": [
+      "“Take your time”",
+      "“We’d like to pay you more than we agreed”",
+      "“Love it. Can the sea be bluer?”",
+      "“Perfect, thank you”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "There were eleven rounds of changes. The platypus is what happens after round nine."
+  },
+  {
+    "id": "rid-021",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "Your fridge light could tell one secret. What is it?",
+    "answers": [
+      "It never goes off, and it hasn’t slept since you moved in",
+      "You visit it at 2 a.m. to look, not to eat",
+      "It’s afraid of the milk",
+      "You’re actually a very organised and disciplined person"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You opened it, sighed, closed it and came back four minutes later in case something had changed."
+  },
+  {
+    "id": "rid-022",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "A genie grants a tired mother one wish. What does she ask for?",
+    "answers": [
+      "A palace",
+      "World peace, and a decent pension for everybody in it",
+      "To go to the bathroom alone",
+      "Eternal youth"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He’d given people kingdoms. He’d never seen anybody cry like that."
+  },
+  {
+    "id": "rid-023",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "What did Julius Caesar’s wife say on the morning of the Ides of March?",
+    "answers": [
+      "“Good luck”",
+      "“I have a feeling that today’s going to be lovely”",
+      "“Say hello to Brutus, he’s such a loyal boy”",
+      "“Take a jacket, you’ll catch your death”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He didn’t take the jacket. She’s not one to say “I told you so”. It’s carved on the tomb."
+  },
+  {
+    "id": "rid-024",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 2,
+    "question": "A zombie apocalypse begins. Who’s completely unaffected?",
+    "answers": [
+      "People who were already on their phones",
+      "Marathon runners",
+      "The army, thanks to years of excellent planning",
+      "Doctors"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "They were shuffling about, groaning and bumping into things. Nobody bit them, out of professional courtesy."
+  },
+  {
+    "id": "rid-025",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "Cinderella’s prince couldn’t recognise her without the shoe. Why?",
+    "answers": [
+      "He’s a man, and she’d changed her hair",
+      "He’d danced with so many people that evening",
+      "He’d lost his glasses",
+      "It was dark"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "They’d danced for four hours, face to face. “Brown hair? Maybe? She had feet, I know that.”"
+  },
+  {
+    "id": "rid-026",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "A wizard buys a flat. What’s the estate agent’s biggest lie?",
+    "answers": [
+      "“No wizards next door”",
+      "“The dungeon gets lovely light”",
+      "“The previous owner left of his own free will, whole”",
+      "“The dragon’s included”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The tower’s a “bijou vertical living concept”. The curse is “period charm”."
+  },
+  {
+    "id": "rid-027",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "Hell opens a customer service desk. What’s the punishment?",
+    "answers": [
+      "Fire",
+      "There isn’t a chair",
+      "The staff are kind, and solve the problem at once",
+      "There’s one other person in the queue, and he has a question"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "“While I’m here...” he said, and he took out a folder. That was in 1740."
+  },
+  {
+    "id": "rid-028",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "What would the Sphinx ask if she were somebody’s grandmother?",
+    "answers": [
+      "“Who built the pyramids?”",
+      "“Would you like me to move so that you can get past?”",
+      "“So when are you getting married?”",
+      "“What walks on four legs?”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hundreds of travellers failed. Several had perfectly good jobs."
+  },
+  {
+    "id": "rid-029",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "Santa Claus gets a performance review. What does it say?",
+    "answers": [
+      "“Needs a new coat”",
+      "“A quiet team player who always credits the elves”",
+      "“Excellent”",
+      "“Works one night a year, and somehow he’s exhausted”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mrs Claus did the list, the wrapping and the reindeer. He’s on every card."
+  },
+  {
+    "id": "rid-030",
+    "category": "Absolutely Ridiculous",
+    "difficulty": 3,
+    "question": "The Loch Ness monster finally gives an interview. Why has she been hiding?",
+    "answers": [
+      "She owes the lake council for parking",
+      "She’s shy",
+      "She’s camera-shy since 1934",
+      "She’s been busy raising a family away from the press"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’s sorry about the photo. It was her bad side, and she’d just eaten a canoe."
+  }
+]

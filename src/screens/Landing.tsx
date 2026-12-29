@@ -1,0 +1,88 @@
+import { useState } from 'react'
+import { Button } from '../components/Button'
+import { Emblem } from '../components/Emblem'
+import { LifelineMark } from '../components/Lifelines'
+import { Stage } from '../components/Stage'
+import { TopBar } from '../components/TopBar'
+import { Wordmark } from '../components/Wordmark'
+import { t } from '../copy'
+import type { Lifeline } from '../game/types'
+import { highScores } from '../lib/scores'
+
+export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () => void }) {
+  const [scores] = useState(highScores)
+  const best = scores[0]
+  return (
+    <Stage audience>
+      <TopBar plain />
+      <main>
+        <section className="gutter mx-auto flex min-h-[calc(100dvh-3.75rem)] max-w-5xl flex-col items-center justify-center pb-[17vh] text-center">
+          <Emblem bulbs className="size-[clamp(7.5rem,24vh,15rem)] animate-pop drop-shadow-[0_18px_40px_rgb(0_0_0/.6)]" />
+          <Wordmark className="mt-5 animate-rise text-[clamp(2.4rem,10.5vw,6.5rem)]" />
+          <h1 className="mt-3 max-w-2xl animate-rise font-display text-[clamp(1.35rem,3.4vw,2.1rem)] leading-tight font-semibold">{t.landing.headline}</h1>
+          <p className="mt-3 max-w-xl animate-rise text-haze sm:text-lg">{t.landing.intro}</p>
+          <div className="mt-6 flex w-full max-w-md animate-rise flex-col gap-3 sm:flex-row">
+            <Button size="lg" className="flex-1" onClick={onSolo}>{t.landing.solo}</Button>
+            <Button size="lg" look="outline" className="flex-1" onClick={onParty}>{t.landing.party}</Button>
+          </div>
+          {best && <p className="mt-4 font-semibold text-gold">{t.landing.best(t.prize(best.prize))}</p>}
+        </section>
+
+        <div className="border-t border-gold/40 bg-night/92">
+          <section className="gutter mx-auto max-w-5xl py-14 sm:py-20" id="rules">
+            <h2 className="font-display text-3xl font-bold sm:text-4xl">{t.landing.rulesTitle}</h2>
+            <div className="mt-8 grid gap-8 md:grid-cols-3">
+              {t.landing.rules.map((rule) => (
+                <div key={rule.title}>
+                  <h3 className="font-display text-xl font-bold text-gold">{rule.title}</h3>
+                  <p className="mt-2 text-haze">{rule.text}</p>
+                </div>
+              ))}
+            </div>
+            <h2 className="mt-14 font-display text-3xl font-bold">{t.landing.lifelinesTitle}</h2>
+            <ul className="mt-6 grid gap-5 md:grid-cols-3">
+              {(Object.keys(t.lifelines) as Lifeline[]).map((lifeline) => (
+                <li key={lifeline} className="flex items-center gap-4">
+                  <span className="grid h-14 w-22 shrink-0 place-items-center rounded-full border-2 border-gold/70 bg-stage text-gold-light"><LifelineMark lifeline={lifeline} /></span>
+                  <span><b className="block">{t.lifelines[lifeline].name}</b><span className="text-haze">{t.lifelines[lifeline].text}</span></span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="border-y border-line bg-velvet">
+            <div className="gutter mx-auto grid max-w-5xl items-center gap-8 py-14 md:grid-cols-[1.3fr_1fr]">
+              <div>
+                <h2 className="font-display text-3xl font-bold sm:text-4xl">{t.landing.partyTitle}</h2>
+                <p className="mt-4 max-w-xl text-lg text-haze">{t.landing.partyText}</p>
+                <Button size="lg" className="mt-6" onClick={onParty}>{t.landing.party}</Button>
+              </div>
+              <ol className="space-y-3">
+                {t.landing.partySteps.map((step, i) => (
+                  <li key={step} className="flex items-center gap-4 font-display text-2xl font-bold" style={{ marginLeft: `${i * 1.25}rem` }}>
+                    <span className="gold-fill grid size-12 place-items-center rounded-full text-night">{i + 1}</span>{step}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+
+          <section className="gutter mx-auto max-w-5xl py-14">
+            <h2 className="font-display text-3xl font-bold">{t.landing.scoresTitle}</h2>
+            {scores.length === 0 ? <p className="mt-3 text-haze">{t.landing.scoresEmpty}</p> : (
+              <ol className="mt-5 divide-y divide-line/70 border-y border-line/70">
+                {scores.map((s, i) => (
+                  <li key={`${s.at}-${i}`} className="flex flex-wrap items-baseline justify-between gap-x-6 py-3">
+                    <span className="font-display text-xl font-bold text-gold tabular-nums">{t.prize(s.prize)}</span>
+                    <span className="text-haze">{t.landing.scoreRow(s.cleared)}, {t.date(s.at)}</span>
+                  </li>
+                ))}
+              </ol>
+            )}
+            <p className="mt-12 max-w-2xl text-sm text-haze">{t.landing.disclaimer}</p>
+          </section>
+        </div>
+      </main>
+    </Stage>
+  )
+}

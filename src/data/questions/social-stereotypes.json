@@ -1,0 +1,422 @@
+[
+  {
+    "id": "soc-001",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "How do you know someone is vegan?",
+    "answers": [
+      "You check their shopping",
+      "Don’t worry, they’ll tell you",
+      "You ask them, and they shyly admit it",
+      "A blood test"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You had not finished saying hello."
+  },
+  {
+    "id": "soc-002",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "How do you know someone runs marathons?",
+    "answers": [
+      "You saw them on a bus, eating a pastry in peace",
+      "They never mention it",
+      "They look well rested",
+      "It came up before their name did"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There’s a sticker on the car, a medal in the hall, and a toenail he’d like to discuss."
+  },
+  {
+    "id": "soc-003",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "What does a mother hear when you say “I’m not hungry”?",
+    "answers": [
+      "“I’ve had a large lunch”",
+      "“I’m not hungry”",
+      "“I’ll eat later”",
+      "“Bring me a full plate”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You left with three containers and a warning about your weight."
+  },
+  {
+    "id": "soc-004",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "An influencer’s food arrives. When does everyone eat?",
+    "answers": [
+      "When the chef comes out and gives his blessing",
+      "Straight away",
+      "When it’s cold and properly lit",
+      "When grace has been said"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Someone is standing on a chair. The soup has been asked to look more candid."
+  },
+  {
+    "id": "soc-005",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does a gym guy say instead of “good morning”?",
+    "answers": [
+      "“I slept in”",
+      "“Good morning”",
+      "“You ever thought about creatine?”",
+      "“Have you read any good books this winter?”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He asked how much you bench. You said you prefer chairs."
+  },
+  {
+    "id": "soc-006",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "Someone has just come back from three weeks in Bali. What have they found?",
+    "answers": [
+      "Mild sunburn",
+      "A cheaper flight",
+      "A respectable job",
+      "Themselves"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "They left as Karen from Payroll. They have returned as Kaia, and Kaia doesn’t do Mondays."
+  },
+  {
+    "id": "soc-007",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does Grandma consider “a little snack”?",
+    "answers": [
+      "Four courses and a cake to carry home",
+      "Half an apple, shared between the three of you",
+      "A single olive",
+      "A cracker"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You refused thirds. She has told the priest."
+  },
+  {
+    "id": "soc-008",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "A father turns 50. What does he buy?",
+    "answers": [
+      "A second-hand encyclopedia",
+      "Comfortable slippers",
+      "A motorcycle and a leather jacket that fights back",
+      "A pension top-up, after reading all of the brochures"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It’s not a crisis. Crises don’t have heated handgrips."
+  },
+  {
+    "id": "soc-009",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "A crypto investor has lost everything. What does he call it?",
+    "answers": [
+      "“A mistake”",
+      "“A lesson about greed”",
+      "“A buying opportunity”",
+      "“Gambling”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He’s not poor, he’s early. He’d also like to sleep on your couch, long term."
+  },
+  {
+    "id": "soc-010",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does a wine expert taste that you don’t?",
+    "answers": [
+      "Grapes",
+      "Wine",
+      "The price, and a faint note of regret in the finish",
+      "Wet pebbles and a childhood in Tuscany"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You said “it’s nice”. The table has gone quiet."
+  },
+  {
+    "id": "soc-011",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "A man has watched two documentaries on a subject. What is he now?",
+    "answers": [
+      "Aware of how little he knows",
+      "A lecturer",
+      "Slightly better informed",
+      "A curious beginner"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His wife has a doctorate in it. He’d like her to listen to this bit, though."
+  },
+  {
+    "id": "soc-012",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "How does a posh family insult you?",
+    "answers": [
+      "With a written notice",
+      "“How brave”",
+      "They’d never insult anyone",
+      "By shouting"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You’ll feel fine about it until roughly Thursday."
+  },
+  {
+    "id": "soc-013",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "A grandfather is asked about the weather. What do you get?",
+    "answers": [
+      "A brief summary, followed by silence",
+      "“It’s cold”",
+      "The winter of 1963",
+      "An app recommendation and a chart"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The snow was over the roof. He walked to school on it. In both directions, uphill."
+  },
+  {
+    "id": "soc-014",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "What does a teenager consider “tidying the room”?",
+    "answers": [
+      "Vacuuming twice",
+      "Sorting the books by author and then by mood",
+      "Tidying the room",
+      "Closing the door"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Seven cups were found in there. One of them had started a civilisation."
+  },
+  {
+    "id": "soc-015",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "How does a dad announce that it’s time to leave?",
+    "answers": [
+      "He slaps both thighs and says “Right”",
+      "He whispers it lovingly to each of the guests in turn",
+      "He falls silent until people start to notice",
+      "He sends a calendar invite"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It isn’t a suggestion. The slap is legally binding in most countries."
+  },
+  {
+    "id": "soc-016",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "What does an aunt say the moment she sees you?",
+    "answers": [
+      "“I respect your choices”",
+      "Something about your weight",
+      "“Hello”",
+      "“Tell me about your work, I’ve read up on it”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You’re too thin. You’re also too fat. Sit down and eat this."
+  },
+  {
+    "id": "soc-017",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "A man owns a boat. What will he talk about?",
+    "answers": [
+      "Other people",
+      "His humility, and how much he enjoys land",
+      "The sea",
+      "The boat"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You mentioned your divorce. He said it reminded him of the boat."
+  },
+  {
+    "id": "soc-018",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "What does a football fan say when his team wins?",
+    "answers": [
+      "“We played brilliantly”",
+      "“They played brilliantly”",
+      "“Both sides should be proud of the effort”",
+      "“Football’s only a game, after all”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He didn’t leave the sofa. When they lose, by the way, it’s “they”."
+  },
+  {
+    "id": "soc-019",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What’s the most used phrase of someone who’s lived abroad for six months?",
+    "answers": [
+      "“I didn’t really notice any differences”",
+      "“It rained a lot and I mostly stayed in my room”",
+      "“In Barcelona, they don’t do it like that”",
+      "“I missed home, and I learned very little”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He eats at eleven at night now. He kisses the postman."
+  },
+  {
+    "id": "soc-020",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does a minimalist own?",
+    "answers": [
+      "A garage where he hides everything he couldn’t throw away",
+      "One chair, and a very long explanation",
+      "A normal house",
+      "Nothing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You can’t sit on the chair. It’s “in conversation with the wall”."
+  },
+  {
+    "id": "soc-021",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What happens when the retired neighbour buys a pressure washer?",
+    "answers": [
+      "The street applauds politely, then asks him to come and do theirs",
+      "Everything he can reach gets washed, including the cat",
+      "He lends it to others and shows them how it works",
+      "He uses it once"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He started with the drive. He’s now cleaning the motorway."
+  },
+  {
+    "id": "soc-022",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "A father-in-law looks at your car. What does he do?",
+    "answers": [
+      "Asks if you had a pleasant drive and whether you’d like some tea",
+      "Offers you a fair price, in cash, on the spot",
+      "Kicks a tyre and breathes in through his teeth",
+      "Admires it"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He said nothing. He simply looked at the tyre, then at his daughter."
+  },
+  {
+    "id": "soc-023",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What’s a wedding DJ’s greatest fear?",
+    "answers": [
+      "An uncle with a request",
+      "A bride who has read widely about acoustics",
+      "Silence",
+      "Running out of cables"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“Have you got the one that goes da-da-DAA?” He has asked nine times. He has sung it nine times."
+  },
+  {
+    "id": "soc-024",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "How does a coffee lover describe instant coffee?",
+    "answers": [
+      "“A bit weak”",
+      "“Convenient”",
+      "“Honestly, I can’t taste the difference”",
+      "As a personal attack"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He owns a scale, a kettle with a neck like a swan, and very few friends before noon."
+  },
+  {
+    "id": "soc-025",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does a life coach need most?",
+    "answers": [
+      "A life",
+      "Better posters",
+      "A whistle",
+      "Eight hours of sleep and a balanced diet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He unlocks other people’s potential from his mother’s spare room."
+  },
+  {
+    "id": "soc-026",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does an old-money family do with a broken chair?",
+    "answers": [
+      "Gives it to charity along with a generous cheque",
+      "Throws it away",
+      "Keeps it for two hundred years",
+      "Repairs it the same afternoon, with glue"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nobody has sat on it since the duke. The duke is why it’s broken."
+  },
+  {
+    "id": "soc-027",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "A man describes himself as “brutally honest”. Which part does he enjoy?",
+    "answers": [
+      "Honest",
+      "Both, in equal measure",
+      "Neither, it’s a burden he carries for the rest of us",
+      "Brutally"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Try being honest back. You’ll find that he bruises like a peach."
+  },
+  {
+    "id": "soc-028",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What’s the most dangerous sentence at a family dinner?",
+    "answers": [
+      "“I think we’d all benefit from an early night”",
+      "“I’ve been reading about this online”",
+      "“Is there any more bread?”",
+      "“Pass the salt”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "By dessert, the moon landing was off, vaccines were on, and Grandma had taken a side."
+  },
+  {
+    "id": "soc-029",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does an artist mean when he says his work is “about absence”?",
+    "answers": [
+      "It’s very cheap",
+      "He misses his father",
+      "He’d like you to come back when there’s more to see",
+      "He didn’t finish it"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It’s an empty frame. It’s forty thousand. The nail is sold separately."
+  },
+  {
+    "id": "soc-030",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does the parent of a gifted child do at a dinner party?",
+    "answers": [
+      "Waits for you to stop talking about yours",
+      "Asks about your job",
+      "Mentions, once and briefly, that the child is happy",
+      "Nothing special"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Your son learned to swim. How sweet. Hers is on the board of an orchestra."
+  }
+]

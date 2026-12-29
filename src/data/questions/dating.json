@@ -1,0 +1,422 @@
+[
+  {
+    "id": "dat-001",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "His dating profile says he’s 6 feet tall. How tall is he?",
+    "answers": [
+      "5 foot 8, in confident shoes",
+      "He never learned to measure",
+      "6 feet",
+      "6 foot 2, he’s modest"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The other four inches are personality. He’ll tell you about them."
+  },
+  {
+    "id": "dat-002",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What is every single man holding in his profile photo?",
+    "answers": [
+      "His tax return",
+      "A fish",
+      "A book",
+      "A well-behaved houseplant"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "No woman has ever asked for the fish. And still, the fish."
+  },
+  {
+    "id": "dat-003",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "Her profile says “I love hiking.” How often does she hike?",
+    "answers": [
+      "Once, for the photo",
+      "Every weekend",
+      "Daily, before work",
+      "She’s hiking right now"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It was a car park with a view. The boots were borrowed."
+  },
+  {
+    "id": "dat-004",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "He took three days to reply “haha yeah”. What was he doing?",
+    "answers": [
+      "Playing it cool",
+      "Learning to type",
+      "Writing drafts",
+      "Rescuing someone at sea"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He saw it in four seconds. He has been suffering ever since."
+  },
+  {
+    "id": "dat-005",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "The first date is going badly. What does she do?",
+    "answers": [
+      "Orders dessert",
+      "Goes to the bathroom and calls for extraction",
+      "Asks for his views on cryptocurrency, then takes notes",
+      "Says so, politely, and leaves"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "In exactly two minutes, a flatmate will have a very convincing emergency."
+  },
+  {
+    "id": "dat-006",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does “I’m not looking for anything serious” mean on a Tuesday?",
+    "answers": [
+      "He is a professional clown",
+      "He’s looking for something hilarious",
+      "He needs until Wednesday",
+      "“With you”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He was engaged by October. To someone called Claire."
+  },
+  {
+    "id": "dat-007",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "How thoroughly did she research him before the first date?",
+    "answers": [
+      "She checked his first name",
+      "She didn’t, she likes to let life surprise her",
+      "She knows his cousin’s dog’s name",
+      "She read his profile twice"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "She must now act astonished when he mentions he has a sister."
+  },
+  {
+    "id": "dat-008",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does a man wear to show he made an effort?",
+    "answers": [
+      "His grandfather’s medals",
+      "A linen suit",
+      "The good hoodie",
+      "A pocket square"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It has no visible stains and both of its strings. This is formalwear."
+  },
+  {
+    "id": "dat-009",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "The bill arrives. What’s the most expensive sentence on the table?",
+    "answers": [
+      "“Shall we just split it?”",
+      "“I had the salad”",
+      "“I’ll get this”",
+      "“Is service included?”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It saved him eighteen dollars and cost him a second date, two godchildren and a lake house."
+  },
+  {
+    "id": "dat-010",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "“My ex was crazy.” What should you hear?",
+    "answers": [
+      "“I’m completely over it”",
+      "“I have a degree in psychiatry”",
+      "“We’re still good friends”",
+      "“I left out my part of the story”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "If all five exes were crazy, somebody should check what they had in common."
+  },
+  {
+    "id": "dat-011",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "After one good date, what has she already done?",
+    "answers": [
+      "Forgotten his name",
+      "Sent him a feedback form",
+      "Returned to her normal evening with a clear head",
+      "Tested her first name with his surname"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It doesn’t flow. She’s prepared to hyphenate."
+  },
+  {
+    "id": "dat-012",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "After one good date, what has he told his friends?",
+    "answers": [
+      "What she wore, including fabrics",
+      "“Yeah, it was good”",
+      "That he’s scared of his own feelings",
+      "The full conversation, with voices"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She has produced a forty-slide debrief. He has produced four words, and two were filler."
+  },
+  {
+    "id": "dat-013",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What does “fluent in sarcasm” on a profile mean?",
+    "answers": [
+      "A qualified interpreter",
+      "Very funny",
+      "Raised abroad, in a family of comedians",
+      "Not funny"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He also “works hard and plays hard”, and has done neither since 2018."
+  },
+  {
+    "id": "dat-014",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "He says he “doesn’t really watch TV”. What does he watch?",
+    "answers": [
+      "Birds",
+      "The sunset, usually in complete silence",
+      "TV, but on a laptop",
+      "Only the news, and only in black and white"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He has seen all nine seasons. He’ll tell you about the cinematography."
+  },
+  {
+    "id": "dat-015",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "How long does she take to write “haha sounds good”?",
+    "answers": [
+      "Three drafts and a committee",
+      "Two seconds",
+      "As long as it takes to type",
+      "She has an assistant who handles that sort of thing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“Haha” tested better than “lol”. “Hahaha” was considered needy."
+  },
+  {
+    "id": "dat-016",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "A gym selfie in the mirror. What’s visible behind him?",
+    "answers": [
+      "A trophy cabinet and a fireplace",
+      "A toilet",
+      "His many friends",
+      "A library"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The lighting’s perfect, the pose is strong, and the seat’s up."
+  },
+  {
+    "id": "dat-017",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What’s the first thing two people on an app have in common?",
+    "answers": [
+      "The same birthday",
+      "They both love travel and food",
+      "A deep fear of commitment",
+      "A childhood friend, a street and a surname"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "What are the odds? He likes food. She likes food. Call the priest."
+  },
+  {
+    "id": "dat-018",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What does he order to look sophisticated?",
+    "answers": [
+      "A glass of milk",
+      "Something in Latin, with a confident nod",
+      "Tap water",
+      "The second-cheapest wine"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He swirled it. He sniffed it. It came from a box, and so, in a sense, did he."
+  },
+  {
+    "id": "dat-019",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "He says “I’m a nice guy.” How long until he isn’t?",
+    "answers": [
+      "Until she says no",
+      "About forty years",
+      "He’s still nice, ask his many ex-landladies",
+      "Never, he’s got a certificate"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The niceness was a free trial. It has now ended."
+  },
+  {
+    "id": "dat-020",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What do her friends call the man she’s seeing?",
+    "answers": [
+      "By his full name, date of birth and star sign",
+      "Nothing yet, they respect her privacy",
+      "“Accountant Dave”, regardless of his name",
+      "By his first name"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "His name’s Andreas. He’s not even an accountant. It no longer matters."
+  },
+  {
+    "id": "dat-021",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "He invites her over to “cook dinner”. What’s he making?",
+    "answers": [
+      "The only thing he knows how to make",
+      "A five-course menu",
+      "His grandmother’s recipe, after months of practice",
+      "A reservation somewhere else"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It’s pasta. It was pasta for Maria, too, and for Eleni, and for the one with the bike."
+  },
+  {
+    "id": "dat-022",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does a man’s flat look like one hour before a date?",
+    "answers": [
+      "Like a florist’s, but with better lighting and a harp",
+      "The same as always",
+      "Newly painted, with a hint of lavender in the hall",
+      "Clean, because everything is in one cupboard"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Do not open the cupboard. He nearly lost a friend in there."
+  },
+  {
+    "id": "dat-023",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "She says “I had a great time!” with one exclamation mark. What does it mean?",
+    "answers": [
+      "She’d like to meet his parents",
+      "She’ll be busy until 2031",
+      "She’s left something at his place and wants it back",
+      "She had a great time"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Two marks: hope. Three: a wedding. One is a very polite door."
+  },
+  {
+    "id": "dat-024",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "A man writes “just ask” on his profile. What happens?",
+    "answers": [
+      "Women appreciate the efficiency and respond in kind",
+      "He gets many questions",
+      "Nobody asks",
+      "He is interviewed by a newspaper"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He’s a mystery wrapped in an enigma, wrapped in a photo of a van."
+  },
+  {
+    "id": "dat-025",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What does “I’m an empath” mean on a second date?",
+    "answers": [
+      "You’re going to hear about their feelings for two hours",
+      "They’ve worked as a nurse",
+      "They’ll sense when you’re hungry",
+      "They’d like to know how your day was, from the beginning"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She could feel his energy. His energy was looking for the waiter."
+  },
+  {
+    "id": "dat-026",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "His ex’s name came up four times during dinner. What does he say about her?",
+    "answers": [
+      "“Shall we call her?”",
+      "“I still pay for her streaming account, but happily”",
+      "“I never think about her”",
+      "“She was right about most things”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He never thinks about her on Mondays, at the gym, or when that song plays."
+  },
+  {
+    "id": "dat-027",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "How does a man in his forties describe his divorce on a first date?",
+    "answers": [
+      "He doesn’t mention it, out of respect",
+      "With slides, a timeline and questions at the end",
+      "“A learning experience for both of us”",
+      "“Amicable”, through his teeth"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "She has the house, the dog and the good knives. He has a word, and the word’s “amicable”."
+  },
+  {
+    "id": "dat-028",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "She met his mother. What did his mother say afterwards?",
+    "answers": [
+      "“When’s the wedding? I’ll bake!”",
+      "“She’s very confident”",
+      "“She reminds me of myself, in the best possible way”",
+      "“I like her”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It wasn’t a compliment. It was a weather warning."
+  },
+  {
+    "id": "dat-029",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What does a “situationship” have that a relationship doesn’t?",
+    "answers": [
+      "Regular meetings with an agenda and minutes",
+      "Eleven group chats trying to define it",
+      "Romance, plus a drawer each and a shared umbrella stand",
+      "A contract"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "They’ve met his parents, his dentist and his dog. But “let’s not put a label on it”."
+  },
+  {
+    "id": "dat-030",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What’s the bravest thing you can do on a modern first date?",
+    "answers": [
+      "Turn up",
+      "Skydive together before you’ve learned each other’s names",
+      "Phone instead of texting",
+      "Order the spaghetti"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It rang. She stared at it. Nobody her age had ever seen one do that."
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "mvw-001",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who announces “I’m ready” forty minutes before being ready?",
+    "answers": [
+      "Women",
+      "The taxi driver",
+      "Men",
+      "Neither, they leave on time"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“Ready” is not a state. It is a statement of long-term intent."
+  },
+  {
+    "id": "mvw-002",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "A man has a mild cold. How does he describe it?",
+    "answers": [
+      "A mild cold",
+      "A chance to rest quietly",
+      "Nothing worth mentioning",
+      "His final chapter"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He has asked for soup, silence, and a lawyer to update the will."
+  },
+  {
+    "id": "mvw-003",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "What does a man pack for a two-week holiday?",
+    "answers": [
+      "One backpack, half empty",
+      "A steam iron, just in case",
+      "A capsule wardrobe with a spreadsheet",
+      "Six pairs of shoes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Four shirts, one charger, and the unshakeable belief that hotels sell socks."
+  },
+  {
+    "id": "mvw-004",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "What does a woman pack for one night away?",
+    "answers": [
+      "A toothbrush",
+      "Outfits for five different versions of the evening",
+      "Whatever was on the chair, plus whatever was under it",
+      "Nothing, she’ll manage"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There might be a gala. There might be a hike. There might be a funeral. She will be ready for all three."
+  },
+  {
+    "id": "mvw-005",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "The satnav says left. Dad says he knows a shortcut. What happens next?",
+    "answers": [
+      "They arrive early",
+      "He apologises to the satnav and turns left like a gentleman",
+      "A scenic tour of an industrial estate",
+      "He checks the map"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The shortcut added fifty minutes, but nobody in the car is allowed to say the number out loud."
+  },
+  {
+    "id": "mvw-006",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "A woman says “Do whatever you want.” How many options does the man have?",
+    "answers": [
+      "Two",
+      "Zero",
+      "One, and it’s bowling",
+      "As many as he likes"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It was not permission. It was a trap with excellent grammar."
+  },
+  {
+    "id": "mvw-007",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "How does a man find the butter in the fridge?",
+    "answers": [
+      "He checks the butter compartment",
+      "He stands there and calls for his wife",
+      "He moves one item and looks behind it",
+      "He finds it immediately"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The butter was at eye level. It has always been at eye level."
+  },
+  {
+    "id": "mvw-008",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Six women go to the restroom together. What are they doing in there?",
+    "answers": [
+      "Queuing in polite silence",
+      "Using the restroom",
+      "Washing their hands and leaving at a normal speed",
+      "Holding an emergency summit about somebody’s boyfriend"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Minutes were taken. A resolution was passed. Greg does not know it yet, but Greg is over."
+  },
+  {
+    "id": "mvw-009",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "A man puts one plate in the dishwasher. What does he expect in return?",
+    "answers": [
+      "Nothing, it’s his plate too",
+      "Constructive feedback on the angle",
+      "A national day of recognition",
+      "A second plate"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He has mentioned it twice since dinner. There may be a plaque."
+  },
+  {
+    "id": "mvw-010",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "Which sentence has ended the most peaceful evenings?",
+    "answers": [
+      "“We’re out of wine”",
+      "“Is that my charger?”",
+      "“Your mother’s here”",
+      "“Notice anything different?”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He has four seconds, no clues, and has already guessed “the curtains”."
+  },
+  {
+    "id": "mvw-011",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "Two men haven’t spoken for eleven years. What does it mean?",
+    "answers": [
+      "They had a terrible falling-out",
+      "One of them owes the other money",
+      "One of them has died",
+      "They’re best friends"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "They’ll meet next summer, say “alright, mate”, and pick up exactly where they left off."
+  },
+  {
+    "id": "mvw-012",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "Two women say goodbye at the front door. When does the visit end?",
+    "answers": [
+      "When someone fetches a coat",
+      "About ninety minutes later",
+      "When the kettle boils",
+      "Immediately"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The best material is always saved for the doorway. The husband has been in the car since six."
+  },
+  {
+    "id": "mvw-013",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who sends the birthday card that both of them signed?",
+    "answers": [
+      "The postman, out of pity",
+      "They take turns, using a rota",
+      "The man, who made it by hand a week early",
+      "The woman, including his signature"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "His mother was very touched by the card. So was he, when he found out about it."
+  },
+  {
+    "id": "mvw-014",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "What does a man do with a jar nobody can open?",
+    "answers": [
+      "Opens it and expects a parade",
+      "Buys a different jar",
+      "Runs it under warm water, as the internet advises",
+      "Hands it back politely"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“You loosened it” was said. He heard “you’re a god”."
+  },
+  {
+    "id": "mvw-015",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "How many towels does a man living alone own?",
+    "answers": [
+      "A fresh towel for each day of the week",
+      "One, and it has seen things",
+      "Four, freshly ironed and folded in thirds",
+      "Twelve, in two matching shades"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It’s for the body, the dishes, the dog and the car. In that order, he hopes."
+  },
+  {
+    "id": "mvw-016",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "What does a woman’s handbag weigh?",
+    "answers": [
+      "Exactly the airline limit, she checks every morning",
+      "Less than his wallet, to be fair",
+      "About the same as a small horse",
+      "Almost nothing, it’s mostly decorative"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "There’s a stapler in there. It has been needed twice, and she was right both times."
+  },
+  {
+    "id": "mvw-017",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who knows the names of all the neighbours’ children?",
+    "answers": [
+      "Women",
+      "Nobody, they’re referred to by number",
+      "Men",
+      "The man with the drone"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He knows them too. There’s “the tall one”, “the loud one” and “the one who’s maybe a dog”."
+  },
+  {
+    "id": "mvw-018",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "A man is asked “What did the baby weigh?” What does he say?",
+    "answers": [
+      "“Three kilos four hundred”",
+      "“Slightly under the national average, but gaining”",
+      "“Let me read you the full report”",
+      "“Baby-sized”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He was gone two hours. He came back with no weight, no name and no photograph."
+  },
+  {
+    "id": "mvw-019",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "How does a man clean the kitchen?",
+    "answers": [
+      "He reads the label on every product first",
+      "He moves out for the weekend and hires someone",
+      "He wipes one counter and calls it “the kitchen”",
+      "From top to bottom, then the oven"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The sink remains a mystery that he feels is best left to experts."
+  },
+  {
+    "id": "mvw-020",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "What happens when a woman says “It’s in the drawer”?",
+    "answers": [
+      "He finds it, thanks her and closes the drawer properly",
+      "He opens it, sees nothing, and she finds it on top",
+      "He asks which drawer and draws a small map",
+      "It turns out she was thinking of another house"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Objects in drawers are visible only to women. Science has given up."
+  },
+  {
+    "id": "mvw-021",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "A man has watched one episode of a cooking show. What does he now say?",
+    "answers": [
+      "“Let’s order something and stay humble”",
+      "“It needs acidity”",
+      "“May I help with the onions?”",
+      "“Cooking looks difficult, I’ll stay out of it”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He has said it about soup, about toast and about his brother’s wedding."
+  },
+  {
+    "id": "mvw-022",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "What do two women who’ve just met know about each other after ten minutes?",
+    "answers": [
+      "Very little, they prefer to keep some mystery",
+      "Which bus they both take home",
+      "Everything, including the divorce",
+      "Names and occupations"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Their husbands have worked together for nine years and believe each other to be called “mate”."
+  },
+  {
+    "id": "mvw-023",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Why does a man refuse to throw away a T-shirt from 2003?",
+    "answers": [
+      "It belonged to a taller and more successful cousin",
+      "He’s keeping it for a museum",
+      "It has no holes at all and still fits",
+      "It’s his good one"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It’s now eighty per cent hole. The other twenty per cent is a band that broke up over it."
+  },
+  {
+    "id": "mvw-024",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "What does a woman mean by “I’m just going to pop into this shop”?",
+    "answers": [
+      "Cancel the afternoon",
+      "She’ll be two minutes",
+      "She needs one specific battery",
+      "She works there and has to collect her wages"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’s on the chair by the changing rooms. There are other men there. They have formed a government."
+  },
+  {
+    "id": "mvw-025",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What is the male love language?",
+    "answers": [
+      "Long, honest talks by a lake at dawn",
+      "Insulting each other’s car",
+      "Remembering the names of each other’s parents",
+      "Handwritten letters"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "“Still driving that heap?” There wasn’t a dry eye in the car park."
+  },
+  {
+    "id": "mvw-026",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What do women notice within four seconds of entering a party?",
+    "answers": [
+      "The brand of the speakers and their wattage",
+      "Where the exits are, and which ones are locked",
+      "The crisps",
+      "Who isn’t speaking to whom"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He was there all night, too. He can confirm that there was a dip."
+  },
+  {
+    "id": "mvw-027",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What does a man remember from the wedding they attended?",
+    "answers": [
+      "What the bridesmaids wore and who had chosen it badly",
+      "The flowers and what they symbolised",
+      "The buffet, in order",
+      "The vows, word for word, and who cried"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "There was a bride, probably. But let him tell you about the tiny burgers."
+  },
+  {
+    "id": "mvw-028",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What does “Leave it, I’ll do it myself” cost a man?",
+    "answers": [
+      "More than doing it would have",
+      "A small administrative fee",
+      "Two minutes of guilt, followed by an excellent nap",
+      "Nothing, he’s now free"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It was a bin bag. It became a referendum."
+  },
+  {
+    "id": "mvw-029",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "Who is the most dangerous man at the airport?",
+    "answers": [
+      "The man with no luggage at all",
+      "A father who has set his own departure time",
+      "The one who smiled at security and meant it",
+      "The pilot"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The flight’s at four. They’ve been at the gate since the previous evening. He’s still not relaxed."
+  },
+  {
+    "id": "mvw-030",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "How do you make a man visit a doctor?",
+    "answers": [
+      "Tell him the car won’t start until he does",
+      "Let him book it himself whenever he feels ready",
+      "Show him a leaflet with clear statistics and a friendly nurse",
+      "Ask nicely"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The arm fell off in March. He’s giving it a few weeks to see if it settles."
+  }
+]

@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-*
+supabase/.temp
+supabase/.branches
+test-results
+.env*.local
+
+# Your own Supabase address and key. Start from .env.example.
+.env
+
+# Party questions and their answers. This repository can be read by players.
+supabase/questions/
+supabase/seed.sql
+supabase/who-in-this-room.json

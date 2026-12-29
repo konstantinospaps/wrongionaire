@@ -1,0 +1,422 @@
+[
+  {
+    "id": "evl-001",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "What happens to the plastic bag you bring home?",
+    "answers": [
+      "It gets used that evening",
+      "It goes into the bag full of bags",
+      "It gets recycled",
+      "It is returned to the shop with thanks"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The bag of bags is the only investment most families ever make."
+  },
+  {
+    "id": "evl-002",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "“Quick meeting, five minutes.” How long will it last?",
+    "answers": [
+      "Four, if people are focused",
+      "It gets cancelled, with an apology and a fruit basket",
+      "Five minutes",
+      "Until everyone has lost the will to live"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It was five minutes long, and then somebody shared their screen."
+  },
+  {
+    "id": "evl-003",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "You go to the shop for milk. What do you come home with?",
+    "answers": [
+      "Everything except milk",
+      "A second fridge",
+      "Milk",
+      "Milk and the correct change"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A candle, a garden hose, discounted Easter chocolate. Black coffee it is."
+  },
+  {
+    "id": "evl-004",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "What is on the treadmill in your bedroom?",
+    "answers": [
+      "A personal trainer",
+      "Fingerprints and glory",
+      "You",
+      "Laundry"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It cost nine hundred dollars and it is a truly excellent chair."
+  },
+  {
+    "id": "evl-005",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "A plane lands. What do the passengers do?",
+    "answers": [
+      "Stay seated until their row is called",
+      "Stand up instantly and wait bent in half for twenty minutes",
+      "Let the people with tight connections go first, with a smile",
+      "Applaud the engineering"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Everybody’s neck is at ninety degrees, and nobody is getting there faster."
+  },
+  {
+    "id": "evl-006",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "How does someone with a new air fryer behave?",
+    "answers": [
+      "Normally",
+      "Like someone who already owned a perfectly good oven",
+      "Like they’ve joined a religion",
+      "With quiet satisfaction"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "“Have you tried it with chickpeas?” You will. They’ll make sure."
+  },
+  {
+    "id": "evl-007",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "A barbecue is lit. What do the men do?",
+    "answers": [
+      "Stand around it in a semicircle and nod",
+      "Sit down and relax",
+      "Read the food-safety leaflet aloud, taking turns",
+      "Go inside and make a salad"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "One man turns the meat. Five supervise. The nodding is structural."
+  },
+  {
+    "id": "evl-008",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "You wave back at someone who was waving to the person behind you. What now?",
+    "answers": [
+      "Laugh and carry on",
+      "Introduce yourself, and stay friends for thirty years",
+      "Wave harder",
+      "Turn it into a hair adjustment and move to another city"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You’ve done nothing wrong, and yet you’ll think about it in bed in 2041."
+  },
+  {
+    "id": "evl-009",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "What does “per my last email” translate to?",
+    "answers": [
+      "“Here is the attachment”",
+      "“Can you read?”",
+      "“Thanks for your patience”",
+      "“Warmest wishes”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It’s the closest you can get to throwing a chair and still keep the pension."
+  },
+  {
+    "id": "evl-010",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "Who is the most powerful person in any office?",
+    "answers": [
+      "The one who knows how the printer works",
+      "The person with two monitors",
+      "The CEO",
+      "The head of strategy, whatever it is that he does"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kings have fallen. Budgets have collapsed. Linda from Accounts knows about Tray 2."
+  },
+  {
+    "id": "evl-011",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "An assembly kit has three screws left over. What does the builder conclude?",
+    "answers": [
+      "It’s time to start again",
+      "A step was missed",
+      "They were spares",
+      "The wardrobe is unsafe"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Generous of the factory. Nobody is to lean on it, open it, or look at it firmly."
+  },
+  {
+    "id": "evl-012",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "It’s 3 a.m. What is your brain working on?",
+    "answers": [
+      "What you said to a waiter in 2009",
+      "Tomorrow’s priorities, calmly and in order",
+      "Absolutely nothing",
+      "A rich and restorative dream"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He said “enjoy your meal”. You said “you too”. He has moved on. You never will."
+  },
+  {
+    "id": "evl-013",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "You say “I’ll start on Monday.” Which Monday?",
+    "answers": [
+      "A Monday that doesn’t exist yet",
+      "The one straight after payday",
+      "This Monday",
+      "Any Monday, as long as it isn’t raining"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You bought the trainers. The trainers have had a very relaxing year."
+  },
+  {
+    "id": "evl-014",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "What do you do with the instruction leaflet in a medicine box?",
+    "answers": [
+      "Pass it round the family and discuss the side effects",
+      "Read it",
+      "Fold it neatly along the lines, whistling",
+      "Fight it back into the box, and lose"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It came out once. It’ll never go in again. It’s bigger than the box, and bigger than you."
+  },
+  {
+    "id": "evl-015",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "The phone rings from an unknown number. What do you do?",
+    "answers": [
+      "Pick up and invite them round for coffee",
+      "Watch it ring, then google it",
+      "Answer cheerfully",
+      "Call the police"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It might have been the lottery. It might have been your aunt. You’ll never know, and that’s fine."
+  },
+  {
+    "id": "evl-016",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "What’s in the freezer at the back?",
+    "answers": [
+      "Ice",
+      "Exactly what you wrote on the inventory in January",
+      "Something wrapped in foil from another era",
+      "Fresh herbs, labelled by month"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It could be lasagne. It could be a wedding cake. It might be the previous owner."
+  },
+  {
+    "id": "evl-017",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "Someone says “Don’t look now, but”. What do you do?",
+    "answers": [
+      "Close your eyes until you’ve been told it’s safe",
+      "Wait patiently",
+      "Turn your entire body round at once",
+      "Look now, but tastefully"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The whole café has now looked. The man has waved."
+  },
+  {
+    "id": "evl-018",
+    "category": "Everyday Life",
+    "difficulty": 1,
+    "question": "What does everybody do with a shopping trolley that has one bad wheel?",
+    "answers": [
+      "Repair it with the tool they carry for such moments",
+      "Suffer with it for an hour rather than go back",
+      "Report it to the management in a firm but friendly letter",
+      "Swap it"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It pulls to the left. You now live in the tinned-fish aisle."
+  },
+  {
+    "id": "evl-019",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "What does a gym membership actually buy you?",
+    "answers": [
+      "Friends for life",
+      "Unlimited access to a building that you visit with joy",
+      "Muscles",
+      "The right to feel guilty monthly"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It’s a donation to people with better knees."
+  },
+  {
+    "id": "evl-020",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "The alarm goes off at 6:30. What’s the plan?",
+    "answers": [
+      "A nine-minute negotiation, repeated five times",
+      "Getting up",
+      "Lying awake since six, feeling grateful for the sunrise",
+      "Stretching, then journaling by candlelight"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You beat the alarm in every round. You also missed the bus."
+  },
+  {
+    "id": "evl-021",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "Someone in the house is on a diet. Who suffers?",
+    "answers": [
+      "The dog, who’s lost his supplier",
+      "Everyone else in the house",
+      "Only them, and they never mention it",
+      "Nobody, they’re quietly getting on with it by themselves"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She gave up sugar on Monday. By Wednesday the family had given up speaking."
+  },
+  {
+    "id": "evl-022",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "You arrive at the party on time. What have you done?",
+    "answers": [
+      "Won a prize",
+      "The right thing",
+      "Something terrible to the host",
+      "Set a fine example that others will follow"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "She’s in a towel. The crisps are still in the bag. You’re going to have to hold the baby."
+  },
+  {
+    "id": "evl-023",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "What does “Help yourself to anything in the fridge” mean?",
+    "answers": [
+      "Water",
+      "Anything in the fridge",
+      "Everything, and take a bag for later",
+      "Nothing, there’s a camera and a lawyer behind the milk"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You touched the good cheese. She’ll be bringing it up at your funeral."
+  },
+  {
+    "id": "evl-024",
+    "category": "Everyday Life",
+    "difficulty": 2,
+    "question": "What do people do when a car alarm goes off?",
+    "answers": [
+      "Rush out bravely to protect the vehicle",
+      "Call for help, and wait with it until the owner comes",
+      "Gather in the street and form a neighbourhood patrol",
+      "Complain about it and hope it’s not theirs"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It’s been going since noon. The thief left hours ago, with a headache."
+  },
+  {
+    "id": "evl-025",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "What’s the universal sound of a middle-aged person sitting down?",
+    "answers": [
+      "The soft click of perfectly healthy knees",
+      "A noise previously made only by walruses",
+      "A cheerful whistle",
+      "Silence"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There’s a second noise for getting up again. It has two parts and a pause."
+  },
+  {
+    "id": "evl-026",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "You’ve told the hairdresser “I love it.” What do you do next?",
+    "answers": [
+      "Tell them, gently, that you’d like it a bit longer on top",
+      "Book the next one",
+      "Cry in the car and wash it at home",
+      "Tip normally and skip away, singing"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "You asked for a trim. You look like a boy king. You tipped thirty per cent."
+  },
+  {
+    "id": "evl-027",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "What’s the biggest lie on a CV?",
+    "answers": [
+      "“Works well under pressure”",
+      "The date of birth",
+      "“References available, and all of them adore me”",
+      "The name"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The printer jammed once, and he lay down in the corridor."
+  },
+  {
+    "id": "evl-028",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "You’re put on hold. What does the recording say?",
+    "answers": [
+      "“You’re next, and the person who answers will know everything”",
+      "“We’ve lost interest”",
+      "“Go home”",
+      "“Your call is important to us”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It’s so important that they’re saving it. They want to enjoy it later."
+  },
+  {
+    "id": "evl-029",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "What do adults really want for their birthday?",
+    "answers": [
+      "A pony",
+      "A surprise party with everybody they’ve ever met",
+      "To be sung to slowly by a restaurant full of strangers",
+      "For everyone to go home by ten"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The cake was lovely. The best part was the sound of the last car leaving."
+  },
+  {
+    "id": "evl-030",
+    "category": "Everyday Life",
+    "difficulty": 3,
+    "question": "How does a person carry the shopping in from the car?",
+    "answers": [
+      "With a small trolley bought for the purpose",
+      "All of it in one trip, even if a finger dies",
+      "A bag at a time, pausing to enjoy the evening air",
+      "They ask for help and accept it graciously"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fourteen bags, one trip, no circulation. The second trip is for the weak."
+  }
+]

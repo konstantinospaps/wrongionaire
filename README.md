@@ -1,0 +1,95 @@
+# Wrongionaire
+
+**The quiz where the truth gets you nowhere.** A satirical game show for the browser: the winning answer is the one that fits the stereotype, never the fact. Play alone for a million Wrongs, or live with up to ten friends.
+
+![The Wrongionaire title screen](docs/landing.jpg)
+
+| Solo Mode | Party Mode |
+|---|---|
+| ![A solo question beside the prize ladder](docs/solo.jpg) | ![A party answer being revealed to all players](docs/party-reveal.jpg) |
+| 15 questions, a prize ladder and three lifelines | 2 to 10 players in one room, on their own devices |
+
+## Features
+
+- **Real-time rooms.** Join by code or invite link. Everyone gets the same question, the same answer order and the same deadline.
+- **A server that referees.** Timing, scoring and turns are decided in the database, so a modified browser gains nothing.
+- **Reconnection.** Reload mid-question and you return to your seat, score and locked answer. If the host disappears, the room passes to someone else.
+- **Fresh questions.** Both modes deal questions the players have not seen first, then the ones seen longest ago.
+- **Finishing touches.** Keyboard play, layouts for phones and desktops, synthesised sound effects and a shareable result card.
+
+## Built with
+
+React 19, TypeScript, Tailwind CSS 4, Motion and Vite. Party Mode runs on Supabase: Postgres, Realtime and anonymous sign-in. Tests use Vitest and Playwright.
+
+## How Party Mode works
+
+```mermaid
+sequenceDiagram
+    participant A as Ana's browser
+    participant DB as Postgres functions
+    participant B as Bo's browser
+    A->>DB: submit_answer(question, choice)
+    Note over DB: lock the room, check the clock,<br/>score and store the answer
+    DB-->>A: new room state
+    DB-->>B: broadcast on the room's private channel
+    Note over A,B: the right answer is sent only at the reveal
+```
+
+There is no separate game server. The rules are Postgres functions in [`supabase/migrations`](supabase/migrations), and the browser displays the state they return.
+
+- **Hidden answers.** Browsers have no access to any table. They can only call the game's functions, which send the right answer and other players' choices at the reveal and not before.
+- **Races.** Each change locks its room first. One answer per player is a primary key, so twenty simultaneous clicks still count once.
+- **Fair clocks.** Speed points use the time an answer reaches the server. Each device estimates its offset from the server's clock, so countdowns agree.
+- **Missed messages.** Every state carries a version number, and a check-in every four seconds repairs whatever a dropped connection missed.
+- **No forged messages.** Players can listen to their room's channel but cannot send on it. Removing a player moves the room to a new channel.
+
+The client side of this is in [`src/party/RoomConnection.ts`](src/party/RoomConnection.ts).
+
+## Run it
+
+You need Node 20.19 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+That is enough for Solo Mode. Party Mode also needs Docker, for a local Supabase:
+
+```sh
+cp .env.example .env
+npm run seed
+npm run supabase:start
+npm run dev
+```
+
+**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, which Git ignores, and run it again.
+
+## Tests
+
+| Command | What it checks |
+|---|---|
+| `npm test` | Solo rules, lifelines, the server clock and every question |
+| `npm run test:party` | Rooms, timing, scoring, cheating and reconnection, with up to 16 simulated players |
+| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and a full four-player game |
+
+The last two need the local Supabase from the steps above. The browser tests also need Chrome; set `CHROME` to its path if it isn't found.
+
+## Where things are
+
+| Path | Holds |
+|---|---|
+| `src/game` | Solo rules, as pure functions |
+| `src/party` | The connection to a room |
+| `src/components`, `src/screens` | The interface |
+| `src/copy/en.ts` | All interface text, ready for other languages |
+| `src/lib` | Sound, high scores and the share card |
+| `supabase/migrations` | Tables, security and every multiplayer rule |
+
+## Put it online
+
+`npm run build` writes a static site to `dist`, which any host can serve. For Party Mode, create a Supabase project, then:
+
+1. Turn on anonymous sign-ins under Authentication, Sign In / Providers.
+2. Run the files in `supabase/migrations`, in order, then `supabase/seed.sql`, in the SQL editor.
+3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env`, or in the host's settings, before building.
