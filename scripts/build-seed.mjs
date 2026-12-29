@@ -19,9 +19,11 @@ const rows = readdirSync(dir)
       `array[${q.answers.map(text).join(', ')}], ${q.correctAnswerIndex}, ${text(q.explanation)})`,
   )
 
+// The 18+ version borrows the ordinary sample votes when it has none of its own.
+const samples = 'supabase/who-in-this-room.example.json'
 const vote = (file, category) =>
-  read(pick(`supabase/${file}.json`, `supabase/${file}.example.json`)).map(
-    (q) => `  (${text(q.id)}, ${text(category)}, 1, ${text(q.question)}, null, null, ${text(q.explanation)})`,
+  read(pick(`supabase/${file}.json`, samples)).map(
+    (q) => `  (${text(existsSync(new URL(`supabase/${file}.json`, root)) ? q.id : `${file}-${q.id}`)}, ${text(category)}, 1, ${text(q.question)}, null, null, ${text(q.explanation)})`,
   )
 const votes = [
   ...vote('who-in-this-room', 'Who in This Room?'),
