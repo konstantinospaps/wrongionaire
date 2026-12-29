@@ -2,7 +2,9 @@
 
 **The quiz where the truth gets you nowhere.** A satirical game show for the browser: the winning answer is the one that fits the stereotype, never the fact. Play alone for a million Wrongs, or live with up to ten friends.
 
-![The Wrongionaire title screen](docs/landing.jpg)
+**[Play it now at wrongionaire.netlify.app](https://wrongionaire.netlify.app)**
+
+[![The Wrongionaire title screen](docs/landing.jpg)](https://wrongionaire.netlify.app)
 
 | Solo Mode | Party Mode |
 |---|---|
