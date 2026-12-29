@@ -138,7 +138,7 @@ describe('rules of the room', () => {
   it('rejects bad settings, names and codes', async () => {
     const [ana] = (await newRoom('Ana', 'Bo')) as [Player]
     const s = room(ana).settings
-    for (const bad of [{ questionCount: 500 }, { seconds: 1 }, { categories: [] }, { categories: ['Nope'] }, { categories: ['Who in This Room?'] }, { mode: 'chaos' }]) {
+    for (const bad of [{ questionCount: 500 }, { seconds: 1 }, { categories: [] }, { categories: ['Nope'] }, { categories: ['Who in This Room?'] }, { categories: ['Who in This Room? 18+'] }, { mode: 'chaos' }]) {
       expect(await code(ana.link.updateSettings({ ...s, ...bad } as typeof s))).toBe('BAD_SETTINGS')
     }
     const bo = await newPlayer('x')

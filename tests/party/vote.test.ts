@@ -7,7 +7,7 @@ type Trio = [Player, Player, Player]
 
 async function voteRoom(...names: string[]) {
   const players = await newRoom(...names)
-  await players[0]!.link.updateSettings({ ...room(players[0]!).settings, mode: 'room', speedBonus: false })
+  await players[0]!.link.updateSettings({ ...room(players[0]!).settings, mode: 'room', speedBonus: false, trials: false })
   return players
 }
 async function open(players: Player[]) {
@@ -111,7 +111,7 @@ describe('who in this room?', () => {
   it('deals unseen questions first when the group opens another room', async () => {
     const players = await voteRoom('Ana', 'Bo', 'Cy')
     const [ana] = players as Trio
-    const { rows: bank } = await db.query(`select id from questions where category = 'Who in This Room?' order by id`)
+    const { rows: bank } = await db.query(`select id from questions where active and category = 'Who in This Room?' order by id`)
     const [fresh, seen] = [bank.slice(0, 10), bank.slice(10)]
     expect(seen.length).toBeGreaterThan(0)
     await db.query(
@@ -119,6 +119,32 @@ describe('who in this room?', () => {
     await ana.link.start()
     const { rows } = await db.query(`select question_id as id from room_questions where room_id = $1 order by 1`, [room(ana).roomId])
     expect(rows).toEqual(fresh)
+  })
+})
+
+describe('the 18+ version', () => {
+  it('says so to everyone, and keeps the two sets of questions apart', async () => {
+    const players = await newRoom('Ana', 'Bo', 'Cy')
+    const [ana, bo] = players as Trio
+    const used = async () => (await db.query(
+      `select distinct q.category from room_questions r join questions q on q.id = r.question_id
+       where r.room_id = $1 and r.game_no = $2`, [room(ana).roomId, room(ana).gameNo])).rows.map((r) => r.category)
+    await ana.link.updateSettings({ ...room(ana).settings, mode: 'adult' })
+    await until(() => room(bo).settings.mode === 'adult')
+    await open(players)
+    expect(room(bo).question!.category).toBe('Who in This Room? 18+')
+    expect(await used()).toEqual(['Who in This Room? 18+'])
+  })
+
+  it('never deals 18+ questions to the normal version, also after switching back', async () => {
+    const players = await voteRoom('Ana', 'Bo', 'Cy')
+    const [ana] = players as Trio
+    await ana.link.updateSettings({ ...room(ana).settings, mode: 'adult' })
+    await ana.link.updateSettings({ ...room(ana).settings, mode: 'room' })
+    await open(players)
+    expect(room(ana).settings.mode).toBe('room')
+    const { rows } = await db.query(`select distinct q.category from room_questions r join questions q on q.id = r.question_id where r.room_id = $1`, [room(ana).roomId])
+    expect(rows).toEqual([{ category: 'Who in This Room?' }])
   })
 })
 

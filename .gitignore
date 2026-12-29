@@ -13,3 +13,5 @@ test-results
 supabase/questions/
 supabase/seed.sql
 supabase/who-in-this-room.json
+supabase/who-in-this-room-18.json
+supabase/retired-questions.json

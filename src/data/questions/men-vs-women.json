@@ -418,5 +418,201 @@
     ],
     "correctAnswerIndex": 0,
     "explanation": "The arm fell off in March. He’s giving it a few weeks to see if it settles."
+  },
+  {
+    "id": "mvw-031",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who can’t parallel park?",
+    "answers": [
+      "Men",
+      "Women",
+      "Nobody, it’s a myth put about by kerbs",
+      "Taxi drivers"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There was room for a bus. She drove round the block and parked in another district."
+  },
+  {
+    "id": "mvw-032",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who never admits to being lost?",
+    "answers": [
+      "Men",
+      "Tourists with paper maps",
+      "Women",
+      "Pigeons"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "They’re in the sea. He says it’s a shortcut."
+  },
+  {
+    "id": "mvw-033",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who takes two hours in the bathroom?",
+    "answers": [
+      "Men",
+      "Whoever has the good book",
+      "The plumber",
+      "Women"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He grew a beard waiting. By the time she came out, she liked it."
+  },
+  {
+    "id": "mvw-034",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Who thinks they could land a plane in an emergency?",
+    "answers": [
+      "Actual pilots",
+      "People who’ve read the safety card",
+      "Men",
+      "Women"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He once parked a caravan. He feels that the skills carry over."
+  },
+  {
+    "id": "mvw-035",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Who starts an argument in a dream and stays angry when they wake up?",
+    "answers": [
+      "Women",
+      "Dogs",
+      "Whoever slept on the left",
+      "Men"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He apologised. He still doesn’t know who Vanessa is, and neither does she."
+  },
+  {
+    "id": "mvw-036",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Who pees on the seat?",
+    "answers": [
+      "The cat, according to him",
+      "Nobody will ever know",
+      "Women",
+      "Men"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He’s been aiming at it for forty years. The seat is still winning."
+  },
+  {
+    "id": "mvw-037",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Who cries, wins the argument, and is hungry five minutes later?",
+    "answers": [
+      "Both, but at different restaurants",
+      "Lawyers",
+      "Women",
+      "Men"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He’s still working out what he admitted to. She’s ordered for two."
+  },
+  {
+    "id": "mvw-038",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What is a man without a woman?",
+    "answers": [
+      "A poet",
+      "A bin bag with a phone charger",
+      "Free at last",
+      "Exactly the same man, but better rested"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He’s had the same towel since the break-up. It can stand by itself now."
+  },
+  {
+    "id": "mvw-039",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "What is a woman without a man?",
+    "answers": [
+      "Fine, and with a bed to herself",
+      "Unable to open jars or start the car",
+      "Lost",
+      "Waiting patiently by the window"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She sleeps diagonally now. She bought a jar opener. It doesn’t snore."
+  },
+  {
+    "id": "mvw-040",
+    "category": "Men vs Women",
+    "difficulty": 3,
+    "question": "Who runs the world?",
+    "answers": [
+      "Women",
+      "Neither, it’s run by a committee of cats",
+      "Men",
+      "Men think they do, and women let them"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He’s the head of the house. She told him so, and she told him to be quiet about it."
+  },
+  {
+    "id": "rid-007",
+    "category": "Men vs Women",
+    "difficulty": 2,
+    "question": "Men are suddenly able to give birth. What changes first?",
+    "answers": [
+      "Fewer baby showers",
+      "Nothing at all",
+      "Everyone gets a commemorative mug and moves on",
+      "Maternity leave becomes nine years"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There’s a monument in every town, an annual parade, and he’d still like you to know it hurt."
+  },
+  {
+    "id": "rid-031",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "God made man first. Why?",
+    "answers": [
+      "He was in a hurry",
+      "Men are more important",
+      "He had some clay left over from the hippo",
+      "Everyone makes a rough draft"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Then he looked at it for a while, and said “Right. Let’s do that properly.”"
+  },
+  {
+    "id": "rid-032",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "God made woman last. Why?",
+    "answers": [
+      "He was saving the best rib",
+      "He didn’t want any advice",
+      "He’d lost the instructions",
+      "He ran out of men"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She arrived on day six. By day seven, the light had been moved twice."
+  },
+  {
+    "id": "rid-033",
+    "category": "Men vs Women",
+    "difficulty": 1,
+    "question": "Why did the three wise men get lost?",
+    "answers": [
+      "They’d stopped to look at a museum",
+      "Camels can’t read",
+      "They were men, and they refused to ask",
+      "The star was broken"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Three wise women would’ve asked, arrived on time, and brought nappies."
   }
 ]

@@ -18,7 +18,7 @@ export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () =
       <main>
         <section className="gutter mx-auto flex min-h-[calc(100dvh-3.75rem)] max-w-5xl flex-col items-center justify-center pb-[17vh] text-center">
           <Emblem bulbs className="size-[clamp(7.5rem,24vh,15rem)] animate-pop drop-shadow-[0_18px_40px_rgb(0_0_0/.6)]" />
-          <Wordmark className="mt-5 animate-rise text-[clamp(2.4rem,10.5vw,6.5rem)]" />
+          <Wordmark className="mt-5 animate-rise text-[clamp(1.9rem,10.5vw,6.5rem)]" />
           <h1 className="mt-3 max-w-2xl animate-rise font-display text-[clamp(1.35rem,3.4vw,2.1rem)] leading-tight font-semibold">{t.landing.headline}</h1>
           <p className="mt-3 max-w-xl animate-rise text-haze sm:text-lg">{t.landing.intro}</p>
           <div className="mt-6 flex w-full max-w-md animate-rise flex-col gap-3 sm:flex-row">

@@ -1,7 +1,8 @@
 import type { Page } from 'playwright-core'
 import { afterAll, beforeAll, expect, it } from 'vitest'
 import { db } from '../party/helpers'
-import { DESKTOP, openTheatre, overflows, PHONE } from './helpers'
+import { openTheatre, overflows, PHONE } from './helpers'
+import { openRoomIn, reach, skip } from './room'
 
 let theatre: Awaited<ReturnType<typeof openTheatre>>
 beforeAll(async () => { theatre = await openTheatre() }, 30_000)
@@ -10,37 +11,11 @@ afterAll(() => theatre.close())
 const texts = (pages: Page[], selector: string) => Promise.all(pages.map((p) => p.locator(selector).first().textContent()))
 const same = (values: unknown[]) => new Set(values.map((v) => JSON.stringify(v))).size === 1
 
-async function openRoom(names: string[]): Promise<{ host: Page; guests: [Page, ...Page[]]; pages: Page[]; code: string }> {
-  const host = await theatre.page(DESKTOP)
-  await host.getByRole('button', { name: 'Play with friends' }).first().click()
-  await host.getByLabel('Your name').fill(names[0]!)
-  await host.getByRole('button', { name: 'Open a new room' }).click()
-  const code = (await host.locator('[data-room-code]').textContent())!
-  await host.getByRole('button', { name: 'Copy invite link' }).click()
-  const invite = await host.evaluate(() => navigator.clipboard.readText())
-  expect(invite).toBe(`${theatre.url}#join-${code}`)
-  const guests: Page[] = []
-  for (const name of names.slice(1)) {
-    const page = await theatre.page(PHONE, `#join-${code}`)
-    await page.getByLabel('Your name').fill(name)
-    await page.getByRole('button', { name: 'Join room' }).click()
-    await page.locator('[data-room-code]').waitFor()
-    guests.push(page)
-  }
-  return { host, guests: guests as [Page, ...Page[]], pages: [host, ...guests], code }
-}
+const openRoom = (names: string[]) => openRoomIn(theatre, names)
 const intendedText = async (code: string) => (await db.query(
   `select q.answers[q.correct_answer_index + 1] as text from rooms r
    join room_questions rq on rq.room_id = r.id and rq.game_no = r.game_no and rq.position = r.position
    join questions q on q.id = rq.question_id where r.code = $1`, [code])).rows[0].text as string
-const skip = (code: string) => db.query(`update rooms set phase_ends_at = clock_timestamp() where code = $1`, [code])
-/** Waits for a phase, hurrying the server's clock along instead of sitting it out. */
-async function reach(pages: Page[], code: string, phase: string, position: number) {
-  const at = `[data-phase=${phase}][data-position="${position}"]`
-  const pause = setTimeout(() => void skip(code), 300)
-  await Promise.all(pages.map((p) => p.locator(at).waitFor()))
-  clearTimeout(pause)
-}
 
 it('runs a real ten-question game in four browsers, through a reload, a podium and a rematch', async () => {
   const { host, guests, pages, code } = await openRoom(['Ana', 'Bo', 'Cy', 'Di'])
@@ -107,7 +82,7 @@ it('runs a real ten-question game in four browsers, through a reload, a podium a
   for (const page of pages) expect(await overflows(page)).toBe(0)
   await bo.getByRole('button', { name: 'Share result' }).click()
   await bo.locator('dialog img').waitFor()
-  await bo.getByRole('button', { name: 'Close' }).click()
+  await bo.getByRole('button', { name: 'Close', exact: true }).click()
 
   await bo.getByRole('button', { name: 'I want a rematch' }).click()
   await host.getByText('1 player wants a rematch.').waitFor()
@@ -120,6 +95,7 @@ it('plays "Who in this room?" with a question written by a guest', async () => {
   const { host, guests, pages, code } = await openRoom(['Ana', 'Bo', 'Wolfeschlegelst'])
   const [bo, cy] = guests as [Page, Page]
   await host.getByRole('button', { name: 'Who in this room?' }).click()
+  await host.getByRole('group', { name: 'Defend yourself' }).getByRole('button', { name: 'Off' }).click()
   await bo.getByLabel('Who is most likely to…').fill('marry a llama?')
   await bo.getByRole('button', { name: 'Add', exact: true }).click()
   await bo.locator('[data-own-question]', { hasText: 'Who is most likely to marry a llama?' }).waitFor()
@@ -128,6 +104,12 @@ it('plays "Who in this room?" with a question written by a guest', async () => {
   for (const page of pages) expect(await overflows(page)).toBe(0)
   await cy.setViewportSize({ width: 320, height: 640 }) // the smallest phone, for the whole game
   expect(await overflows(cy)).toBe(0)
+  await host.getByRole('button', { name: '18+' }).click()
+  await cy.getByText('Adults only, 18+').waitFor()
+  expect(await overflows(cy)).toBe(0)
+  await theatre.shot(cy, 'adult-lobby')
+  await host.getByRole('button', { name: 'Who in this room?' }).click()
+  await cy.getByText('The answers are you lot').waitFor()
   await theatre.shot(bo, 'vote-lobby')
   await theatre.shot(host, 'vote-lobby-host')
   for (const page of guests) await page.getByRole('button', { name: 'I’m ready' }).click()

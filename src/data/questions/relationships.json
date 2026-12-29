@@ -294,20 +294,6 @@
     "explanation": "One was ivory and one was eggshell. He chose the wrong one."
   },
   {
-    "id": "rel-022",
-    "category": "Relationships",
-    "difficulty": 2,
-    "question": "Couples share a single phone charger. What is it called?",
-    "answers": [
-      "A symbol of trust, blessed at the wedding",
-      "The front line",
-      "A cable",
-      "A sensible arrangement"
-    ],
-    "correctAnswerIndex": 1,
-    "explanation": "Hers was on nine per cent. His was on eight. Lawyers were on standby."
-  },
-  {
     "id": "rel-023",
     "category": "Relationships",
     "difficulty": 2,
@@ -392,20 +378,6 @@
     "explanation": "He’d like it noted that they’re all alive, and that one of them is wearing trousers."
   },
   {
-    "id": "rel-029",
-    "category": "Relationships",
-    "difficulty": 3,
-    "question": "What is the true purpose of a joint bank account?",
-    "answers": [
-      "To find out about the other person’s lunches",
-      "Paying the rent together, and on the first of the month",
-      "Saving",
-      "Building a future on a foundation of trust"
-    ],
-    "correctAnswerIndex": 0,
-    "explanation": "“Who is ‘Big Tony’s Rib Shack’, and why eleven times?”"
-  },
-  {
     "id": "rel-030",
     "category": "Relationships",
     "difficulty": 3,
@@ -418,5 +390,313 @@
     ],
     "correctAnswerIndex": 3,
     "explanation": "The story was about nearly drowning. We’re still trying to establish the day."
+  },
+  {
+    "id": "rel-031",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Who wears the trousers in the house?",
+    "answers": [
+      "They take turns, by season",
+      "He does",
+      "Nobody, it’s a warm house",
+      "She does, and she bought his, too"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He makes all the big decisions. There hasn’t been a big one yet. She’d have told him."
+  },
+  {
+    "id": "rel-032",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Who cheats and gets caught within the hour?",
+    "answers": [
+      "Chess players",
+      "Men",
+      "Women",
+      "Nobody, love always wins"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He told her he was at Steve’s. Steve was in their kitchen, eating soup."
+  },
+  {
+    "id": "rel-033",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Who cheats and never gets caught?",
+    "answers": [
+      "Nobody, the truth comes out",
+      "Magicians",
+      "Women",
+      "Men"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He only knows that she’s joined a book club. There are no books in the house."
+  },
+  {
+    "id": "rel-034",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What does a husband turn into after the wedding?",
+    "answers": [
+      "Another child",
+      "Her closest adviser on all matters",
+      "A morning person",
+      "A better man"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’s got three kids. She gave birth to two of them."
+  },
+  {
+    "id": "rel-035",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "Why did he marry her?",
+    "answers": [
+      "Destiny",
+      "His mother was tired of the laundry",
+      "They shared a deep love of the theatre",
+      "Her mind"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There was a small handover ceremony. The iron was passed from hand to hand."
+  },
+  {
+    "id": "rel-036",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "Why did she marry him?",
+    "answers": [
+      "His abs",
+      "His calm way of explaining the offside rule",
+      "She thought she could fix him",
+      "He was perfect as he was"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Twenty years on, he’s still in pieces on the garage floor."
+  },
+  {
+    "id": "rel-037",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What does a mother-in-law bring when she visits?",
+    "answers": [
+      "A bottle of wine and an open mind",
+      "A return ticket for the same day",
+      "Peace",
+      "Criticism and a casserole"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "“You’ve put on weight. Eat.” She did both in one breath."
+  },
+  {
+    "id": "rel-038",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What’s the leading cause of divorce?",
+    "answers": [
+      "Marriage",
+      "Money",
+      "Growing apart, slowly, over many years",
+      "Differences over wallpaper"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It’s present in a hundred per cent of cases. Scientists are begging people to be careful."
+  },
+  {
+    "id": "rel-039",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does a man lose in the divorce?",
+    "answers": [
+      "His accent",
+      "Everything except the car payments",
+      "Nothing, they split it like adults",
+      "A few books, and he gains perspective"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He kept the air fryer. He sleeps beside it."
+  },
+  {
+    "id": "rel-040",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "How does a woman win every fight?",
+    "answers": [
+      "Facts",
+      "She raises a calm point and waits",
+      "By letting him go first, out of kindness",
+      "She remembers 2011"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It was a Tuesday, it was raining, and he was wearing the blue shirt. Case closed."
+  },
+  {
+    "id": "rel-041",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "Who decides what they both think?",
+    "answers": [
+      "He does",
+      "They vote on it",
+      "Their therapist",
+      "She does"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "“We don’t like jazz,” she said. He’s got a saxophone in the attic."
+  },
+  {
+    "id": "rel-042",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does “What are you thinking about?” get out of a man?",
+    "answers": [
+      "A long talk about where they’re heading",
+      "“Nothing”, and it’s true",
+      "“You, always”",
+      "The truth, in detail"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She’s been wondering about it for two days. He was wondering if ducks have knees."
+  },
+  {
+    "id": "rel-043",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What does a couple fight about in the car?",
+    "answers": [
+      "His driving and her directions",
+      "Whether to stop and enjoy the view",
+      "Whose turn it is to sleep",
+      "The music"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "“Turn left. LEFT. The other left.” They’re going to a wedding."
+  },
+  {
+    "id": "rel-044",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does she do when he says “I’m just going out with the boys”?",
+    "answers": [
+      "Asks if they need a lift home",
+      "Goes to bed early",
+      "Says “Have fun” and means “Don’t you dare”",
+      "Packs him some snacks"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He had the worst good time of his life."
+  },
+  {
+    "id": "rel-045",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "Who says sorry first?",
+    "answers": [
+      "Nobody, they talk it through like adults",
+      "She does",
+      "He does, without knowing why",
+      "Whoever’s to blame"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "“What are you sorry FOR?” she asked. That was the real exam."
+  },
+  {
+    "id": "rel-046",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What does a new couple call each other?",
+    "answers": [
+      "Nothing yet, it’s too early for that",
+      "By their first names",
+      "“Partner”",
+      "“Baby”, in front of everyone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Their friends are eating. Their friends have stopped eating."
+  },
+  {
+    "id": "rel-047",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does a married couple call each other?",
+    "answers": [
+      "“My treasure”",
+      "“Are you listening to me?”",
+      "By the names they used on their honeymoon",
+      "“Darling”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He answered to it straight away. It’s basically his name now."
+  },
+  {
+    "id": "rel-048",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What does he do when she’s on a diet?",
+    "answers": [
+      "Orders a pizza and offers her some",
+      "Cooks something light for them both",
+      "Joins her",
+      "Hides the biscuits"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She ate half of it. That was his fault as well."
+  },
+  {
+    "id": "rel-049",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "What’s in their shared photo album?",
+    "answers": [
+      "An equal number of each",
+      "Landscapes",
+      "Mostly pictures of the food",
+      "300 of her, and one of him with his eyes shut"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He took all three hundred. “Again. You’ve cut my feet off.”"
+  },
+  {
+    "id": "rel-050",
+    "category": "Relationships",
+    "difficulty": 3,
+    "question": "What does a woman do to a man’s wardrobe?",
+    "answers": [
+      "She borrows a tie",
+      "Throws out half while he’s at work",
+      "Nothing",
+      "Adds a few things and asks what he thinks"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "“Have you seen my green jumper?” She has. For the last time."
+  },
+  {
+    "id": "rel-051",
+    "category": "Relationships",
+    "difficulty": 1,
+    "question": "What does the couple with matching jackets want?",
+    "answers": [
+      "A discount for buying two",
+      "To be left alone with their thoughts",
+      "To be asked how they met",
+      "Warmth"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It was on a hike. You’ll hear about the hike. There are slides."
+  },
+  {
+    "id": "rel-052",
+    "category": "Relationships",
+    "difficulty": 2,
+    "question": "Who gets the last word?",
+    "answers": [
+      "She does, even if she has to follow him",
+      "He does",
+      "The children",
+      "Neither, they leave it there and go to bed"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’d left the room. He’d left the house. His phone buzzed."
   }
 ]

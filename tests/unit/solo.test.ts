@@ -33,12 +33,14 @@ describe('dealing', () => {
     expect(slots.size).toBe(4)
   })
 
-  it('repeats nothing for twelve games in a row, then brings back the oldest first', () => {
+  it('repeats nothing for fifteen games in a row, then brings back the oldest first', () => {
     const seen: string[] = []
-    for (let n = 0; n < 12; n++) seen.push(...newGame(bank, n, seen).questions.map((q) => q.id))
-    expect(new Set(seen).size).toBe(180)
+    for (let n = 0; n < 15; n++) seen.push(...newGame(bank, n, seen).questions.map((q) => q.id))
+    expect(new Set(seen).size).toBe(225)
     const next = newGame(bank, 99, seen).questions.map((q) => q.id)
-    expect([...next].sort()).toEqual(seen.slice(0, 15).sort())
+    const repeats = next.filter((id) => seen.includes(id))
+    expect(next.length - repeats.length).toBeGreaterThan(0) // the last unseen ones go first
+    for (const id of repeats) expect(seen.indexOf(id)).toBeLessThan(15)
   })
 
   it('swaps in an unseen question too', () => {

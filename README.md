@@ -6,14 +6,15 @@
 
 [![The Wrongionaire title screen](docs/landing.jpg)](https://wrongionaire.netlify.app)
 
-| Solo Mode | Party Mode |
-|---|---|
-| ![A solo question beside the prize ladder](docs/solo.jpg) | ![A party answer being revealed to all players](docs/party-reveal.jpg) |
-| 15 questions, a prize ladder and three lifelines | 2 to 10 players in one room, on their own devices |
+| Solo Mode | Party Mode | Defend yourself |
+|---|---|---|
+| ![A solo question beside the prize ladder](docs/solo.jpg) | ![A party answer being revealed to all players](docs/party-reveal.jpg) | ![A player on trial, with an objection buzzer](docs/trial.jpg) |
+| 15 questions, a prize ladder and three lifelines | 2 to 10 players in one room, on their own devices | The room picks a culprit, who gets 30 seconds to talk |
 
 ## Features
 
-- **Two party games.** In the quiz, the stereotype wins. In "Who in this room?", the answers are the players: everyone votes in secret and the majority is right. Players can write their own questions for it.
+- **Two party games.** In the quiz, the stereotype wins. In "Who in this room?", the answers are the players: everyone votes in secret and the majority is right. Players can write their own questions for it, and there is an 18+ version.
+- **Defend yourself.** When the room gangs up on someone, they get 30 seconds to talk their way out. The others can object, then judge in secret. The guilty wear a badge for the rest of the game.
 - **Real-time rooms.** Join by code or invite link. Everyone gets the same question, the same answer order and the same deadline.
 - **A server that referees.** Timing, scoring and turns are decided in the database, so a modified browser gains nothing.
 - **Reconnection.** Reload mid-question and you return to your seat, score and locked answer. If the host disappears, the room passes to someone else.
@@ -67,15 +68,15 @@ npm run supabase:start
 npm run dev
 ```
 
-**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions and a few [sample votes](supabase/who-in-this-room.example.json) in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, and votes in `supabase/who-in-this-room.json`. Git ignores both. Then run it again.
+**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions and sample votes ([standard](supabase/who-in-this-room.example.json) and [18+](supabase/who-in-this-room-18.example.json)) in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, and votes in `supabase/who-in-this-room.json` and `supabase/who-in-this-room-18.json`. Git ignores them all. Then run it again.
 
 ## Tests
 
 | Command | What it checks |
 |---|---|
 | `npm test` | Solo rules, lifelines, the server clock and every question |
-| `npm run test:party` | Rooms, timing, scoring, votes, cheating and reconnection, with up to 16 simulated players |
-| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and full games of both party modes |
+| `npm run test:party` | Rooms, timing, scoring, votes, trials, cheating and reconnection, with up to 16 simulated players |
+| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and full games of the party modes |
 
 The last two need the local Supabase from the steps above. The browser tests also need Chrome; set `CHROME` to its path if it isn't found.
 

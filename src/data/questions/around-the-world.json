@@ -1,0 +1,450 @@
+[
+  {
+    "id": "soc-031",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "Who’s late?",
+    "answers": [
+      "The Swiss train",
+      "The Japanese businessman",
+      "The Greek",
+      "The German"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He said eight. It’s ten. He’s just called to say that he’s leaving, and he’s calling from the bath."
+  },
+  {
+    "id": "soc-032",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "Who was there twenty minutes early and is now angry?",
+    "answers": [
+      "The Brazilian",
+      "The German",
+      "The Spaniard",
+      "The Greek"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He’d reserved a sunbed for the meeting. With a towel. In March."
+  },
+  {
+    "id": "soc-033",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What happens when you tie an Italian’s hands?",
+    "answers": [
+      "He escapes",
+      "He asks for them to be tied more tightly",
+      "He calls his lawyer",
+      "He can’t speak"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He tried to say “good morning”. He dislocated a shoulder."
+  },
+  {
+    "id": "soc-034",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does an Englishman do on holiday in Spain?",
+    "answers": [
+      "Orders a full English breakfast",
+      "Joins the locals for a quiet siesta",
+      "Learns Spanish",
+      "Visits every cathedral"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’s flown two thousand kilometres for beans on toast."
+  },
+  {
+    "id": "soc-035",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does a French waiter do when you order in French?",
+    "answers": [
+      "Corrects you kindly",
+      "Brings you a free dessert",
+      "He weeps with joy",
+      "Answers in English, with pain in his eyes"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You said “bonjour”. He heard a crime."
+  },
+  {
+    "id": "soc-036",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does an American ask in Rome?",
+    "answers": [
+      "“How do you keep it so small and cosy?”",
+      "“May I just look?”",
+      "“Is there a bigger one?”",
+      "“What’s the Latin for that?”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It was the Colosseum. He also asked what time they switch it on."
+  },
+  {
+    "id": "soc-037",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does a Swede do when he’s furious?",
+    "answers": [
+      "He shouts",
+      "Sighs, but outdoors",
+      "Declares war on Denmark, in writing",
+      "Throws a plate"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He closed the door slightly firmly. The neighbours have written a book about it."
+  },
+  {
+    "id": "soc-038",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What do you call a Greek without an opinion?",
+    "answers": [
+      "Asleep",
+      "Swiss",
+      "Polite",
+      "A statue, and there’s one in the museum"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He even has two while he’s sleeping. He’s shouting them."
+  },
+  {
+    "id": "soc-039",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a Greek mother consider “leaving home”?",
+    "answers": [
+      "Marriage",
+      "Moving abroad",
+      "Moving to the flat upstairs",
+      "Turning eighteen and finding a job"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He’s forty-two. She lowers the food in a basket."
+  },
+  {
+    "id": "soc-040",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What happens if two Dutch people find a coin?",
+    "answers": [
+      "They give it to charity",
+      "That’s how they invented copper wire",
+      "They hand it in at the police station",
+      "They share it"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "They’re both still pulling. It reaches Belgium now."
+  },
+  {
+    "id": "wld-001",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "Who brings food for forty when six people are coming?",
+    "answers": [
+      "The Greek mother",
+      "The Swedish host",
+      "The Dutch neighbour",
+      "The British aunt"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’s worried it won’t be enough. She’s ordered pizza as well."
+  },
+  {
+    "id": "wld-002",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a Brit see and immediately join?",
+    "answers": [
+      "A dance",
+      "An argument about football tactics",
+      "A queue",
+      "A revolution"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He doesn’t know what it’s for. He’s just happy to be fourth."
+  },
+  {
+    "id": "wld-003",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does a German do at a red light at 3 a.m. with no cars around?",
+    "answers": [
+      "Crosses",
+      "Waits",
+      "Calls a taxi to the other side",
+      "Looks both ways and runs"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "There isn’t a car for ten kilometres. Rules are rules."
+  },
+  {
+    "id": "wld-004",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does an Italian say about your spaghetti?",
+    "answers": [
+      "“Just like home”",
+      "“A little ketchup would help”",
+      "“Delicious!”",
+      "“You broke it?”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You snapped it in half to fit the pan. He had to sit down."
+  },
+  {
+    "id": "wld-005",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a French person say first to any idea?",
+    "answers": [
+      "“Brilliant!”",
+      "“Non”",
+      "“Why not?”",
+      "“Let me think about it over the weekend”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He agreed in the end. But first, non."
+  },
+  {
+    "id": "wld-006",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does “See you at nine” mean in Greece?",
+    "answers": [
+      "Arrive ten minutes early",
+      "It means breakfast, not dinner",
+      "Leave the house at ten",
+      "Be there at nine"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The host isn’t dressed at nine. The host would be offended."
+  },
+  {
+    "id": "wld-007",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does a Canadian say when you bump into him?",
+    "answers": [
+      "“Sorry”",
+      "“What’s your problem?”",
+      "“Careful!”",
+      "“I’ll need your insurance details”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You hit him with a trolley. He offered you his gloves."
+  },
+  {
+    "id": "wld-008",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does an Australian call a spider the size of a plate?",
+    "answers": [
+      "“A reason to move house”",
+      "“An emergency”",
+      "“Something I’d like to report”",
+      "“Harmless, mate”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It lives behind the toilet. It has a name, and it’s Kevin."
+  },
+  {
+    "id": "wld-009",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does a Dutch host serve with the coffee?",
+    "answers": [
+      "A full cake",
+      "A choice of pastries",
+      "One biscuit, and then the tin closes",
+      "Whatever you’d like, just ask"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "You looked at the tin. The tin went back in the cupboard."
+  },
+  {
+    "id": "wld-010",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does an American talk to on the bus?",
+    "answers": [
+      "Nobody",
+      "The driver, but only in an emergency",
+      "His phone, very quietly",
+      "Everyone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You now know about his job, his knee and his cousin in Ohio."
+  },
+  {
+    "id": "wld-011",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What time does a Spaniard eat dinner?",
+    "answers": [
+      "Six o’clock",
+      "When everybody else is asleep",
+      "He eats it at lunchtime",
+      "Half past seven, with the news"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "You sat down at eight. The waiter asked if you were there for lunch."
+  },
+  {
+    "id": "wld-012",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What do two Greeks discuss over one coffee?",
+    "answers": [
+      "Politics, for three hours",
+      "Nothing, they’re in a hurry",
+      "The bill",
+      "The coffee"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cups have been empty since eleven. The government’s fallen twice."
+  },
+  {
+    "id": "wld-013",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does an Italian man wear to take the bins out?",
+    "answers": [
+      "An old football shirt",
+      "Pyjamas",
+      "Whatever was on the chair",
+      "Better clothes than you wore to your wedding"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The shoes match the belt. The belt matches the bin."
+  },
+  {
+    "id": "wld-014",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a Swiss train do when it’s one minute late?",
+    "answers": [
+      "Apologises in four languages",
+      "Nothing",
+      "Blames the leaves on the line",
+      "It leaves again"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The passengers looked at their watches. Somebody gasped."
+  },
+  {
+    "id": "wld-015",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does a Finn call a lively conversation?",
+    "answers": [
+      "A party",
+      "Two sentences",
+      "Shouting",
+      "Something that happens in Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "“Cold.” “Yes.” They’ll need the rest of the week to recover."
+  },
+  {
+    "id": "wld-016",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What does a British person do instead of complaining?",
+    "answers": [
+      "Complains",
+      "Asks for the money back",
+      "Says it was lovely, then never comes back",
+      "Writes the chef a list of ideas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The soup was cold and the chair broke. “Lovely, thank you.”"
+  },
+  {
+    "id": "wld-017",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a Greek say when he’s asked for directions?",
+    "answers": [
+      "“Straight on, you can’t miss it”, without knowing",
+      "“I’m not from here”",
+      "“I’ll look it up”",
+      "“I don’t know”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "You missed it. He’d never heard of it. He just wanted to help."
+  },
+  {
+    "id": "wld-018",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "What does a German pack for a one-hour walk?",
+    "answers": [
+      "Nothing",
+      "Water",
+      "Full mountain equipment",
+      "A sandwich, in case he meets somebody"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It’s a park. There’s a café. He’s got a rope."
+  },
+  {
+    "id": "wld-019",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "What must you never order in Italy?",
+    "answers": [
+      "The wine of the house",
+      "A cappuccino after lunch",
+      "Whatever the waiter recommends",
+      "An espresso"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It was four in the afternoon. The barista asked if you were ill."
+  },
+  {
+    "id": "wld-020",
+    "category": "Around the World",
+    "difficulty": 3,
+    "question": "What does a Japanese host say when you use chopsticks badly?",
+    "answers": [
+      "“Watch me and do the same”",
+      "“Would you like a fork?”",
+      "“Stop”",
+      "“You’re so good at that!”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The rice is on your shoulder. He’s still nodding kindly."
+  },
+  {
+    "id": "wld-021",
+    "category": "Around the World",
+    "difficulty": 1,
+    "question": "How does a Dane spend a romantic evening?",
+    "answers": [
+      "Shouting from a balcony",
+      "Dancing on the table",
+      "Dinner at eleven, then a nightclub",
+      "Forty candles and a blanket"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "They call it hygge. The fire brigade calls it something else."
+  },
+  {
+    "id": "wld-022",
+    "category": "Around the World",
+    "difficulty": 2,
+    "question": "How does a Greek end a phone call with his mother?",
+    "answers": [
+      "He doesn’t, she does, after an hour",
+      "He hangs up quickly",
+      "“Bye”",
+      "He sends her a message instead"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He’s said goodbye nine times. Has he eaten? Is he wearing a jacket?"
+  }
+]

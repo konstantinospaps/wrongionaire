@@ -108,7 +108,7 @@ describe('a full game', () => {
       await allIn(players, 'finished')
       return asked
     }
-    await ana.link.updateSettings({ mode: 'quiz', questionCount: 15, seconds: 30, categories: ['Dating'], speedBonus: false })
+    await ana.link.updateSettings({ mode: 'quiz', questionCount: 15, seconds: 30, categories: ['Dating'], speedBonus: false, trials: true })
     const first = await play(15)
     expect(new Set(first).size).toBe(15)
 
@@ -116,7 +116,7 @@ describe('a full game', () => {
     await ana.link.rematch()
     await allIn(players, 'lobby')
     expect(room(bo).players.map((p) => [p.score, p.ready])).toEqual([[0, true], [0, true]])
-    await ana.link.updateSettings({ mode: 'quiz', questionCount: 10, seconds: 30, categories: ['Dating', 'Relationships'], speedBonus: false })
+    await ana.link.updateSettings({ mode: 'quiz', questionCount: 10, seconds: 30, categories: ['Dating', 'Relationships'], speedBonus: false, trials: true })
     const second = await play(10)
     // Plenty of unseen questions of each difficulty remain, so none need repeat.
     expect(second.filter((q) => first.includes(q))).toEqual([])
@@ -128,9 +128,10 @@ describe('a full game', () => {
     await db.query(
       `insert into player_seen (user_id, question_id)
        select u, id from unnest($1::uuid[]) u, (select id from questions q
-         where (select count(*) from questions o where o.difficulty = q.difficulty and o.id < q.id) >= 4) s`, [[ana.id, bo.id]])
+         where active and answers is not null
+           and (select count(*) from questions o where o.active and o.answers is not null and o.difficulty = q.difficulty and o.id < q.id) >= 4) s`, [[ana.id, bo.id]])
     const { rows: fresh } = await db.query(
-      `select id from questions where id not in (select question_id from player_seen where user_id = $1)`, [ana.id])
+      `select id from questions where active and answers is not null and id not in (select question_id from player_seen where user_id = $1)`, [ana.id])
     expect(fresh).toHaveLength(12)
     await ana.link.start()
     const dealt = `select question_id as id from room_questions where room_id = $1 and game_no = 1 order by position`
@@ -188,7 +189,7 @@ describe('scoring', () => {
   it('gives a flat 100 when the speed bonus is off', async () => {
     const players = await newRoom('Ana', 'Bo')
     const [ana, bo] = players as [Player, Player]
-    await ana.link.updateSettings({ ...room(ana).settings, speedBonus: false })
+    await ana.link.updateSettings({ ...room(ana).settings, speedBonus: false, trials: true })
     await ana.link.start()
     await skip(ana)
     await openNow(ana)

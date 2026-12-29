@@ -76,6 +76,7 @@ export class RoomConnection {
       p_categories: s.categories,
       p_speed_bonus: s.speedBonus,
       p_mode: s.mode,
+      p_trials: s.trials,
     })
   }
 
@@ -93,6 +94,19 @@ export class RoomConnection {
 
   answer(position: number, choice: number) {
     return this.act('submit_answer', { p_position: position, p_choice: choice })
+  }
+
+  /** Ends my speech, by pleading guilty or by leaving it to the others. */
+  plead(guilty: boolean) {
+    return this.act('plead', { p_guilty: guilty })
+  }
+
+  objection() {
+    return this.act('object')
+  }
+
+  judge(guilty: boolean) {
+    return this.act('judge', { p_guilty: guilty })
   }
 
   removePlayer(playerId: string) {

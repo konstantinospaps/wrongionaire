@@ -4,15 +4,15 @@ export const CATEGORIES = [
   'Dating',
   'Everyday Life',
   'Social Stereotypes',
-  'Absolutely Ridiculous',
+  'Around the World',
 ] as const
 export type Category = (typeof CATEGORIES)[number]
 
-export type Phase = 'lobby' | 'countdown' | 'question' | 'reveal' | 'leaderboard' | 'finished'
+export type Phase = 'lobby' | 'countdown' | 'question' | 'reveal' | 'trial' | 'jury' | 'verdict' | 'leaderboard' | 'finished'
 
-/** quiz: guess the stereotype. room: vote for one of the players. */
-export type PartyMode = 'quiz' | 'room'
-export const MIN_PLAYERS: Record<PartyMode, number> = { quiz: 2, room: 3 }
+/** quiz: guess the stereotype. room: vote for one of the players. adult: the same, with 18+ questions. */
+export type PartyMode = 'quiz' | 'room' | 'adult'
+export const MIN_PLAYERS: Record<PartyMode, number> = { quiz: 2, room: 3, adult: 3 }
 export const MAX_OWN_QUESTIONS = 5
 
 export interface OwnQuestion {
@@ -26,6 +26,25 @@ export interface RoomSettings {
   seconds: 15 | 20 | 30
   categories: Category[]
   speedBonus: boolean
+  /** Whether a vote can put somebody on trial. */
+  trials: boolean
+}
+
+/** "Defend yourself": one player answers for what the room just voted. */
+export interface Trial {
+  position: number
+  accused: string
+  question: string
+  /** Null until the verdict. */
+  outcome: 'guilty' | 'forgiven' | 'pleaded' | null
+  points: number
+  objections: number
+  /** Who objected last. */
+  objector: string | null
+  /** Who has judged. How they judged is never sent. */
+  judged: string[]
+  guilty?: number
+  forgiven?: number
 }
 
 export interface RoomPlayer {
@@ -43,11 +62,13 @@ export interface RoomPlayer {
   choice?: number | null
   points?: number
   isCorrect?: boolean
+  /** After a vote game: every question the room answered with this player. */
+  record?: string[]
 }
 
 export interface RoomQuestion {
   text: string
-  category: Category | 'Who in This Room?'
+  category: Category | 'Who in This Room?' | 'Who in This Room? 18+'
   options: string[]
   /** Only sent once the question is over. */
   correct?: number
@@ -76,6 +97,8 @@ export interface RoomState {
   /** How many questions the players have written and not been asked yet. */
   ownQuestions: number
   question: RoomQuestion | null
+  /** The trials of this game so far, the current one last. */
+  trials: Trial[]
   players: RoomPlayer[]
 }
 
