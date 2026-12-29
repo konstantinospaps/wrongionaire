@@ -28,11 +28,13 @@ interface Props {
   look: AnswerLook
   disabled?: boolean
   votes?: number | null
+  /** Shown in place of the letter. */
+  badge?: ReactNode
   onClick?: () => void
   children?: ReactNode
 }
 
-export const AnswerButton = ({ index, text, look, disabled, votes, onClick, children }: Props) => (
+export const AnswerButton = ({ index, text, look, disabled, votes, badge, onClick, children }: Props) => (
   <button
     type="button"
     onClick={onClick}
@@ -47,9 +49,9 @@ export const AnswerButton = ({ index, text, look, disabled, votes, onClick, chil
       <span className="absolute inset-y-0 left-0 bg-[#4256d8]/45 transition-[width] duration-1000" style={{ width: `${votes}%` }} aria-hidden />
     )}
     {look === 'locked' && <span className="absolute inset-y-0 left-0 w-1/4 animate-sheen bg-white/50" aria-hidden />}
-    <span className={`relative grid size-10 shrink-0 place-items-center rounded-lg border border-current/40 font-display text-xl font-extrabold ${letters[look]}`}>
+    {badge ? <span className="relative">{badge}</span> : <span className={`relative grid size-10 shrink-0 place-items-center rounded-lg border border-current/40 font-display text-xl font-extrabold ${letters[look]}`}>
       {look === 'right' ? <Icon name="check" className="size-6" /> : look === 'wrong' ? <Icon name="close" className="size-6" /> : t.letters[index]}
-    </span>
+    </span>}
     <span className="relative min-w-0 flex-1">{text}{children}</span>
     {votes != null && look !== 'removed' && <span className="relative font-display text-xl font-bold tabular-nums">{votes}%</span>}
   </button>

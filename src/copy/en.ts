@@ -1,4 +1,4 @@
-import type { Category, Notice, PartyErrorCode } from '../party/types'
+import type { Notice, PartyErrorCode, RoomQuestion } from '../party/types'
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
@@ -18,7 +18,8 @@ export const en = {
     'Everyday Life': 'Everyday Life',
     'Social Stereotypes': 'Social Stereotypes',
     'Absolutely Ridiculous': 'Absolutely Ridiculous',
-  } satisfies Record<Category, string>,
+    'Who in This Room?': 'Who in this room?',
+  } satisfies Record<RoomQuestion['category'], string>,
 
   controls: {
     soundOn: 'Turn sound on',
@@ -46,7 +47,7 @@ export const en = {
     lifelinesTitle: 'Three ways to cheat with dignity',
     partyTitle: 'Bring people you can afford to lose',
     partyText:
-      'Two to ten players, each on their own phone. Everyone gets the same question at the same moment, the fastest wrong mind scores most, and friendships are reviewed at the end.',
+      'Two to ten players, each on their own phone. Everyone gets the same question at the same moment, the fastest wrong mind scores most, and friendships are reviewed at the end. Or play “Who in this room?”, where the answers are your friends and you vote in secret.',
     partySteps: ['Open a room', 'Send the code', 'Judge everyone'],
     scoresTitle: 'Your finest moments',
     scoresEmpty: 'Nothing here yet. Your dignity is intact, for now.',
@@ -177,13 +178,18 @@ export const en = {
     imNotReady: 'Wait, not ready',
     start: 'Start the show',
     leave: 'Leave room',
-    waitingPlayers: 'You need at least one more player.',
+    waitingPlayers: (n: number) => `You need at least ${n} more ${n === 1 ? 'player' : 'players'}.`,
     waitingReady: (n: number) => `Waiting for ${plural(n, 'player', 'players')} to be ready.`,
     waitingHost: (name: string) => `${name} will start the show when everyone is ready.`,
     emptySeat: 'Empty seat',
 
     settings: 'The show',
     settingsHostOnly: 'Only the host can change these.',
+    mode: 'Game',
+    modes: {
+      quiz: { name: 'The quiz', text: 'Four answers. Pick the stereotype, never the fact.' },
+      room: { name: 'Who in this room?', text: 'The answers are you lot. Vote in secret, and score if you agree with the majority. Three players or more.' },
+    },
     questionCount: 'Questions',
     seconds: 'Seconds to answer',
     categories: 'Categories',
@@ -204,6 +210,29 @@ export const en = {
     right: 'Shamefully correct',
     wrong: 'Far too reasonable',
     chose: (names: string) => `Chosen by ${names}`,
+    tapToVote: 'Tap a name. Yes, you can vote for yourself.',
+    voted: 'Voted. Avoid eye contact.',
+    votes: (n: number) => plural(n, 'vote', 'votes'),
+    voteRight: 'The room agrees with you',
+    voteWrong: 'The room disagrees',
+    noMajority: 'No two of you agree, so nobody scores. This group has bigger problems.',
+    voteTie: (names: string[]) => `A tie between ${names.slice(0, -1).join(', ')} and ${names.at(-1)}. Plenty of shame to go round.`,
+    ownPunchline: (name: string) => `The room has spoken, ${name}. One of these people wrote that question with you in mind.`,
+    ownCategory: 'Written by someone in this room',
+    ownTitle: 'Write your own questions',
+    ownText: 'They’re asked first, and nobody is told who wrote them.',
+    ownLabel: 'Who is most likely to…',
+    ownPlaceholder: 'cry over a parking ticket',
+    /** Finishes the sentence, unless the player already wrote a whole question. */
+    ownQuestion: (text: string) => {
+      const end = text.trim().replace(/[?\s]+$/, '')
+      if (!end) return ''
+      return /^who\b/i.test(end) ? `${end}?` : `Who is most likely to ${end}?`
+    },
+    ownAdd: 'Add',
+    ownFull: 'That’s your five. Save some for the rematch.',
+    ownRemove: (text: string) => `Delete “${text}”`,
+    ownOthers: (n: number) => `The others have written ${n}. Good luck.`,
     leaderboard: 'Leaderboard',
     points: 'Points',
     correct: 'Correct',
@@ -212,6 +241,7 @@ export const en = {
 
     winner: 'Tonight’s worst person',
     winnerTie: 'Tonight’s worst people',
+    voteWinner: 'Knows this room far too well',
     finalScores: 'Final scores',
     rematch: 'Rematch',
     wantRematch: 'I want a rematch',
@@ -226,6 +256,14 @@ export const en = {
       { atLeast: 0.2, text: 'Tried to be awful and got distracted.' },
       { atLeast: 0.01, text: 'Suspiciously well raised.' },
       { atLeast: 0, text: 'A saint. Please stop ruining the game.' },
+    ],
+
+    voteVerdicts: [
+      { atLeast: 1, text: 'Reads this group like a menu.' },
+      { atLeast: 0.7, text: 'Knows where everybody’s bodies are buried.' },
+      { atLeast: 0.4, text: 'Pays attention, but only to the gossip.' },
+      { atLeast: 0.01, text: 'Has met these people, at least once.' },
+      { atLeast: 0, text: 'May be in the wrong room.' },
     ],
 
     offlineBanner: 'Connection lost. Trying to get you back in.',
@@ -249,6 +287,9 @@ export const en = {
       GAME_IN_PROGRESS: 'That game has already started. Ask them to let you in for the rematch.',
       ROOM_FULL: 'That room is full. Ten people is already too many.',
       NEED_TWO_PLAYERS: 'You need at least two players.',
+      NEED_THREE_PLAYERS: '“Who in this room?” needs at least three players. With two, it’s just an argument.',
+      BAD_QUESTION: 'That question didn’t go through. Try a shorter one.',
+      TOO_MANY_QUESTIONS: 'Five questions each. Leave some for the others.',
       NOT_ALL_READY: 'Someone isn’t ready yet.',
       NOT_ENOUGH_QUESTIONS: 'Pick more categories. These don’t have enough questions.',
       BAD_SETTINGS: 'Those settings didn’t work. Pick at least one category.',

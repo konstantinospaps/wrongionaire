@@ -4,6 +4,7 @@ import {
   PARTY_ERRORS,
   PartyError,
   type Notice,
+  type OwnQuestion,
   type PartyErrorCode,
   type RoomReply,
   type RoomSettings,
@@ -18,6 +19,7 @@ export interface RoomView {
   room: RoomState
   myId: string
   myChoice: number | null
+  myQuestions: OwnQuestion[]
   /** False while this device is out of touch with the server. */
   online: boolean
 }
@@ -35,6 +37,7 @@ export class RoomConnection {
 
   private room: RoomState | null = null
   private myChoice: number | null = null
+  private myQuestions: OwnQuestion[] = []
   private online = true
   private closed = false
   private channel: RealtimeChannel | null = null
@@ -51,7 +54,7 @@ export class RoomConnection {
 
   get view(): RoomView | null {
     if (!this.room) return null
-    return { room: this.room, myId: this.myId, myChoice: this.myChoice, online: this.online }
+    return { room: this.room, myId: this.myId, myChoice: this.myChoice, myQuestions: this.myQuestions, online: this.online }
   }
 
   create(name: string, avatar: number) {
@@ -72,7 +75,16 @@ export class RoomConnection {
       p_seconds: s.seconds,
       p_categories: s.categories,
       p_speed_bonus: s.speedBonus,
+      p_mode: s.mode,
     })
+  }
+
+  addQuestion(text: string) {
+    return this.act('add_question', { p_question: text })
+  }
+
+  removeQuestion(id: string) {
+    return this.act('remove_question', { p_question: id })
   }
 
   start() {
@@ -158,7 +170,8 @@ export class RoomConnection {
   }
 
   private accept(reply: RoomReply) {
-    const { serverNow: _now, myChoice, ...state } = reply
+    const { serverNow: _now, myChoice, myQuestions, ...state } = reply
+    if (!this.room || state.version >= this.room.version) this.myQuestions = myQuestions
     this.apply(state, myChoice)
   }
 

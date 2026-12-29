@@ -49,10 +49,16 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
     sound.play(me.isCorrect ? 'correct' : 'wrong')
   }, [revealed, me.isCorrect])
 
+  const isVote = room.settings.mode === 'room'
+  const right = question.winners ?? [question.correct]
   const lookOf = (i: number): AnswerLook => {
-    if (revealed) return i === question.correct ? 'right' : i === me.choice ? 'wrong' : 'faded'
+    if (revealed) return right.includes(i) ? 'right' : i === mine ? 'wrong' : 'faded'
     if (mine === null) return 'idle'
     return i === mine ? 'locked' : 'faded'
+  }
+  const voteSummary = () => {
+    const names = question.winners!.map((i) => question.options[i]!)
+    return names.length === 0 ? t.party.noMajority : names.length === 1 ? t.party.ownPunchline(names[0]!) : t.party.voteTie(names)
   }
   const progress = t.party.question(room.position, room.settings.questionCount)
   const waitingFor = room.players.filter((p) => p.connected || p.answered)
@@ -67,12 +73,14 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
       <Bulbs total={room.settings.questionCount} current={room.position - 1} label={progress} />
       {!isOpen ? <div className="grid flex-1 place-items-center"><p className="gold-text animate-pop py-2 font-display text-5xl font-extrabold">{progress}</p></div> : (
         <>
-          <div className="flex flex-1 items-center justify-center py-1"><QuestionCard category={t.categories[question.category]} text={question.text} /></div>
+          <div className="flex flex-1 items-center justify-center py-1"><QuestionCard category={question.own ? t.party.ownCategory : t.categories[question.category]} text={question.text} /></div>
           <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-4">
             {question.options.map((option, i) => {
+              const voted = isVote && room.players.find((p) => p.id === question.candidates?.[i])
               const fans = revealed ? room.players.filter((p) => p.choice === i) : []
               return (
-                <AnswerButton key={i} index={i} text={option} look={lookOf(i)} disabled={mine !== null || revealed} onClick={() => void answer(i)}>
+                <AnswerButton key={i} index={i} text={option} badge={voted && <Avatar name={option} avatar={voted.avatar} />} look={lookOf(i)} disabled={mine !== null || revealed} onClick={() => void answer(i)}>
+                  {revealed && question.votes && <span className="block text-sm font-bold" data-votes={question.votes[i]}>{t.party.votes(question.votes[i]!)}</span>}
                   {fans.length > 0 && (
                     <span className="mt-1.5 flex flex-wrap gap-1" role="img" aria-label={t.party.chose(fans.map((p) => p.name).join(', '))}>
                       {fans.map((p) => <Avatar key={p.id} name={p.name} avatar={p.avatar} className="size-7 animate-pop text-[.7rem]" />)}
@@ -86,13 +94,13 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
             {revealed ? (
               <div className="animate-pop">
                 <p className={`font-display text-2xl font-extrabold ${me.isCorrect ? 'text-hit' : 'text-miss'}`} data-verdict>
-                  {me.choice == null ? t.party.timeUp : me.isCorrect ? <>{t.party.right} <span className="tabular-nums">{t.party.gotIt(me.points!)}</span></> : t.party.wrong}
+                  {!me.answered ? t.party.timeUp : me.isCorrect ? <>{isVote ? t.party.voteRight : t.party.right} <span className="tabular-nums">{t.party.gotIt(me.points!)}</span></> : isVote ? t.party.voteWrong : t.party.wrong}
                 </p>
-                <p className="mx-auto mt-1 max-w-2xl text-haze sm:text-lg">{question.explanation}</p>
+                <p className="mx-auto mt-1 max-w-2xl text-haze sm:text-lg">{question.explanation ?? (isVote && voteSummary())}</p>
               </div>
             ) : (
               <>
-                <p className={mine === null ? 'text-haze' : 'font-bold text-gold'}>{party.error ? t.party.errors[party.error] : mine === null ? t.party.tapToLock : t.party.lockedIn}</p>
+                <p className={mine === null ? 'text-haze' : 'font-bold text-gold'}>{party.error ? t.party.errors[party.error] : mine === null ? (isVote ? t.party.tapToVote : t.party.tapToLock) : isVote ? t.party.voted : t.party.lockedIn}</p>
                 <ul className="mt-2 flex flex-wrap justify-center gap-1.5" aria-label={t.party.answered(waitingFor.filter((p) => p.answered).length, waitingFor.length)}>
                   {waitingFor.map((p) => (
                     <li key={p.id} className="relative" title={p.name}>

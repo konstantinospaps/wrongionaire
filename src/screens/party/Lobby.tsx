@@ -7,8 +7,9 @@ import { t } from '../../copy'
 import { copyText } from '../../lib/clipboard'
 import { useFlash } from '../../lib/hooks'
 import type { RoomView } from '../../party/RoomConnection'
-import { CATEGORIES, type RoomPlayer, type RoomSettings } from '../../party/types'
+import { CATEGORIES, MIN_PLAYERS, type RoomPlayer, type RoomSettings } from '../../party/types'
 import { inviteLink, type Party } from '../../party/useParty'
+import { OwnQuestions } from './OwnQuestions'
 
 export function Lobby({ view, party }: { view: RoomView; party: Party }) {
   const { room, myId } = view
@@ -17,13 +18,15 @@ export function Lobby({ view, party }: { view: RoomView; party: Party }) {
   const host = room.players.find((p) => p.id === room.hostId)
   const present = room.players.filter((p) => p.connected)
   const unready = present.filter((p) => !p.ready && p.id !== room.hostId).length
-  const canStart = present.length >= 2 && unready === 0
+  const needed = MIN_PLAYERS[room.settings.mode]
+  const canStart = present.length >= needed && unready === 0
   const [removing, setRemoving] = useState<RoomPlayer | null>(null)
 
   return (
     <div className="grid flex-1 content-start gap-5 py-3 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-8 lg:py-8">
       <div className="space-y-5">
         <Invite code={room.code} />
+        <Mode settings={room.settings} editable={isHost} onChange={(s) => void party.act((link) => link.updateSettings(s))} />
         <section>
           <div className="mb-3 flex items-baseline justify-between"><h1 className="font-display text-3xl font-extrabold">{t.party.lobbyTitle}</h1><span className="text-haze">{t.party.players(room.players.length)}</span></div>
           <ul className="grid gap-2 sm:grid-cols-2">
@@ -43,6 +46,7 @@ export function Lobby({ view, party }: { view: RoomView; party: Party }) {
             {room.players.length < 2 && <li className="grid min-h-16 place-items-center rounded-2xl border border-dashed border-line text-haze">{t.party.emptySeat}</li>}
           </ul>
         </section>
+        {room.settings.mode === 'room' && <OwnQuestions view={view} party={party} />}
       </div>
 
       <div className="space-y-5">
@@ -54,7 +58,7 @@ export function Lobby({ view, party }: { view: RoomView; party: Party }) {
             <Button size="lg" className="w-full" look={me.ready ? 'outline' : 'gold'} disabled={party.busy} onClick={() => void party.act((link) => link.setReady(!me.ready))}>{me.ready ? t.party.imNotReady : t.party.imReady}</Button>
           )}
           <p className="min-h-6 text-center text-haze" role="status">
-            {present.length < 2 ? t.party.waitingPlayers : unready > 0 ? t.party.waitingReady(unready) : !isHost && host ? t.party.waitingHost(host.name) : ''}
+            {present.length < needed ? t.party.waitingPlayers(needed - present.length) : unready > 0 ? t.party.waitingReady(unready) : !isHost && host ? t.party.waitingHost(host.name) : ''}
           </p>
         </div>
       </div>
@@ -100,6 +104,15 @@ function Choice<T extends string | number | boolean>({ label, options, value, di
   )
 }
 
+function Mode({ settings, editable, onChange }: { settings: RoomSettings; editable: boolean; onChange: (s: RoomSettings) => void }) {
+  return (
+    <section>
+      <Choice label={t.party.mode} options={[{ value: 'quiz', label: t.party.modes.quiz.name }, { value: 'room', label: t.party.modes.room.name }]} value={settings.mode} disabled={!editable} onPick={(mode) => onChange({ ...settings, mode })} />
+      <p className="mt-2 text-center text-haze" data-mode={settings.mode}>{t.party.modes[settings.mode].text}</p>
+    </section>
+  )
+}
+
 function Settings({ settings, editable, onChange }: { settings: RoomSettings; editable: boolean; onChange: (s: RoomSettings) => void }) {
   const set = (change: Partial<RoomSettings>) => onChange({ ...settings, ...change })
   const numbers = <T extends number>(...values: T[]) => values.map((value) => ({ value, label: String(value) }))
@@ -116,7 +129,7 @@ function Settings({ settings, editable, onChange }: { settings: RoomSettings; ed
         <div><p className="mb-1.5 text-sm font-semibold">{t.party.questionCount}</p><Choice label={t.party.questionCount} options={numbers(10, 15)} value={settings.questionCount} disabled={!editable} onPick={(questionCount) => set({ questionCount })} /></div>
         <div><p className="mb-1.5 text-sm font-semibold">{t.party.seconds}</p><Choice label={t.party.seconds} options={numbers(15, 20, 30)} value={settings.seconds} disabled={!editable} onPick={(seconds) => set({ seconds })} /></div>
       </div>
-      <div>
+      {settings.mode === 'quiz' && <div>
         <p className="mb-1.5 text-sm font-semibold">{t.party.categories}</p>
         <div className="flex flex-wrap gap-2">
           {CATEGORIES.map((c) => {
@@ -129,7 +142,7 @@ function Settings({ settings, editable, onChange }: { settings: RoomSettings; ed
             )
           })}
         </div>
-      </div>
+      </div>}
       <div>
         <p className="text-sm font-semibold">{t.party.speedBonus}</p>
         <p className="mb-1.5 text-sm text-haze">{t.party.speedBonusText}</p>

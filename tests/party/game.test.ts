@@ -108,7 +108,7 @@ describe('a full game', () => {
       await allIn(players, 'finished')
       return asked
     }
-    await ana.link.updateSettings({ questionCount: 15, seconds: 30, categories: ['Dating'], speedBonus: false })
+    await ana.link.updateSettings({ mode: 'quiz', questionCount: 15, seconds: 30, categories: ['Dating'], speedBonus: false })
     const first = await play(15)
     expect(new Set(first).size).toBe(15)
 
@@ -116,7 +116,7 @@ describe('a full game', () => {
     await ana.link.rematch()
     await allIn(players, 'lobby')
     expect(room(bo).players.map((p) => [p.score, p.ready])).toEqual([[0, true], [0, true]])
-    await ana.link.updateSettings({ questionCount: 10, seconds: 30, categories: ['Dating', 'Relationships'], speedBonus: false })
+    await ana.link.updateSettings({ mode: 'quiz', questionCount: 10, seconds: 30, categories: ['Dating', 'Relationships'], speedBonus: false })
     const second = await play(10)
     // Plenty of unseen questions of each difficulty remain, so none need repeat.
     expect(second.filter((q) => first.includes(q))).toEqual([])
@@ -239,7 +239,8 @@ describe('races', () => {
     await openNow(host)
     await Promise.all(players.map((p, i) => p.link.answer(1, i % 4)))
     await allIn(players, 'reveal', 1)
-    expect(new Set(players.map((p) => JSON.stringify(room(p)))).size).toBe(1)
+    // Broadcasts carry a message id that direct replies do not.
+    expect(new Set(players.map((p) => JSON.stringify({ ...room(p), id: undefined }))).size).toBe(1)
     expect(room(host).players.every((p) => p.answered)).toBe(true)
   })
 })
