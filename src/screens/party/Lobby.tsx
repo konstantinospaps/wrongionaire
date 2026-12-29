@@ -7,7 +7,7 @@ import { t } from '../../copy'
 import { copyText } from '../../lib/clipboard'
 import { useFlash } from '../../lib/hooks'
 import type { RoomView } from '../../party/RoomConnection'
-import { CATEGORIES, MIN_PLAYERS, type PartyMode, type RoomPlayer, type RoomSettings } from '../../party/types'
+import { CATEGORIES, isVoteMode, MIN_PLAYERS, type PartyMode, type RoomPlayer, type RoomSettings } from '../../party/types'
 import { inviteLink, type Party } from '../../party/useParty'
 import { OwnQuestions } from './OwnQuestions'
 
@@ -46,7 +46,7 @@ export function Lobby({ view, party }: { view: RoomView; party: Party }) {
             {room.players.length < 2 && <li className="grid min-h-16 place-items-center rounded-2xl border border-dashed border-line text-haze">{t.party.emptySeat}</li>}
           </ul>
         </section>
-        {room.settings.mode !== 'quiz' && <OwnQuestions view={view} party={party} />}
+        {isVoteMode(room.settings.mode) && <OwnQuestions view={view} party={party} />}
       </div>
 
       <div className="space-y-5">
@@ -95,7 +95,7 @@ function Invite({ code }: { code: string }) {
 
 function Choice<T extends string | number | boolean>({ label, options, value, disabled, onPick, fit = false }: { label: string; fit?: boolean; options: { value: T; label: string }[]; value: T; disabled: boolean; onPick: (value: T) => void }) {
   return (
-    <div role="group" aria-label={label} className="flex rounded-xl border border-line bg-night p-1">
+    <div role="group" aria-label={label} className={`${fit ? 'grid grid-cols-2 sm:flex' : 'flex'} rounded-xl border border-line bg-night p-1`}>
       {options.map((o) => (
         <button key={String(o.value)} type="button" disabled={disabled} aria-pressed={value === o.value} onClick={() => onPick(o.value)}
           className={`min-h-11 ${fit ? 'flex-auto' : 'flex-1'} rounded-lg px-3 font-bold transition ${value === o.value ? 'bg-gold text-night' : 'text-haze enabled:hover:text-ivory'}`}>{o.label}</button>
@@ -104,7 +104,7 @@ function Choice<T extends string | number | boolean>({ label, options, value, di
   )
 }
 
-const PARTY_MODES: PartyMode[] = ['quiz', 'room', 'adult']
+const PARTY_MODES: PartyMode[] = ['room', 'adult', 'seat', 'quiz']
 
 function Mode({ settings, editable, onChange }: { settings: RoomSettings; editable: boolean; onChange: (s: RoomSettings) => void }) {
   return (
@@ -127,10 +127,11 @@ function Settings({ settings, editable, onChange }: { settings: RoomSettings; ed
   return (
     <section className="space-y-4 panel p-5">
       <h2 className="font-display text-2xl font-bold">{t.party.settings}</h2>
-      <div className="grid grid-cols-2 gap-3">
+      {settings.mode === 'seat' && <ol className="list-decimal space-y-2 pl-5 marker:font-bold marker:text-gold">{t.party.seatRules.map((rule) => <li key={rule}>{rule}</li>)}</ol>}
+      {settings.mode !== 'seat' && <div className="grid grid-cols-2 gap-3">
         <div><p className="mb-1.5 text-sm font-semibold">{t.party.questionCount}</p><Choice label={t.party.questionCount} options={numbers(10, 15)} value={settings.questionCount} disabled={!editable} onPick={(questionCount) => set({ questionCount })} /></div>
         <div><p className="mb-1.5 text-sm font-semibold">{t.party.seconds}</p><Choice label={t.party.seconds} options={numbers(15, 20, 30)} value={settings.seconds} disabled={!editable} onPick={(seconds) => set({ seconds })} /></div>
-      </div>
+      </div>}
       {settings.mode === 'quiz' && <div>
         <p className="mb-1.5 text-sm font-semibold">{t.party.categories}</p>
         <div className="flex flex-wrap gap-2">
@@ -145,12 +146,12 @@ function Settings({ settings, editable, onChange }: { settings: RoomSettings; ed
           })}
         </div>
       </div>}
-      <div>
+      {settings.mode !== 'seat' && <div>
         <p className="text-sm font-semibold">{t.party.speedBonus}</p>
         <p className="mb-1.5 text-sm text-haze">{t.party.speedBonusText}</p>
         <Choice label={t.party.speedBonus} options={[{ value: true, label: t.party.on }, { value: false, label: t.party.off }]} value={settings.speedBonus} disabled={!editable} onPick={(speedBonus) => set({ speedBonus })} />
-      </div>
-      {settings.mode !== 'quiz' && <div>
+      </div>}
+      {isVoteMode(settings.mode) && <div>
         <p className="text-sm font-semibold">{t.party.trials}</p>
         <p className="mb-1.5 text-sm text-haze">{t.party.trialsText}</p>
         <Choice label={t.party.trials} options={[{ value: true, label: t.party.on }, { value: false, label: t.party.off }]} value={settings.trials} disabled={!editable} onPick={(trials) => set({ trials })} />

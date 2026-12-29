@@ -2,7 +2,7 @@ import type { Page } from 'playwright-core'
 import { afterAll, beforeAll, expect, it } from 'vitest'
 import { db } from '../party/helpers'
 import { openTheatre, overflows, PHONE } from './helpers'
-import { openRoomIn, reach, skip } from './room'
+import { finish, openRoomIn, reach, skip } from './room'
 
 let theatre: Awaited<ReturnType<typeof openTheatre>>
 beforeAll(async () => { theatre = await openTheatre() }, 30_000)
@@ -72,7 +72,7 @@ it('runs a real ten-question game in four browsers, through a reload, a podium a
   }
 
   await skip(code)
-  await Promise.all(pages.map((p) => p.locator('[data-phase=finished]').waitFor()))
+  await finish(pages)
   expect(await texts(pages, '[data-winner]')).toEqual(['Ana', 'Ana', 'Ana', 'Ana'])
   const finals = await Promise.all(pages.map((p) => p.locator('li[data-rank][data-player]').evaluateAll((rows) => rows.map((r) => [r.dataset.rank, r.dataset.player, r.dataset.score]))))
   expect(same(finals)).toBe(true)
@@ -140,7 +140,7 @@ it('plays "Who in this room?" with a question written by a guest', async () => {
   }
   expect(llama).toBe(true)
   await skip(code)
-  await Promise.all(pages.map((p) => p.locator('[data-phase=finished]').waitFor()))
+  await finish(pages)
   await host.getByText('Knows this room far too well').waitFor()
   expect(theatre.problems).toEqual([])
 }, 90_000)

@@ -8,6 +8,7 @@ import { useParty, type Party } from '../../party/useParty'
 import { Lobby } from './Lobby'
 import { PartyEntry } from './PartyEntry'
 import { PartyResults } from './PartyResults'
+import { SeatRound } from './SeatRound'
 import { TrialScene } from './TrialScene'
 import { Countdown, PartyRound, Standings } from './PartyRound'
 
@@ -17,6 +18,9 @@ function moodOf(view: RoomView | null): Mood {
   switch (view.room.phase) {
     case 'question': return me?.answered ? 'tense' : 'idle'
     case 'reveal': return me?.isCorrect ? 'right' : 'wrong'
+    case 'writing':
+    case 'guessing': return me?.answered ? 'tense' : 'idle'
+    case 'unmasking': return me?.points ? 'right' : 'idle'
     case 'trial':
     case 'jury': return 'wrong'
     case 'verdict': return view.room.trials.at(-1)?.outcome === 'forgiven' ? 'right' : 'wrong'
@@ -35,6 +39,9 @@ function Scene({ view, party }: { view: RoomView; party: Party }) {
     case 'trial':
     case 'jury':
     case 'verdict': return <TrialScene key={`${room.gameNo}-${room.position}`} view={view} party={party} />
+    case 'writing':
+    case 'guessing':
+    case 'unmasking': return <SeatRound key={`${room.gameNo}-${room.position}`} view={view} party={party} />
     case 'leaderboard': return <Standings key={room.position} view={view} />
     case 'finished': return <PartyResults view={view} party={party} />
   }
@@ -44,7 +51,7 @@ export function PartyApp({ onHome, onSolo }: { onHome: () => void; onSolo: () =>
   const party = useParty()
   const { view, toasts, error } = party
   // Lobby and results show errors here. The entry form and the question have their own place.
-  const floating = view && error && view.room.phase !== 'question' ? t.party.errors[error] : null
+  const floating = view && error && !['question', 'writing', 'guessing'].includes(view.room.phase) ? t.party.errors[error] : null
   return (
     <Stage mood={moodOf(view)} audience={view?.room.phase === 'countdown'}>
       <div className="flex min-h-dvh flex-col">

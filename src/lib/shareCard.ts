@@ -4,13 +4,17 @@ export interface CardContent {
   heading: string
   big: string
   line: string
+  /** Instead of one result: a row for everybody, as [who, what]. */
+  rows?: [string, string][]
 }
 
 const W = 1200
-const H = 630
+const HEIGHT = 630
+const ROW = 74
 
 /** Draws the branded results card and returns it as a PNG. */
-export async function drawShareCard({ heading, big, line }: CardContent): Promise<Blob> {
+export async function drawShareCard({ heading, big, line, rows }: CardContent): Promise<Blob> {
+  const H = rows ? 400 + rows.length * ROW : HEIGHT
   await Promise.all([
     document.fonts.load('italic 800 90px "Bodoni Moda Variable"'),
     document.fonts.load('800 90px "Bodoni Moda Variable"'),
@@ -56,12 +60,25 @@ export async function drawShareCard({ heading, big, line }: CardContent): Promis
 
   c.fillStyle = '#aeb6dc'
   text(c, heading, 248, 'normal 600', 38, '"Hanken Grotesk Variable", system-ui, sans-serif')
-  c.fillStyle = gold(c, 290, 410)
-  text(c, big, 392, 'normal 800', 128, '"Bodoni Moda Variable", Didot, serif')
-  c.fillStyle = '#f8f3e6'
-  text(c, line, 478, 'normal 600', 40, '"Hanken Grotesk Variable", system-ui, sans-serif')
+  if (rows) {
+    rows.forEach(([who, what], i) => {
+      const y = 340 + i * ROW
+      c.fillStyle = '#f8f3e6'
+      c.textAlign = 'right'
+      text(c, who, y, 'normal 600', 40, '"Hanken Grotesk Variable", system-ui, sans-serif', W / 2 - 40, 430)
+      c.fillStyle = gold(c, y - 40, y + 8)
+      c.textAlign = 'left'
+      text(c, what, y, 'normal 800', 48, '"Bodoni Moda Variable", Didot, serif', W / 2, 510)
+    })
+    c.textAlign = 'center'
+  } else {
+    c.fillStyle = gold(c, 290, 410)
+    text(c, big, 392, 'normal 800', 128, '"Bodoni Moda Variable", Didot, serif')
+    c.fillStyle = '#f8f3e6'
+    text(c, line, 478, 'normal 600', 40, '"Hanken Grotesk Variable", system-ui, sans-serif')
+  }
   c.fillStyle = '#f0c257'
-  text(c, t.share.tagline, 566, 'normal 600', 27, '"Hanken Grotesk Variable", system-ui, sans-serif')
+  text(c, t.share.tagline, H - 64, 'normal 600', 27, '"Hanken Grotesk Variable", system-ui, sans-serif')
 
   return new Promise((resolve, reject) =>
     canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('Canvas export failed'))), 'image/png'),
@@ -78,10 +95,10 @@ function gold(c: CanvasRenderingContext2D, top: number, bottom: number) {
 }
 
 /** Centred text that shrinks until it fits. */
-function text(c: CanvasRenderingContext2D, value: string, y: number, style: string, size: number, family: string) {
+function text(c: CanvasRenderingContext2D, value: string, y: number, style: string, size: number, family: string, x = W / 2, room = W - 160) {
   do c.font = `${style} ${size}px ${family}`
-  while (c.measureText(value).width > W - 160 && (size -= 2) > 16)
-  c.fillText(value, W / 2, y)
+  while (c.measureText(value).width > room && (size -= 2) > 16)
+  c.fillText(value, x, y)
 }
 
 function drawWordmark(c: CanvasRenderingContext2D, y: number) {

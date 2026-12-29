@@ -3,6 +3,7 @@ import { ServerClock } from './clock'
 import {
   PARTY_ERRORS,
   PartyError,
+  type MyLine,
   type Notice,
   type OwnQuestion,
   type PartyErrorCode,
@@ -20,6 +21,7 @@ export interface RoomView {
   myId: string
   myChoice: number | null
   myQuestions: OwnQuestion[]
+  myLine: MyLine | null
   /** False while this device is out of touch with the server. */
   online: boolean
 }
@@ -38,6 +40,7 @@ export class RoomConnection {
   private room: RoomState | null = null
   private myChoice: number | null = null
   private myQuestions: OwnQuestion[] = []
+  private myLine: MyLine | null = null
   private online = true
   private closed = false
   private channel: RealtimeChannel | null = null
@@ -54,7 +57,7 @@ export class RoomConnection {
 
   get view(): RoomView | null {
     if (!this.room) return null
-    return { room: this.room, myId: this.myId, myChoice: this.myChoice, myQuestions: this.myQuestions, online: this.online }
+    return { room: this.room, myId: this.myId, myChoice: this.myChoice, myQuestions: this.myQuestions, myLine: this.myLine, online: this.online }
   }
 
   create(name: string, avatar: number) {
@@ -94,6 +97,15 @@ export class RoomConnection {
 
   answer(position: number, choice: number) {
     return this.act('submit_answer', { p_position: position, p_choice: choice })
+  }
+
+  /** In the hot seat: my truth, or my lie about somebody else. */
+  write(position: number, text: string) {
+    return this.act('write_line', { p_position: position, p_text: text })
+  }
+
+  guess(position: number, choice: number) {
+    return this.act('guess_truth', { p_position: position, p_choice: choice })
   }
 
   /** Ends my speech, by pleading guilty or by leaving it to the others. */
@@ -184,8 +196,11 @@ export class RoomConnection {
   }
 
   private accept(reply: RoomReply) {
-    const { serverNow: _now, myChoice, myQuestions, ...state } = reply
+    const { serverNow: _now, myChoice, myQuestions, myLine, ...state } = reply
     if (!this.room || state.version >= this.room.version) this.myQuestions = myQuestions
+    const here = this.room
+    const samePlace = here?.gameNo === state.gameNo && here.position === state.position
+    if (!here || state.version >= here.version || (samePlace && !this.myLine)) this.myLine = myLine
     this.apply(state, myChoice)
   }
 
@@ -203,7 +218,12 @@ export class RoomConnection {
 
     // A broadcast says nothing about my own choice, so keep what I know.
     if (myChoice !== undefined) this.myChoice = myChoice
-    else if (!sameQuestion) this.myChoice = null
+    else if (!sameQuestion) {
+      this.myChoice = null
+      this.myLine = null
+    }
+    // Which option my own line became is for me only, so ask.
+    if (myChoice === undefined && next.phase === 'guessing' && previous?.phase !== 'guessing') setTimeout(this.sync)
 
     this.room = next
     if (previous && previous.version !== next.version) this.announce(previous, next)
@@ -232,7 +252,7 @@ export class RoomConnection {
   private watchDeadline(room: RoomState) {
     clearTimeout(this.deadline)
     if (room.endsAt === null) return
-    const grace = room.phase === 'question' ? QUESTION_GRACE_MS : 20
+    const grace = ['question', 'writing', 'guessing'].includes(room.phase) ? QUESTION_GRACE_MS : 20
     // The random part keeps ten browsers from asking in the same instant.
     const wait = Math.max(room.endsAt - this.clock.now(), 0) + grace + Math.random() * 200
     this.deadline = setTimeout(async () => {

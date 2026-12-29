@@ -15,3 +15,5 @@ supabase/seed.sql
 supabase/who-in-this-room.json
 supabase/who-in-this-room-18.json
 supabase/retired-questions.json
+supabase/hot-seat.json
+supabase/blocked-names.json

@@ -23,8 +23,8 @@ describe('secrets', () => {
     for (const state of during) {
       expect(Object.keys(state.question!).sort()).toEqual(['category', 'options', 'text'])
       for (const p of state.players) {
-        expect(Object.keys(p).sort()).toEqual(['answered', 'avatar', 'connected', 'correct', 'id', 'left', 'name', 'ready', 'score'])
-        expect([p.score, p.correct]).toEqual([0, 0]) // a changed score would give the answer away
+        expect(Object.keys(p).sort()).toEqual(['answered', 'avatar', 'connected', 'correct', 'fooled', 'id', 'left', 'name', 'ready', 'score'])
+        expect([p.score, p.correct, p.fooled]).toEqual([0, 0, 0]) // a changed score would give the answer away
       }
     }
     expect(data.myChoice).toBeNull() // and Ana is not told Bo's
@@ -57,7 +57,7 @@ describe('secrets', () => {
     const open = await db.query(
       `select p.proname from pg_proc p join pg_namespace n on n.oid = p.pronamespace
        where n.nspname in ('private', 'public') and p.prokind = 'f' and has_function_privilege('anon', p.oid, 'execute')`)
-    expect(open.rows).toEqual([])
+    expect(open.rows).toEqual([{ proname: 'solo_board' }]) // names and scores only
   })
 })
 

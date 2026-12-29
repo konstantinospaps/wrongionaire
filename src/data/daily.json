@@ -1,0 +1,1416 @@
+{
+  "geography": [
+    {
+      "question": "What does a man call being lost in a foreign city?",
+      "answers": [
+        "“The scenic route”",
+        "Being lost",
+        "A reason to ask somebody",
+        "Bad luck"
+      ],
+      "note": "He’s passed the same church four times. He says it’s a different church."
+    },
+    {
+      "question": "What colour is the Englishman on day two in Crete?",
+      "answers": [
+        "Red",
+        "White",
+        "Golden brown",
+        "Blue"
+      ],
+      "note": "He said the sun “isn’t that strong”. He’s now sleeping on his front."
+    },
+    {
+      "question": "They have three days in Rome. What does she want to see?",
+      "answers": [
+        "The shoe shops",
+        "The Colosseum",
+        "The Vatican",
+        "The Forum"
+      ],
+      "note": "He saw the Colosseum. Through the shop window, holding the bags."
+    },
+    {
+      "question": "Where’s the centre of the world, according to a Parisian?",
+      "answers": [
+        "Paris",
+        "The Equator",
+        "New York",
+        "Jerusalem"
+      ],
+      "note": "Everywhere else is “the provinces”. That includes you."
+    },
+    {
+      "question": "Where’s Dad four hours before the flight?",
+      "answers": [
+        "At the airport, already annoyed",
+        "In bed",
+        "At work",
+        "In the shower, singing"
+      ],
+      "note": "He’s holding all the passports. Nobody else may touch the passports."
+    },
+    {
+      "question": "They have three days in Barcelona. What does he want to see?",
+      "answers": [
+        "The football stadium",
+        "The cathedral",
+        "Gaudí’s houses",
+        "The market"
+      ],
+      "note": "He cried in there. He didn’t cry at the wedding."
+    },
+    {
+      "question": "What does an Australian say about water with sharks in it?",
+      "answers": [
+        "“Come on in, it’s lovely”",
+        "“Get out, now”",
+        "“Call somebody”",
+        "“I’ll stay on the beach”"
+      ],
+      "note": "The last shark was only a small one. He’ll show you the scar."
+    },
+    {
+      "question": "Whose fault is it when they get lost on holiday?",
+      "answers": [
+        "Hers, she had the map",
+        "His, he was driving",
+        "The satnav’s",
+        "The road signs’"
+      ],
+      "note": "He ignored her at three junctions. It was still her map."
+    },
+    {
+      "question": "What does an American call a building from 1950?",
+      "answers": [
+        "Historic",
+        "New",
+        "Ugly",
+        "A bit boring"
+      ],
+      "note": "There’s a plaque and a gift shop. Your grandmother’s fridge is older than that."
+    },
+    {
+      "question": "What does a Norwegian call minus fifteen?",
+      "answers": [
+        "Fresh",
+        "An emergency",
+        "Freezing",
+        "A reason to stay in"
+      ],
+      "note": "The baby’s having her nap outside."
+    },
+    {
+      "question": "Where does a couple go to save the relationship?",
+      "answers": [
+        "Venice",
+        "Therapy",
+        "Her mother’s",
+        "Nowhere, they talk at home"
+      ],
+      "note": "They fought in the gondola. It’s a small boat, and it was a long hour."
+    },
+    {
+      "question": "What does a man learn to say in every language?",
+      "answers": [
+        "“Two beers, please”",
+        "“Thank you”",
+        "“I’m sorry”",
+        "“Where’s the museum?”"
+      ],
+      "note": "He’s been to eleven countries. He can say “sorry” in none of them."
+    },
+    {
+      "question": "What does a Greek wear when it’s eighteen degrees?",
+      "answers": [
+        "A winter coat",
+        "Shorts",
+        "A T-shirt",
+        "Swimming trunks"
+      ],
+      "note": "His mother called. There’s a draught somewhere in the country."
+    },
+    {
+      "question": "What does a mum remember about every country she’s visited?",
+      "answers": [
+        "The state of the toilets",
+        "The capital",
+        "The history",
+        "The language"
+      ],
+      "note": "Portugal: very clean. She’s told everybody."
+    },
+    {
+      "question": "What does a Dutchman call a hill?",
+      "answers": [
+        "A mountain",
+        "A hill",
+        "A slope",
+        "A nice place for a picnic"
+      ],
+      "note": "It’s eleven metres high. He’s bought boots."
+    },
+    {
+      "question": "What does a Brit wear when it’s eighteen degrees?",
+      "answers": [
+        "As little as possible",
+        "A winter coat",
+        "A raincoat",
+        "A thick jumper"
+      ],
+      "note": "The shirt’s off and the barbecue’s out. It’ll rain at four."
+    },
+    {
+      "question": "What does a Texan say about your country?",
+      "answers": [
+        "“It’d fit into Texas”",
+        "“It’s beautiful”",
+        "“It’s very old”",
+        "“It’s a long way away”"
+      ],
+      "note": "Four times, he says. He’s measured it."
+    },
+    {
+      "question": "Who takes the window seat and needs the toilet five times?",
+      "answers": [
+        "She does",
+        "He does",
+        "The baby",
+        "The man with the laptop"
+      ],
+      "note": "She’s climbed over the same stranger ten times. They’re practically engaged."
+    },
+    {
+      "question": "What does a man do at the top of a mountain?",
+      "answers": [
+        "Puts his hands on his hips",
+        "Cries",
+        "Enjoys the silence",
+        "Calls his mother"
+      ],
+      "note": "He nods at the valley as if he’d built it."
+    },
+    {
+      "question": "How much did Dad pay for the carpet in Marrakesh?",
+      "answers": [
+        "Too much, and he thinks he won",
+        "The right price",
+        "Half of what it’s worth",
+        "Nothing, he walked away"
+      ],
+      "note": "He haggled for an hour. They still tell the story in the shop."
+    }
+  ],
+  "tv": [
+    {
+      "question": "Ross from “Friends” says they were on a break. Who agrees with him?",
+      "answers": [
+        "Men",
+        "Women",
+        "Rachel",
+        "Anyone who’s been cheated on"
+      ],
+      "note": "The argument’s older than most marriages. It’s ended a few, too."
+    },
+    {
+      "question": "“Game of Thrones” has the Red Wedding. What did your family stop speaking over?",
+      "answers": [
+        "The seating plan",
+        "A massacre",
+        "The throne",
+        "A dragon"
+      ],
+      "note": "Aunt Maria sat next to the toilets. She’ll take it to the grave."
+    },
+    {
+      "question": "What does Homer Simpson have that every husband wants?",
+      "answers": [
+        "A wife who puts up with it",
+        "A good job",
+        "A full head of hair",
+        "A quiet home"
+      ],
+      "note": "Decades of marriage, and she’s still there. Science can’t explain it."
+    },
+    {
+      "question": "“Bridgerton” is on. What does he say?",
+      "answers": [
+        "“I’m not watching this”",
+        "“Finally”",
+        "“Turn it up”",
+        "“I’ve read all the books”"
+      ],
+      "note": "He’s standing behind the sofa. He’s been standing there for three episodes."
+    },
+    {
+      "question": "Where do the doctors of “Grey’s Anatomy” spend the night shift?",
+      "answers": [
+        "In a cupboard with a colleague",
+        "With the patients",
+        "In the canteen",
+        "In surgery"
+      ],
+      "note": "The patient’s stable. The marriage isn’t."
+    },
+    {
+      "question": "Walter White hid a drug empire from his wife. What can’t your husband hide?",
+      "answers": [
+        "One text from a Jessica",
+        "A drug empire",
+        "A second car",
+        "A parking ticket"
+      ],
+      "note": "His phone’s face down on the table. It’s never been face down before."
+    },
+    {
+      "question": "What does every man think after one episode of “Peaky Blinders”?",
+      "answers": [
+        "That he’d suit that haircut",
+        "That crime’s wrong",
+        "That he should drink less",
+        "That Birmingham looks nice"
+      ],
+      "note": "He’s bought the cap, too. He works in insurance."
+    },
+    {
+      "question": "Why does she watch true crime before going to sleep?",
+      "answers": [
+        "She’s taking notes",
+        "It relaxes her",
+        "She likes the music",
+        "She wants to join the police"
+      ],
+      "note": "He’s started making his own coffee."
+    },
+    {
+      "question": "“The Crown” is on. What does Dad do?",
+      "answers": [
+        "Explains what really happened",
+        "Cries",
+        "Watches it quietly",
+        "Leaves the room"
+      ],
+      "note": "He wasn’t there either."
+    },
+    {
+      "question": "Who watched the next episode without you and pretends to be surprised?",
+      "answers": [
+        "Your wife",
+        "Your husband",
+        "Your mother",
+        "Your flatmate"
+      ],
+      "note": "She gasped two seconds early."
+    },
+    {
+      "question": "A sex scene comes on in “Game of Thrones”, and the whole family’s watching. What does Dad do?",
+      "answers": [
+        "Goes to check the boiler",
+        "Turns it up",
+        "Explains it",
+        "Holds your mother’s hand"
+      ],
+      "note": "It’s July. The boiler’s been off since April."
+    },
+    {
+      "question": "What does a contestant on “Love Island” call four days together?",
+      "answers": [
+        "A serious relationship",
+        "A holiday",
+        "A nice start",
+        "Too early to say"
+      ],
+      "note": "He’d take a bullet for her. A new girl’s arriving on Thursday."
+    },
+    {
+      "question": "What does Dad do during “Who Wants to Be a Millionaire”?",
+      "answers": [
+        "Shouts the wrong answer",
+        "Whispers the right one",
+        "Takes notes",
+        "Phones a friend"
+      ],
+      "note": "“I knew that,” he says, once they’ve said it."
+    },
+    {
+      "question": "What does the boss in “The Office” believe about himself?",
+      "answers": [
+        "That he’s the funny one",
+        "That he’s too strict",
+        "That he’s replaceable",
+        "That he talks too much"
+      ],
+      "note": "Everybody laughed. Everybody’s got a mortgage."
+    },
+    {
+      "question": "Sherlock Holmes needs a clue. What does a wife need?",
+      "answers": [
+        "One look at his face",
+        "Two clues",
+        "A warrant",
+        "A magnifying glass"
+      ],
+      "note": "She knew before he’d closed the door."
+    },
+    {
+      "question": "What does a Greek mother say while she watches “MasterChef”?",
+      "answers": [
+        "“Mine’s better”",
+        "“What a chef”",
+        "“I’ll try that one”",
+        "“I’d never manage that”"
+      ],
+      "note": "He’s got two Michelin stars. She’s got a tray of pastitsio and no doubts."
+    },
+    {
+      "question": "What does Dr. House have in common with your grandfather?",
+      "answers": [
+        "He’s rude, and he calls it honesty",
+        "A medical degree",
+        "A motorbike",
+        "A gift for the piano"
+      ],
+      "note": "The difference is that House is usually right."
+    },
+    {
+      "question": "In every group of friends, who’s the Samantha from “Sex and the City”?",
+      "answers": [
+        "The one who says she isn’t",
+        "The shy one",
+        "The married one",
+        "Nobody"
+      ],
+      "note": "The other three had answered before you finished the question."
+    },
+    {
+      "question": "What does Mum ask about every actor on the screen?",
+      "answers": [
+        "“What else was he in?”",
+        "“Who’s the director?”",
+        "“Is he any good?”",
+        "“How did he prepare for this?”"
+      ],
+      "note": "You’re not allowed to watch the end until somebody remembers."
+    },
+    {
+      "question": "She says “Just one more episode.” When do they go to bed?",
+      "answers": [
+        "When it’s getting light",
+        "In an hour",
+        "Straight after it",
+        "Before midnight"
+      ],
+      "note": "He’s got a meeting at nine. He’ll be there in body."
+    }
+  ],
+  "food": [
+    {
+      "question": "What does a man need before he can cook?",
+      "answers": [
+        "An audience",
+        "A recipe",
+        "An apron",
+        "An onion"
+      ],
+      "note": "He’s made one omelette. He’s waiting for the applause."
+    },
+    {
+      "question": "She says “I’m not hungry, I’ll just have some of yours.” What’s left for you?",
+      "answers": [
+        "The plate",
+        "Half",
+        "Most of it",
+        "All of it, she was joking"
+      ],
+      "note": "There’s one chip. It’s the burnt one."
+    },
+    {
+      "question": "What does an Italian do when he sees pineapple on a pizza?",
+      "answers": [
+        "Goes into mourning",
+        "Tries a slice",
+        "Asks for the recipe",
+        "Picks it off politely"
+      ],
+      "note": "The funeral’s on Thursday. No flowers, no fruit."
+    },
+    {
+      "question": "How does a man order his steak?",
+      "answers": [
+        "Rare, so the others can hear",
+        "Well done",
+        "However the chef likes it",
+        "With a salad instead of chips"
+      ],
+      "note": "He’s been chewing since eight."
+    },
+    {
+      "question": "What does Grandma say after your third plate?",
+      "answers": [
+        "“You’ve eaten nothing”",
+        "“Well done”",
+        "“That’s enough now”",
+        "“Leave some for the others”"
+      ],
+      "note": "You look pale, too. She’s frying something."
+    },
+    {
+      "question": "What does a Brit do in a crisis?",
+      "answers": [
+        "Puts the kettle on",
+        "Panics",
+        "Calls the police",
+        "Cries on a stranger"
+      ],
+      "note": "The roof’s gone. Do you take milk?"
+    },
+    {
+      "question": "How hot does he want his curry?",
+      "answers": [
+        "Hotter than he can take",
+        "Mild",
+        "Medium",
+        "Whatever the cook suggests"
+      ],
+      "note": "“It’s fine,” he says. His ears have gone red."
+    },
+    {
+      "question": "What does she say about dessert?",
+      "answers": [
+        "“We’ll share one”",
+        "“No, thank you”",
+        "“One each, please”",
+        "“I’m too full”"
+      ],
+      "note": "Two spoons came. Only one of them got dirty."
+    },
+    {
+      "question": "He cooked. Who’s doing the washing-up?",
+      "answers": [
+        "She is",
+        "He is",
+        "The guests are",
+        "They’re doing it together"
+      ],
+      "note": "He used eleven pans for one sauce. He’s resting."
+    },
+    {
+      "question": "What’s on a Greek table for two?",
+      "answers": [
+        "Food for eight",
+        "Two salads",
+        "A candle and two glasses",
+        "Exactly what they ordered"
+      ],
+      "note": "And a little something from the house, in case you’re still hungry."
+    },
+    {
+      "question": "What does he do when the waiter lets him taste the wine?",
+      "answers": [
+        "Nods as if he knew",
+        "Sends it back",
+        "Asks what it is",
+        "Says that he can’t tell"
+      ],
+      "note": "It could’ve been vinegar. He’d still have nodded."
+    },
+    {
+      "question": "What does a French chef do when you ask for ketchup?",
+      "answers": [
+        "Takes it personally",
+        "Brings it",
+        "Asks how much",
+        "Joins you"
+      ],
+      "note": "He’s sitting down now. Somebody’s holding his hand."
+    },
+    {
+      "question": "When does the diet start?",
+      "answers": [
+        "On Monday",
+        "Today",
+        "Right after breakfast",
+        "It started last week"
+      ],
+      "note": "It’s Tuesday. There’s no point in rushing it."
+    },
+    {
+      "question": "What does a vegan bring to a barbecue?",
+      "answers": [
+        "A speech",
+        "A salad",
+        "Some sausages",
+        "Nothing"
+      ],
+      "note": "There’s plenty left. Nobody’s asked for seconds."
+    },
+    {
+      "question": "What does he eat while she’s away for the weekend?",
+      "answers": [
+        "The same pizza, three times",
+        "Fish and vegetables",
+        "Home-made soup",
+        "The meals she left, heated up"
+      ],
+      "note": "He didn’t use a plate, either. It’s the cleanest the kitchen’s ever been."
+    },
+    {
+      "question": "What does a Spaniard call a meal at one o’clock?",
+      "answers": [
+        "Breakfast",
+        "Lunch",
+        "Late",
+        "Dinner"
+      ],
+      "note": "Lunch is at three. Dinner’s when you’ve gone to bed."
+    },
+    {
+      "question": "What does an American call a small drink?",
+      "answers": [
+        "A litre of it",
+        "An espresso",
+        "Half a glass",
+        "A sip"
+      ],
+      "note": "It’s got a handle, and the refill’s free."
+    },
+    {
+      "question": "What does a German miss most when he’s abroad?",
+      "answers": [
+        "The bread",
+        "The weather",
+        "His colleagues",
+        "The sea"
+      ],
+      "note": "He’ll describe it to you. Then he’ll describe the other forty kinds."
+    },
+    {
+      "question": "What does a hipster know about his coffee?",
+      "answers": [
+        "The farmer’s first name",
+        "The price",
+        "That it’s hot",
+        "Nothing, he just drinks it"
+      ],
+      "note": "It took eleven minutes. It tastes of lemon, and it’s supposed to."
+    },
+    {
+      "question": "Who finishes the children’s plates?",
+      "answers": [
+        "Dad",
+        "The dog",
+        "The children",
+        "Nobody"
+      ],
+      "note": "He “wasn’t really hungry”. That’s his third dinner."
+    }
+  ],
+  "films": [
+    {
+      "question": "In “Titanic”, Rose promises Jack that she’ll never let go. How long does it take?",
+      "answers": [
+        "About a minute",
+        "The rest of her life",
+        "Until the summer",
+        "A few years"
+      ],
+      "note": "There was room on that door. No man’s ever forgotten it."
+    },
+    {
+      "question": "What does James Bond never do after a night with a woman?",
+      "answers": [
+        "Call her",
+        "Sleep",
+        "Shoot somebody",
+        "Order a drink"
+      ],
+      "note": "Every woman’s met him. Hers drove a Fiat."
+    },
+    {
+      "question": "What does the woman in an action film run in?",
+      "answers": [
+        "High heels",
+        "Trainers",
+        "Army boots",
+        "Something sensible"
+      ],
+      "note": "Through the jungle, with a dinosaur behind her. Her hair looks great."
+    },
+    {
+      "question": "Why did women find the man in “Fifty Shades of Grey” so romantic?",
+      "answers": [
+        "He had a helicopter",
+        "He was a good listener",
+        "He wrote poems",
+        "He was always on time"
+      ],
+      "note": "Give the same man a bus pass, and it’s a crime film."
+    },
+    {
+      "question": "In “Shrek”, a princess marries an ogre. What do women call that?",
+      "answers": [
+        "A normal marriage",
+        "A fairy tale",
+        "A crime",
+        "A waste of a dress"
+      ],
+      "note": "He burps, he lives in a swamp, and his loudest friend’s always there."
+    },
+    {
+      "question": "Why does he take her to a horror film?",
+      "answers": [
+        "So that she’ll grab his arm",
+        "For the story",
+        "For the popcorn",
+        "She asked him to"
+      ],
+      "note": "She did hold his arm. He’d asked her to."
+    },
+    {
+      "question": "The shy girl takes off her glasses. What happens?",
+      "answers": [
+        "She’s suddenly beautiful",
+        "She walks into a door",
+        "She can’t read the menu",
+        "Nothing"
+      ],
+      "note": "Nobody had noticed for two years. They were very strong glasses."
+    },
+    {
+      "question": "What does he say when he cries at “The Lion King”?",
+      "answers": [
+        "“There’s something in my eye”",
+        "“It’s so sad”",
+        "“Hold me”",
+        "“I cry at everything”"
+      ],
+      "note": "It’s in both eyes. It’s always at the same minute."
+    },
+    {
+      "question": "Who keeps asking questions all through the film?",
+      "answers": [
+        "She does",
+        "He does",
+        "The man in front",
+        "The popcorn seller"
+      ],
+      "note": "“Who’s that? Is he bad? Why’s he got a knife?” It started two minutes ago."
+    },
+    {
+      "question": "What accent does the villain have in an American film?",
+      "answers": [
+        "British",
+        "American",
+        "Canadian",
+        "Australian"
+      ],
+      "note": "He’s got a plan, a white cat and an excellent tailor."
+    },
+    {
+      "question": "How did the prince recognise Cinderella after dancing with her all night?",
+      "answers": [
+        "By her shoe size",
+        "By her face",
+        "By her voice",
+        "By her name"
+      ],
+      "note": "He’d looked at her for hours. He couldn’t have told you the colour of her hair."
+    },
+    {
+      "question": "The girl in a horror film hears a noise in the cellar. What does she do?",
+      "answers": [
+        "Goes to look, in her underwear",
+        "Calls the police",
+        "Leaves the house",
+        "Locks the door and waits"
+      ],
+      "note": "The light’s broken as well. She’s brought a candle."
+    },
+    {
+      "question": "He’s just seen “Fast & Furious”. How does he drive home?",
+      "answers": [
+        "As if he were in it",
+        "Very carefully",
+        "He lets her drive",
+        "He takes the bus"
+      ],
+      "note": "It’s a Nissan Micra. There’s a child seat in the back."
+    },
+    {
+      "question": "What does a cop in a film have two days before he dies?",
+      "answers": [
+        "Plans for his retirement",
+        "A bad feeling",
+        "A cold",
+        "An argument with his boss"
+      ],
+      "note": "He’s just shown somebody a photo of the boat."
+    },
+    {
+      "question": "“I don’t mind, you choose.” Who chooses the film?",
+      "answers": [
+        "She does, after he’s chosen six",
+        "He does",
+        "They choose it together",
+        "The children do"
+      ],
+      "note": "He chose. She minded."
+    },
+    {
+      "question": "What do seven dwarfs living together need Snow White for?",
+      "answers": [
+        "The housework",
+        "Her singing",
+        "Her advice",
+        "Company"
+      ],
+      "note": "Seven grown men, one house, and nobody could find the broom."
+    },
+    {
+      "question": "How does a French film end?",
+      "answers": [
+        "With a cigarette and no answers",
+        "With a wedding",
+        "With an explosion",
+        "With a song on the beach"
+      ],
+      "note": "She left. Or he did. Somebody looked at the sea."
+    },
+    {
+      "question": "In a romantic comedy, how does he stop her from leaving?",
+      "answers": [
+        "He runs through the airport",
+        "He sends a message",
+        "He asks her in time",
+        "He doesn’t, he respects it"
+      ],
+      "note": "Your husband wouldn’t park. He’d slow down."
+    },
+    {
+      "question": "What does Dad do during “The Godfather”?",
+      "answers": [
+        "Says every line before the actors",
+        "Asks who everybody is",
+        "Covers his eyes",
+        "Falls in love with Sicily"
+      ],
+      "note": "He does the voice, too. The children have asked him to stop."
+    },
+    {
+      "question": "What does a man do after watching “Rocky”?",
+      "answers": [
+        "Four press-ups",
+        "A long run at dawn",
+        "Joins a boxing club",
+        "Nothing at all"
+      ],
+      "note": "He needed ice afterwards. He’s told everybody that he trains."
+    }
+  ],
+  "music": [
+    {
+      "question": "Why does a teenage boy learn to play the guitar?",
+      "answers": [
+        "Girls",
+        "His grandmother",
+        "The school orchestra",
+        "A love of the instrument"
+      ],
+      "note": "He knows one song. It’s “Wonderwall”."
+    },
+    {
+      "question": "What do you call a musician without a girlfriend?",
+      "answers": [
+        "Homeless",
+        "Single",
+        "Focused",
+        "A genius"
+      ],
+      "note": "His amplifier’s already at his mother’s."
+    },
+    {
+      "question": "What do women do when “Dancing Queen” comes on?",
+      "answers": [
+        "Scream and take their shoes off",
+        "Sit down",
+        "Ask who sings it",
+        "Go and get their coats"
+      ],
+      "note": "She’s fifty-three, not seventeen. Go on, tell her."
+    },
+    {
+      "question": "What do men do on the dance floor?",
+      "answers": [
+        "Hold a drink and nod",
+        "Spin",
+        "Lead",
+        "Dance"
+      ],
+      "note": "The feet haven’t moved since 2009."
+    },
+    {
+      "question": "What does Dad say about today’s music?",
+      "answers": [
+        "“That’s just noise”",
+        "“Turn it up”",
+        "“Who’s this? I like it”",
+        "“It’s better than ours was”"
+      ],
+      "note": "His father said the same about the Beatles."
+    },
+    {
+      "question": "What does Taylor Swift give an ex?",
+      "answers": [
+        "A song about him",
+        "His jumper back",
+        "A second chance",
+        "Some peace and quiet"
+      ],
+      "note": "The whole stadium knows it. So does his mother."
+    },
+    {
+      "question": "What does a woman sing after a break-up?",
+      "answers": [
+        "“I Will Survive”",
+        "“Happy Birthday”",
+        "“Jingle Bells”",
+        "The national anthem"
+      ],
+      "note": "Into a hairbrush, to three friends and an empty bottle."
+    },
+    {
+      "question": "Who gets the girls in a band?",
+      "answers": [
+        "The singer",
+        "The drummer",
+        "The bass player",
+        "The sound engineer"
+      ],
+      "note": "The bass player’s really nice. He’s helping to carry the boxes."
+    },
+    {
+      "question": "What’s a DJ doing with all those buttons?",
+      "answers": [
+        "Nothing",
+        "Mixing",
+        "Checking the volume",
+        "Writing a song"
+      ],
+      "note": "He pressed “play” at eleven. The hand on the headphones is for the photos."
+    },
+    {
+      "question": "What does a husband do at the opera?",
+      "answers": [
+        "Sleeps",
+        "Cries",
+        "Hums along",
+        "Reads the translation"
+      ],
+      "note": "The applause woke him up. He joined in, standing."
+    },
+    {
+      "question": "What does he play in the car on the first date?",
+      "answers": [
+        "Something he looked up that morning",
+        "His real playlist",
+        "The news",
+        "Whatever she likes"
+      ],
+      "note": "His most played song is “Barbie Girl”. The phone’s just said so out loud."
+    },
+    {
+      "question": "What does a singer do in an opera when she’s been stabbed?",
+      "answers": [
+        "Sings for ten more minutes",
+        "Dies",
+        "Calls for a doctor",
+        "Falls over quietly"
+      ],
+      "note": "There’s a second verse. The knife’s still in."
+    },
+    {
+      "question": "Who’s in the middle of the dance floor at every wedding?",
+      "answers": [
+        "The uncle with the tie round his head",
+        "The priest",
+        "The photographer",
+        "The couple, alone and in love"
+      ],
+      "note": "He’s got one move. People are standing back."
+    },
+    {
+      "question": "What does the metal fan with the skulls on his jacket do at home?",
+      "answers": [
+        "Cuddles his cat",
+        "Worships the devil",
+        "Fights",
+        "Smashes guitars"
+      ],
+      "note": "She’s called Princess. She’s got her own chair."
+    },
+    {
+      "question": "What does a jazz fan say when you don’t like it?",
+      "answers": [
+        "“You don’t understand it”",
+        "“Fair enough”",
+        "“Me neither”",
+        "“I’ll change it”"
+      ],
+      "note": "He’s nodding. Not to the beat, just in general."
+    },
+    {
+      "question": "What’s a Greek man singing about at four in the morning?",
+      "answers": [
+        "A woman who left him",
+        "The sea",
+        "His job",
+        "Football"
+      ],
+      "note": "He’s been married for thirty years. She’s at home. Nobody’s left anybody."
+    },
+    {
+      "question": "How does he sing along in the car?",
+      "answers": [
+        "Loudly, with the wrong words",
+        "Softly",
+        "In perfect harmony",
+        "He doesn’t, he listens"
+      ],
+      "note": "He’s known this song for thirty years. It was never about a chicken."
+    },
+    {
+      "question": "What do the neighbours’ children practise at eight on a Sunday?",
+      "answers": [
+        "The recorder",
+        "Chess",
+        "Their handwriting",
+        "Yoga"
+      ],
+      "note": "It’s the same four notes. Their parents have gone out."
+    },
+    {
+      "question": "What’s every Italian love song about?",
+      "answers": [
+        "Dying without her",
+        "Splitting the bill",
+        "The weather",
+        "Mutual respect"
+      ],
+      "note": "He can’t eat, he can’t sleep. He’s put on three kilos."
+    },
+    {
+      "question": "Who liked the band before it was famous?",
+      "answers": [
+        "The man with the beard and the record player",
+        "The singer’s mother",
+        "Your dentist",
+        "Nobody, they were terrible"
+      ],
+      "note": "He stopped liking them on the day you’d heard of them."
+    }
+  ],
+  "history": [
+    {
+      "question": "Why did Odysseus need ten years to get home?",
+      "answers": [
+        "He wouldn’t ask for directions",
+        "The wind",
+        "The gods",
+        "The sea monsters"
+      ],
+      "note": "He told his wife there’d been a Cyclops. Every husband’s got a Cyclops."
+    },
+    {
+      "question": "What did cavemen say when they came home without a mammoth?",
+      "answers": [
+        "“It was this big”",
+        "“We failed”",
+        "“Let’s try vegetables”",
+        "“It’s your turn tomorrow”"
+      ],
+      "note": "It got away. They always get away."
+    },
+    {
+      "question": "Why did Henry VIII need six wives?",
+      "answers": [
+        "It was never his fault",
+        "He loved weddings",
+        "He was unlucky",
+        "He was lonely"
+      ],
+      "note": "He’d like you to know that they were all crazy."
+    },
+    {
+      "question": "What did Socrates’ wife think of his philosophy?",
+      "answers": [
+        "That it didn’t pay the rent",
+        "That it was very deep",
+        "That it would last",
+        "That she’d like to hear more"
+      ],
+      "note": "He said he knew nothing. She’d been telling him for years."
+    },
+    {
+      "question": "What does a builder have in common with Michelangelo?",
+      "answers": [
+        "Four years for one ceiling",
+        "A love of marble",
+        "A steady hand",
+        "A sense of beauty"
+      ],
+      "note": "At least Michelangelo turned up."
+    },
+    {
+      "question": "What did Cleopatra do before she met Julius Caesar?",
+      "answers": [
+        "Got ready for three hours",
+        "Read a map",
+        "Wrote him a letter",
+        "Prayed"
+      ],
+      "note": "He was waiting downstairs. It felt longer than Gaul."
+    },
+    {
+      "question": "What would a Trojan wife have said about the wooden horse?",
+      "answers": [
+        "“You’re not bringing that in here”",
+        "“How lovely”",
+        "“Who’s it from?”",
+        "“Put it in the bedroom”"
+      ],
+      "note": "Nobody asked her. The city was gone by the morning."
+    },
+    {
+      "question": "What does Grandpa say about his time in the army?",
+      "answers": [
+        "That he ran the place",
+        "That he peeled potatoes",
+        "That he can’t remember",
+        "That it was boring"
+      ],
+      "note": "He was there for eighteen months. He peeled potatoes."
+    },
+    {
+      "question": "What did a man do right after discovering fire?",
+      "answers": [
+        "Invited his friends to stand around it",
+        "Put it out",
+        "Cooked some vegetables",
+        "Went to bed early"
+      ],
+      "note": "One of them held the stick. Nobody else was allowed to touch the stick."
+    },
+    {
+      "question": "Why does Napoleon have his hand in his jacket?",
+      "answers": [
+        "He’s looking for his keys",
+        "It’s a noble pose",
+        "He’s cold",
+        "He’s hiding a map"
+      ],
+      "note": "“They were here a minute ago, Josephine.”"
+    },
+    {
+      "question": "What did Penelope do while Odysseus was away?",
+      "answers": [
+        "Everything",
+        "Nothing",
+        "Cried by the sea",
+        "Moved in with her mother"
+      ],
+      "note": "The child, the house, the kingdom and 108 men who wouldn’t leave. Then he came home and wanted a bath."
+    },
+    {
+      "question": "Why did Columbus say that he’d reached Asia?",
+      "answers": [
+        "He wouldn’t admit he was wrong",
+        "His map was old",
+        "It was dark",
+        "It smelled like Asia"
+      ],
+      "note": "He stuck to it for the rest of his life. You’ve been in a car with that man."
+    },
+    {
+      "question": "What did the Vikings’ wives say when the ships left for England?",
+      "answers": [
+        "“Bring something nice back”",
+        "“Don’t go”",
+        "“Write to me”",
+        "“Say hello from us”"
+      ],
+      "note": "They brought back half a monastery. It didn’t go with the curtains."
+    },
+    {
+      "question": "What did the cavewoman say about their new cave?",
+      "answers": [
+        "“We need a rug”",
+        "“It’s perfect”",
+        "“It’s a bit dark”",
+        "“Where’s the bear?”"
+      ],
+      "note": "He thought it was finished. He’d put his stick in it."
+    },
+    {
+      "question": "How did a man impress women in the Middle Ages?",
+      "answers": [
+        "He got hit by a man on a horse",
+        "He listened",
+        "He could read",
+        "He washed"
+      ],
+      "note": "Now he does it with a motorbike. She’s still looking at the one with the castle."
+    },
+    {
+      "question": "Helen left her husband, and the Greeks sent a thousand ships. What does a modern man send?",
+      "answers": [
+        "Forty-one messages",
+        "A thousand ships",
+        "Flowers",
+        "Nothing, he lets her go"
+      ],
+      "note": "The first one says “Fine.” The last one says “please”."
+    },
+    {
+      "question": "What did the men of ancient Athens do in the square all day?",
+      "answers": [
+        "Fixed the world, without working",
+        "Shopped",
+        "Trained",
+        "Worked"
+      ],
+      "note": "It’s two and a half thousand years later. Now they’ve got coffee."
+    },
+    {
+      "question": "Why did Marie Antoinette need another pair of shoes?",
+      "answers": [
+        "She had nothing to wear",
+        "The old ones were broken",
+        "The palace was cold",
+        "She walked a lot"
+      ],
+      "note": "The people had no bread. She understood. She had no beige."
+    },
+    {
+      "question": "What did the first men on the Moon leave behind?",
+      "answers": [
+        "Their things, all over the floor",
+        "A poem",
+        "A thank-you note",
+        "Everything tidy"
+      ],
+      "note": "Boots, cameras, bags. They said they’d get them later."
+    },
+    {
+      "question": "How did the Romans avoid asking for directions?",
+      "answers": [
+        "They built the roads straight",
+        "They stayed at home",
+        "They followed the stars",
+        "They asked their wives"
+      ],
+      "note": "A man will move a mountain before he’ll stop and ask."
+    }
+  ],
+  "animals": [
+    {
+      "question": "What does the lion do while the lionesses hunt?",
+      "answers": [
+        "Lies down and looks important",
+        "Hunts too",
+        "Looks after the cubs",
+        "Cleans up"
+      ],
+      "note": "He’ll eat first, though. He’s had a long day."
+    },
+    {
+      "question": "What does your dog think when you’ve taken the bins out?",
+      "answers": [
+        "That you’re back from the war",
+        "That you smell",
+        "That it’s dinner time",
+        "Nothing much"
+      ],
+      "note": "Your wife didn’t look up."
+    },
+    {
+      "question": "What does a praying mantis do that a wife only thinks about?",
+      "answers": [
+        "Bites his head off",
+        "Builds a nest",
+        "Flies away",
+        "Sleeps in"
+      ],
+      "note": "He’d asked what was for dinner."
+    },
+    {
+      "question": "Who said “No dog in this house” and now sleeps next to it?",
+      "answers": [
+        "Dad",
+        "Mum",
+        "Grandma",
+        "The cat"
+      ],
+      "note": "He cooks chicken for it. He’s never cooked chicken for you."
+    },
+    {
+      "question": "What does your cat think you are?",
+      "answers": [
+        "Staff",
+        "Its mother",
+        "A friend",
+        "A very large cat"
+      ],
+      "note": "Dinner was four minutes late. It’s been noted."
+    },
+    {
+      "question": "What does a peacock have in common with a man at the gym?",
+      "answers": [
+        "All show, and thin legs",
+        "Good manners",
+        "A healthy diet",
+        "Natural modesty"
+      ],
+      "note": "He’s turning round slowly, so that everybody can see. Nobody asked."
+    },
+    {
+      "question": "There’s a spider in the bath. What does she do?",
+      "answers": [
+        "Screams his name",
+        "Picks it up",
+        "Has her bath",
+        "Opens the window for it"
+      ],
+      "note": "He’s come with a slipper. He’s just as scared, but he’s got a slipper."
+    },
+    {
+      "question": "What does a tiny dog do when it meets a huge one?",
+      "answers": [
+        "Starts a fight",
+        "Hides",
+        "Says hello",
+        "Walks past"
+      ],
+      "note": "He weighs three kilos, and somebody’s holding him back. Every bar’s got one."
+    },
+    {
+      "question": "Why does the male bird sing at five in the morning?",
+      "answers": [
+        "He wants a girlfriend",
+        "He’s happy",
+        "He’s hungry",
+        "He loves the sunrise"
+      ],
+      "note": "He’s been under her window since four. He hasn’t got a job, either."
+    },
+    {
+      "question": "What do you call a woman with three cats?",
+      "answers": [
+        "Single",
+        "Allergic",
+        "A vet",
+        "Busy"
+      ],
+      "note": "They’ve all got human names. One of them’s named after her ex."
+    },
+    {
+      "question": "Who does she call “my love” these days?",
+      "answers": [
+        "The dog",
+        "Her husband",
+        "The baby",
+        "Her boss"
+      ],
+      "note": "He looked up when she said it. She was talking to the dog."
+    },
+    {
+      "question": "What does a fisherman catch on a Sunday?",
+      "answers": [
+        "Six hours away from his wife",
+        "A fish",
+        "A cold",
+        "Nothing, it’s about nature"
+      ],
+      "note": "He’s never brought home a fish. She’s never asked."
+    },
+    {
+      "question": "Which animal is your mother when you come home at four in the morning?",
+      "answers": [
+        "An owl",
+        "A bear",
+        "A mouse",
+        "A sheep"
+      ],
+      "note": "She’s sitting in the dark. She’s not angry, she says."
+    },
+    {
+      "question": "Why does he walk his sister’s puppy in the park?",
+      "answers": [
+        "To meet women",
+        "For the exercise",
+        "To help his sister",
+        "The puppy needs it"
+      ],
+      "note": "It works. They all want to see the puppy again."
+    },
+    {
+      "question": "What does a daughter’s pony cost?",
+      "answers": [
+        "Her father’s savings",
+        "A few apples",
+        "A bit of hay",
+        "Less than a bicycle"
+      ],
+      "note": "She wanted to try it once. He’s on first-name terms with the vet."
+    },
+    {
+      "question": "What’s the first thing a married couple’s parrot learns to say?",
+      "answers": [
+        "“You never listen”",
+        "“Hello”",
+        "“Good night, darling”",
+        "“I love you”"
+      ],
+      "note": "It does both voices. Guests have stopped coming."
+    },
+    {
+      "question": "Why’s it so easy for a penguin to be faithful?",
+      "answers": [
+        "They all look the same",
+        "They’re romantic",
+        "They’re religious",
+        "They’re too cold"
+      ],
+      "note": "He’s gone home with the wrong one twice. Nobody’s said anything."
+    },
+    {
+      "question": "What do gorillas and men in meetings have in common?",
+      "answers": [
+        "They make noise to look in charge",
+        "They listen",
+        "They share the fruit",
+        "They leave early"
+      ],
+      "note": "He beat his chest for twenty minutes. She’d already sent the email."
+    },
+    {
+      "question": "What does a Swiss farmer know about each of his cows?",
+      "answers": [
+        "Her name, and her birthday",
+        "Her price",
+        "Nothing",
+        "That she’s a cow"
+      ],
+      "note": "There are forty of them. He’s forgotten his wife’s birthday."
+    },
+    {
+      "question": "Why is a seagull like your friend who’s on a diet?",
+      "answers": [
+        "It only eats from your plate",
+        "It’s always early",
+        "It hates fish",
+        "It’s very quiet"
+      ],
+      "note": "It said that it didn’t want any chips."
+    }
+  ]
+}

@@ -1,19 +1,30 @@
 import { useState } from 'react'
+import { BoardView, useBoard } from '../components/Board'
 import { Button } from '../components/Button'
+import { Dialog } from '../components/Dialog'
 import { Emblem } from '../components/Emblem'
 import { LifelineMark } from '../components/Lifelines'
 import { Stage } from '../components/Stage'
 import { TopBar } from '../components/TopBar'
 import { Wordmark } from '../components/Wordmark'
 import { t } from '../copy'
+import { dayOf, PER_DAY, themeOf } from '../game/daily'
 import type { Lifeline } from '../game/types'
+import { dailyProgress } from '../lib/daily'
 import { highScores } from '../lib/scores'
+import { partyConfigured } from '../party/supabase'
 
-export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () => void }) {
+const BoardDialog = ({ onClose }: { onClose: () => void }) => <Dialog title={t.board.title} onClose={onClose}><BoardView {...useBoard()} /></Dialog>
+
+export function Landing({ onSolo, onParty, onDaily }: { onSolo: () => void; onParty: () => void; onDaily: () => void }) {
   const [scores] = useState(highScores)
   const best = scores[0]
+  const [boardOpen, setBoardOpen] = useState(false)
+  const [today] = useState(() => dailyProgress(dayOf(new Date())))
+  const todayDone = today.picks.length === PER_DAY
   return (
     <Stage audience>
+      {boardOpen && <BoardDialog onClose={() => setBoardOpen(false)} />}
       <TopBar plain />
       <main>
         <section className="gutter mx-auto flex min-h-[calc(100dvh-3.75rem)] max-w-5xl flex-col items-center justify-center pb-[17vh] text-center">
@@ -25,7 +36,14 @@ export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () =
             <Button size="lg" className="flex-1" onClick={onSolo}>{t.landing.solo}</Button>
             <Button size="lg" look="outline" className="flex-1" onClick={onParty}>{t.landing.party}</Button>
           </div>
-          {best && <p className="mt-4 font-semibold text-gold">{t.landing.best(t.prize(best.prize))}</p>}
+          <button type="button" onClick={onDaily} data-daily className="mt-3 flex min-h-14 w-full max-w-md animate-rise items-center justify-between gap-3 rounded-xl border border-line bg-stage/80 px-4 py-2 text-left transition hover:border-gold hover:bg-velvet">
+            <span><b className="block text-gold-light">{t.daily.title(t.daily.themes[themeOf(today.day)])}</b><span className="text-sm text-haze">{todayDone ? t.daily.doneToday : t.daily.teaser}</span></span>
+            {today.streak > 0 && <span className="shrink-0 text-sm font-bold text-gold">{t.daily.streakShort(today.streak)}</span>}
+          </button>
+          <div className="mt-3 flex min-h-11 flex-wrap items-center justify-center gap-x-5 font-semibold text-gold">
+            {best && <p>{t.landing.best(best.points ? t.share.points(best.points) : t.prize(best.prize))}</p>}
+            {partyConfigured && <button type="button" onClick={() => setBoardOpen(true)} className="min-h-11 underline underline-offset-4 hover:text-gold-light">{t.board.teaser}</button>}
+          </div>
         </section>
 
         <div className="border-t border-gold/40 bg-night/92">
@@ -73,7 +91,7 @@ export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () =
               <ol className="mt-5 divide-y divide-line/70 border-y border-line/70">
                 {scores.map((s, i) => (
                   <li key={`${s.at}-${i}`} className="flex flex-wrap items-baseline justify-between gap-x-6 py-3">
-                    <span className="font-display text-xl font-bold text-gold tabular-nums">{t.prize(s.prize)}</span>
+                    <span className="font-display text-xl font-bold text-gold tabular-nums">{s.points ? t.share.points(s.points) : t.prize(s.prize)}</span>
                     <span className="text-haze">{t.landing.scoreRow(s.cleared)}, {t.date(s.at)}</span>
                   </li>
                 ))}

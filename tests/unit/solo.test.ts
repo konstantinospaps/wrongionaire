@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { difficultyAt, LADDER } from '../../src/game/ladder'
 import { SOLO_QUESTIONS as bank } from '../../src/game/questions'
+import { pointsFor, RUN_LENGTH, secondsFor } from '../../src/game/score'
 import { seeded } from '../../src/game/random'
-import { clearedCount, currentQuestion, newGame, pollAudience, prizeOf, soloReducer, type SoloAction, type SoloGame } from '../../src/game/solo'
+import { clearedCount, currentQuestion, newGame, NO_ANSWER, pollAudience, prizeOf, soloReducer, type SoloAction, type SoloGame } from '../../src/game/solo'
 
 const run = (game: SoloGame, ...actions: SoloAction[]) => actions.reduce(soloReducer, game)
 const answer = (game: SoloGame, right = true) => {
@@ -12,11 +13,13 @@ const answer = (game: SoloGame, right = true) => {
 const SEEDS = Array.from({ length: 200 }, (_, i) => i)
 
 describe('dealing', () => {
-  it('gives 15 different questions that get harder, in every game', () => {
+  it('gives a full run of different questions that get harder, in every game', () => {
     for (const seed of SEEDS) {
       const { questions, reserve } = newGame(bank, seed)
       expect(new Set([...questions, ...reserve].map((q) => q.id)).size).toBe(bank.length)
-      expect(questions.map((q) => q.difficulty)).toEqual(questions.map((_, i) => difficultyAt(i)))
+      expect(questions).toHaveLength(RUN_LENGTH)
+      expect(questions.slice(0, 15).map((q) => q.difficulty)).toEqual(Array.from({ length: 15 }, (_, i) => difficultyAt(i)))
+      expect(questions.slice(15, 60).every((q) => q.difficulty === 3)).toBe(true)
     }
   })
 
@@ -35,9 +38,9 @@ describe('dealing', () => {
 
   it('repeats nothing for fifteen games in a row, then brings back the oldest first', () => {
     const seen: string[] = []
-    for (let n = 0; n < 15; n++) seen.push(...newGame(bank, n, seen).questions.map((q) => q.id))
+    for (let n = 0; n < 15; n++) seen.push(...newGame(bank, n, seen).questions.slice(0, 15).map((q) => q.id))
     expect(new Set(seen).size).toBe(225)
-    const next = newGame(bank, 99, seen).questions.map((q) => q.id)
+    const next = newGame(bank, 99, seen).questions.slice(0, 15).map((q) => q.id)
     const repeats = next.filter((id) => seen.includes(id))
     expect(next.length - repeats.length).toBeGreaterThan(0) // the last unseen ones go first
     for (const id of repeats) expect(seen.indexOf(id)).toBeLessThan(15)
@@ -53,14 +56,17 @@ describe('dealing', () => {
 })
 
 describe('playing', () => {
-  it('wins the top prize after 15 right answers', () => {
+  it('reaches the top prize after 15 right answers, and goes on to the end of the run', () => {
     let game = newGame(bank, 1)
     for (let i = 0; i < 15; i++) {
       expect(game.index).toBe(i)
       expect(prizeOf(game)).toBe(i ? LADDER[i - 1] : 0)
       game = answer(game)
     }
-    expect(game.status).toBe('won')
+    expect([game.status, game.index]).toEqual(['choosing', 15])
+    expect(prizeOf(game)).toBe(1_000_000)
+    while (game.status !== 'won') game = answer(game)
+    expect(clearedCount(game)).toBe(RUN_LENGTH)
     expect(prizeOf(game)).toBe(1_000_000)
   })
 
@@ -131,5 +137,42 @@ describe('lifelines', () => {
       const later = answer(once)
       expect(run(later, { type: 'lifeline', lifeline, seed: 3 })).toBe(later)
     }
+  })
+})
+
+describe('points and the clock', () => {
+  const timed = (game: SoloGame, elapsed: number) =>
+    run(game, { type: 'select', option: currentQuestion(game).correct }, { type: 'lock', elapsed }, { type: 'reveal' })
+
+  it('never gives more time, and pays for speed, streaks and saved lifelines', () => {
+    for (let n = 2; n <= RUN_LENGTH; n++) expect(secondsFor(n)).toBeLessThanOrEqual(secondsFor(n - 1))
+    expect(pointsFor(1, 1000, 3).total).toBe(200)
+    expect(pointsFor(1, 30_000, 3).total).toBe(100)
+    expect(pointsFor(5, Infinity, 3)).toMatchObject({ speed: 0, streak: 500, total: 600 })
+    expect(pointsFor(15, 20_000, 2)).toMatchObject({ lifelines: 2000, total: 2800 })
+    expect(pointsFor(16, 0, 3).total).toBe(800)
+  })
+
+  it('adds up, and counts a lifeline as used', () => {
+    let game = run(newGame(bank, 1), { type: 'lifeline', lifeline: 'fifty', seed: 1 })
+    for (let i = 0; i < 15; i++) game = run(timed(game, Infinity), { type: 'next' })
+    expect(game.score).toBe(5 * 100 + 5 * 200 + 5 * 300 + 3 * 500 + 2000)
+  })
+
+  it('ends when the time runs out without an answer', () => {
+    const late = run(answer(newGame(bank, 1)), { type: 'timeout' })
+    expect([late.status, late.answers[1]]).toEqual(['revealed', NO_ANSWER])
+    expect(run(late, { type: 'timeout' })).toBe(late)
+    const over = run(late, { type: 'next' })
+    expect([over.status, clearedCount(over)]).toEqual(['lost', 1])
+  })
+
+  it('takes the referee’s score, whether it comes before or after the reveal', () => {
+    const game = newGame(bank, 1)
+    const { correct } = currentQuestion(game)
+    const official = { type: 'official', cleared: 1, score: 190 } as const
+    expect(run(game, { type: 'select', option: correct }, { type: 'lock', elapsed: 0 }, official, { type: 'reveal' }).score).toBe(190)
+    expect(run(timed(game, 0), official).score).toBe(190)
+    expect(run(timed(game, 0), { ...official, cleared: 0, score: 0 }).score).toBe(200)
   })
 })

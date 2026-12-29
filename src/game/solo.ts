@@ -1,4 +1,5 @@
 import { difficultyAt, prizeAfter, QUESTIONS_PER_GAME } from './ladder'
+import { pointsFor, RUN_LENGTH, type Points } from './score'
 import { seeded, shuffled, type Random } from './random'
 import type { DealtQuestion, Lifeline, Question } from './types'
 
@@ -9,6 +10,8 @@ import type { DealtQuestion, Lifeline, Question } from './types'
 export type SoloStatus = 'choosing' | 'locked' | 'revealed' | 'won' | 'lost'
 
 export interface SoloGame {
+  /** Tells one game from the next. */
+  seed: number
   status: SoloStatus
   questions: DealtQuestion[]
   /** Unused questions, for Change the Question. */
@@ -18,14 +21,25 @@ export interface SoloGame {
   removed: number[]
   audience: number[] | null
   used: Record<Lifeline, boolean>
-  /** What the player chose for each finished question. */
+  /** What the player chose for each finished question. NO_ANSWER when the time ran out. */
   answers: number[]
+  score: number
+  /** What the last right answer earned. */
+  gained: Points | null
+  /** How long the locked answer took. */
+  elapsed: number
+  /** The score by the database's own clock, which is the one that counts. */
+  official: { cleared: number; score: number } | null
 }
+
+export const NO_ANSWER = -1
 
 export type SoloAction =
   | { type: 'new'; seed: number; bank: Question[]; seen?: string[] }
   | { type: 'select'; option: number }
-  | { type: 'lock' }
+  | { type: 'lock'; elapsed?: number }
+  | { type: 'timeout' }
+  | { type: 'official'; cleared: number; score: number }
   | { type: 'reveal' }
   | { type: 'next' }
   | { type: 'lifeline'; lifeline: Lifeline; seed: number }
@@ -37,6 +51,7 @@ export function deal(question: Question, random: Random): DealtQuestion {
     category: question.category,
     difficulty: question.difficulty,
     text: question.question,
+    order,
     options: order.map((i) => question.answers[i]!),
     correct: order.indexOf(question.correctAnswerIndex),
     explanation: question.explanation,
@@ -55,16 +70,25 @@ export function newGame(bank: Question[], seed: number, seen: string[] = []): So
   const age = (q: DealtQuestion) => lastSeen.get(q.id) ?? -1
   const pool = shuffled(bank, random).map((q) => deal(q, random)).sort((a, b) => age(a) - age(b))
   const questions = Array.from({ length: QUESTIONS_PER_GAME }, (_, i) => takeNear(pool, difficultyAt(i)))
+  // One of each difficulty stays behind for Change the Question. The rest of the
+  // run is as hard as it can be.
+  const spares = [1, 2, 3].flatMap((d) => (pool.length ? [takeNear(pool, d)] : []))
+  while (questions.length < RUN_LENGTH && pool.length) questions.push(takeNear(pool, 3))
   return {
+    seed,
     status: 'choosing',
     questions,
-    reserve: pool,
+    reserve: [...spares, ...pool],
     index: 0,
     selected: null,
     removed: [],
     audience: null,
     used: { fifty: false, audience: false, swap: false },
     answers: [],
+    score: 0,
+    gained: null,
+    elapsed: 0,
+    official: null,
   }
 }
 
@@ -81,6 +105,7 @@ export const currentQuestion = (game: SoloGame) => game.questions[game.index]!
 export const clearedCount = (game: SoloGame) =>
   game.answers.filter((choice, i) => choice === game.questions[i]!.correct).length
 export const prizeOf = (game: SoloGame) => prizeAfter(clearedCount(game))
+export const unusedLifelines = (game: SoloGame) => Object.values(game.used).filter((used) => !used).length
 
 /** Every rule of Solo Mode. An action that is not allowed right now does nothing. */
 export function soloReducer(game: SoloGame, action: SoloAction): SoloGame {
@@ -94,11 +119,20 @@ export function soloReducer(game: SoloGame, action: SoloAction): SoloGame {
 
     case 'lock':
       if (game.status !== 'choosing' || game.selected === null) return game
-      return { ...game, status: 'locked' }
+      return { ...game, status: 'locked', elapsed: action.elapsed ?? Infinity }
+
+    case 'timeout':
+      if (game.status !== 'choosing') return game
+      return { ...game, status: 'revealed', selected: null, gained: null, answers: [...game.answers, NO_ANSWER] }
+
+    case 'official': {
+      const official = { cleared: action.cleared, score: action.score }
+      return { ...game, official, score: clearedCount(game) === action.cleared ? action.score : game.score }
+    }
 
     case 'reveal':
       if (game.status !== 'locked') return game
-      return { ...game, status: 'revealed', answers: [...game.answers, game.selected!] }
+      return revealed(game)
 
     case 'next':
       if (game.status !== 'revealed') return game
@@ -110,6 +144,14 @@ export function soloReducer(game: SoloGame, action: SoloAction): SoloGame {
       if (game.status !== 'choosing' || game.used[action.lifeline]) return game
       return useLifeline(game, action.lifeline, seeded(action.seed))
   }
+}
+
+function revealed(game: SoloGame): SoloGame {
+  const next = { ...game, status: 'revealed' as const, answers: [...game.answers, game.selected!] }
+  if (game.selected !== currentQuestion(game).correct) return { ...next, gained: null }
+  const gained = pointsFor(game.index + 1, game.elapsed, unusedLifelines(game))
+  const score = game.official?.cleared === game.index + 1 ? game.official.score : game.score + gained.total
+  return { ...next, gained, score }
 }
 
 const freshQuestion = { status: 'choosing', selected: null, removed: [], audience: null } as const satisfies Partial<SoloGame>
