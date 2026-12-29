@@ -4,6 +4,7 @@ import { t } from '../copy'
 import { standings } from '../party/standings'
 import type { RoomPlayer } from '../party/types'
 import { Avatar } from './Avatar'
+import { GuiltyBadge } from './GuiltyBadge'
 
 /** Counts from the old score to the new one. */
 function Score({ value }: { value: number }) {
@@ -32,7 +33,7 @@ function Score({ value }: { value: number }) {
  * With `fromPrevious`, opens on the standings before this question, then the
  * points land and the rows slide to their new places.
  */
-export function Leaderboard({ players, myId, asked, fromPrevious = false }: { players: RoomPlayer[]; myId: string; asked: number; fromPrevious?: boolean }) {
+export function Leaderboard({ players, myId, asked, crimes = {}, fromPrevious = false }: { players: RoomPlayer[]; crimes?: Record<string, string>; myId: string; asked: number; fromPrevious?: boolean }) {
   const [settled, setSettled] = useState(!fromPrevious)
   useEffect(() => {
     if (settled) return
@@ -55,6 +56,7 @@ export function Leaderboard({ players, myId, asked, fromPrevious = false }: { pl
             {fromPrevious && p.points! > 0 && <span className="animate-pop text-sm font-bold text-hit">{t.party.gotIt(p.points!)}</span>}
             <b className="font-display text-2xl tabular-nums"><Score value={scoreOf(p)} /></b>
           </span>
+          {crimes[p.id] && <span className="col-span-3 col-start-2 -mt-2 pb-1"><GuiltyBadge crime={crimes[p.id]!} /></span>}
         </motion.li>
       ))}
     </ol>

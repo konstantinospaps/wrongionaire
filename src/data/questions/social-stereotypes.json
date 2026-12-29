@@ -266,20 +266,6 @@
     "explanation": "He eats at eleven at night now. He kisses the postman."
   },
   {
-    "id": "soc-020",
-    "category": "Social Stereotypes",
-    "difficulty": 2,
-    "question": "What does a minimalist own?",
-    "answers": [
-      "A garage where he hides everything he couldn’t throw away",
-      "One chair, and a very long explanation",
-      "A normal house",
-      "Nothing"
-    ],
-    "correctAnswerIndex": 1,
-    "explanation": "You can’t sit on the chair. It’s “in conversation with the wall”."
-  },
-  {
     "id": "soc-021",
     "category": "Social Stereotypes",
     "difficulty": 2,
@@ -306,20 +292,6 @@
     ],
     "correctAnswerIndex": 2,
     "explanation": "He said nothing. He simply looked at the tyre, then at his daughter."
-  },
-  {
-    "id": "soc-023",
-    "category": "Social Stereotypes",
-    "difficulty": 2,
-    "question": "What’s a wedding DJ’s greatest fear?",
-    "answers": [
-      "An uncle with a request",
-      "A bride who has read widely about acoustics",
-      "Silence",
-      "Running out of cables"
-    ],
-    "correctAnswerIndex": 0,
-    "explanation": "“Have you got the one that goes da-da-DAA?” He has asked nine times. He has sung it nine times."
   },
   {
     "id": "soc-024",
@@ -350,20 +322,6 @@
     "explanation": "He unlocks other people’s potential from his mother’s spare room."
   },
   {
-    "id": "soc-026",
-    "category": "Social Stereotypes",
-    "difficulty": 3,
-    "question": "What does an old-money family do with a broken chair?",
-    "answers": [
-      "Gives it to charity along with a generous cheque",
-      "Throws it away",
-      "Keeps it for two hundred years",
-      "Repairs it the same afternoon, with glue"
-    ],
-    "correctAnswerIndex": 2,
-    "explanation": "Nobody has sat on it since the duke. The duke is why it’s broken."
-  },
-  {
     "id": "soc-027",
     "category": "Social Stereotypes",
     "difficulty": 3,
@@ -376,20 +334,6 @@
     ],
     "correctAnswerIndex": 3,
     "explanation": "Try being honest back. You’ll find that he bruises like a peach."
-  },
-  {
-    "id": "soc-028",
-    "category": "Social Stereotypes",
-    "difficulty": 3,
-    "question": "What’s the most dangerous sentence at a family dinner?",
-    "answers": [
-      "“I think we’d all benefit from an early night”",
-      "“I’ve been reading about this online”",
-      "“Is there any more bread?”",
-      "“Pass the salt”"
-    ],
-    "correctAnswerIndex": 1,
-    "explanation": "By dessert, the moon landing was off, vaccines were on, and Grandma had taken a side."
   },
   {
     "id": "soc-029",
@@ -418,5 +362,89 @@
     ],
     "correctAnswerIndex": 0,
     "explanation": "Your son learned to swim. How sweet. Hers is on the board of an orchestra."
+  },
+  {
+    "id": "soc-041",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does a hairdresser ask while you’re trapped in the chair?",
+    "answers": [
+      "“Do you like silence?”",
+      "“What do you think of the economy?”",
+      "“Who did this?”",
+      "“Going anywhere nice this year?”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "You aren’t. You’ll invent a trip to Portugal. She’ll ask about it next time."
+  },
+  {
+    "id": "soc-042",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does a doctor’s son do for a living?",
+    "answers": [
+      "Whatever he likes, says his mother: medicine or surgery",
+      "He paints",
+      "He’s still deciding, with his parents’ support",
+      "He’s a DJ"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He wanted to be a dancer. He’s a very graceful surgeon."
+  },
+  {
+    "id": "soc-043",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does an accountant do at a party?",
+    "answers": [
+      "He sings",
+      "Works out who owes what",
+      "Dances",
+      "Starts a conga line in the kitchen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He had two beers and some nuts. He’s put it on one line."
+  },
+  {
+    "id": "soc-044",
+    "category": "Social Stereotypes",
+    "difficulty": 3,
+    "question": "What does a lawyer say when you ask “How are you?”",
+    "answers": [
+      "“Tired”",
+      "“Better for seeing you, old friend”",
+      "“It depends”",
+      "“Fine”"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "That’ll be two hundred euros."
+  },
+  {
+    "id": "soc-045",
+    "category": "Social Stereotypes",
+    "difficulty": 1,
+    "question": "What does a spoiled only child do with the last piece of cake?",
+    "answers": [
+      "Asks who else would like some",
+      "Leaves it",
+      "Shares it",
+      "There was never a question"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He doesn’t know the word “last”. They’ve always just bought another cake."
+  },
+  {
+    "id": "soc-046",
+    "category": "Social Stereotypes",
+    "difficulty": 2,
+    "question": "What does a personal assistant know about the boss?",
+    "answers": [
+      "Only what’s in the calendar",
+      "Everything, including the second phone",
+      "His coffee order",
+      "His name"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She buys the flowers. She buys both lots of flowers."
   }
 ]

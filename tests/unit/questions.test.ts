@@ -11,8 +11,9 @@ const solo = load('src/data/questions')
 // The live party questions are private, so a public copy of the code has only the solo set.
 const party = existsSync('supabase/questions') ? load('supabase/questions') : []
 const banks = [['solo', solo, 10], ['party', party, 10]] as const
-const ownVotes = existsSync('supabase/who-in-this-room.json')
-const votes: { id: string; question: string; explanation: string }[] = JSON.parse(readFileSync(ownVotes ? 'supabase/who-in-this-room.json' : 'supabase/who-in-this-room.example.json', 'utf8'))
+const voteFiles = ['who-in-this-room', 'who-in-this-room-18']
+const ownVotes = voteFiles.every((file) => existsSync(`supabase/${file}.json`))
+const votes: { id: string; question: string; explanation: string }[] = voteFiles.flatMap((file) => JSON.parse(readFileSync(`supabase/${file}${ownVotes ? '' : '.example'}.json`, 'utf8')))
 
 describe.each(banks.filter(([, bank]) => bank.length))('%s questions', (_name, bank, perLevel) => {
   it('are all complete', () => expect(bank.map(problemWith).filter(Boolean)).toEqual([]))
@@ -36,8 +37,8 @@ it('has no repeated id or question across both sets', () => {
   expect(new Set(all.map((q) => q.question.toLowerCase())).size).toBe(all.length)
 })
 
-it('ships 180 solo questions, and no party question', () => {
-  expect(SOLO_QUESTIONS).toHaveLength(180)
+it('ships 240 solo questions, and no party question', () => {
+  expect(SOLO_QUESTIONS).toHaveLength(240)
   expect(SOLO_QUESTIONS.some((q) => party.some((p) => p.id === q.id))).toBe(false)
 })
 
@@ -48,7 +49,7 @@ it('skips broken and duplicate entries instead of crashing', () => {
 })
 
 it('has a punchline with a name for every "Who in this room?" question', () => {
-  expect(votes.length).toBeGreaterThanOrEqual(ownVotes ? 90 : 15)
+  expect(votes.length).toBeGreaterThanOrEqual(ownVotes ? 90 + 60 : 15 + 15)
   expect(new Set(votes.map((q) => q.id)).size).toBe(votes.length)
   expect(new Set(votes.map((q) => q.question)).size).toBe(votes.length)
   for (const q of votes) {

@@ -8,6 +8,7 @@ import { useParty, type Party } from '../../party/useParty'
 import { Lobby } from './Lobby'
 import { PartyEntry } from './PartyEntry'
 import { PartyResults } from './PartyResults'
+import { TrialScene } from './TrialScene'
 import { Countdown, PartyRound, Standings } from './PartyRound'
 
 function moodOf(view: RoomView | null): Mood {
@@ -16,6 +17,9 @@ function moodOf(view: RoomView | null): Mood {
   switch (view.room.phase) {
     case 'question': return me?.answered ? 'tense' : 'idle'
     case 'reveal': return me?.isCorrect ? 'right' : 'wrong'
+    case 'trial':
+    case 'jury': return 'wrong'
+    case 'verdict': return view.room.trials.at(-1)?.outcome === 'forgiven' ? 'right' : 'wrong'
     case 'finished': return 'right'
     default: return 'idle'
   }
@@ -28,6 +32,9 @@ function Scene({ view, party }: { view: RoomView; party: Party }) {
     case 'countdown': return <Countdown endsAt={room.endsAt!} now={party.now} />
     case 'question':
     case 'reveal': return <PartyRound key={`${room.gameNo}-${room.position}`} view={view} party={party} />
+    case 'trial':
+    case 'jury':
+    case 'verdict': return <TrialScene key={`${room.gameNo}-${room.position}`} view={view} party={party} />
     case 'leaderboard': return <Standings key={room.position} view={view} />
     case 'finished': return <PartyResults view={view} party={party} />
   }

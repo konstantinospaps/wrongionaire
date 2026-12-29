@@ -9,6 +9,7 @@ import { t } from '../../copy'
 import { useAnswerKeys } from '../../lib/hooks'
 import { sound } from '../../lib/sound'
 import type { RoomView } from '../../party/RoomConnection'
+import { crimesOf } from '../../party/trials'
 import type { Party } from '../../party/useParty'
 
 export function Countdown({ endsAt, now }: { endsAt: number; now: () => number }) {
@@ -49,7 +50,8 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
     sound.play(me.isCorrect ? 'correct' : 'wrong')
   }, [revealed, me.isCorrect])
 
-  const isVote = room.settings.mode === 'room'
+  const isVote = room.settings.mode !== 'quiz'
+  const crimes = crimesOf(room)
   const right = question.winners ?? [question.correct]
   const lookOf = (i: number): AnswerLook => {
     if (revealed) return right.includes(i) ? 'right' : i === mine ? 'wrong' : 'faded'
@@ -80,6 +82,7 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
               const fans = revealed ? room.players.filter((p) => p.choice === i) : []
               return (
                 <AnswerButton key={i} index={i} text={option} badge={voted && <Avatar name={option} avatar={voted.avatar} />} look={lookOf(i)} disabled={mine !== null || revealed} onClick={() => void answer(i)}>
+                  {!revealed && voted && crimes[voted.id] && <span className="block text-sm font-semibold text-miss">{t.party.convicted}</span>}
                   {revealed && question.votes && <span className="block text-sm font-bold" data-votes={question.votes[i]}>{t.party.votes(question.votes[i]!)}</span>}
                   {fans.length > 0 && (
                     <span className="mt-1.5 flex flex-wrap gap-1" role="img" aria-label={t.party.chose(fans.map((p) => p.name).join(', '))}>
@@ -128,7 +131,7 @@ export function Standings({ view }: { view: RoomView }) {
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center gap-5 py-4" data-phase="leaderboard" data-position={room.position}>
       <Bulbs total={room.settings.questionCount} current={room.position} label={t.party.question(room.position, room.settings.questionCount)} />
       <h1 className="text-center font-display text-4xl font-extrabold">{t.party.leaderboard}</h1>
-      <Leaderboard players={room.players} myId={myId} asked={room.position} fromPrevious />
+      <Leaderboard players={room.players} myId={myId} asked={room.position} crimes={crimesOf(room)} fromPrevious />
     </div>
   )
 }

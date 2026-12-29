@@ -182,20 +182,6 @@
     "explanation": "He also “works hard and plays hard”, and has done neither since 2018."
   },
   {
-    "id": "dat-014",
-    "category": "Dating",
-    "difficulty": 1,
-    "question": "He says he “doesn’t really watch TV”. What does he watch?",
-    "answers": [
-      "Birds",
-      "The sunset, usually in complete silence",
-      "TV, but on a laptop",
-      "Only the news, and only in black and white"
-    ],
-    "correctAnswerIndex": 2,
-    "explanation": "He has seen all nine seasons. He’ll tell you about the cinematography."
-  },
-  {
     "id": "dat-015",
     "category": "Dating",
     "difficulty": 1,
@@ -336,20 +322,6 @@
     "explanation": "He’s a mystery wrapped in an enigma, wrapped in a photo of a van."
   },
   {
-    "id": "dat-025",
-    "category": "Dating",
-    "difficulty": 3,
-    "question": "What does “I’m an empath” mean on a second date?",
-    "answers": [
-      "You’re going to hear about their feelings for two hours",
-      "They’ve worked as a nurse",
-      "They’ll sense when you’re hungry",
-      "They’d like to know how your day was, from the beginning"
-    ],
-    "correctAnswerIndex": 0,
-    "explanation": "She could feel his energy. His energy was looking for the waiter."
-  },
-  {
     "id": "dat-026",
     "category": "Dating",
     "difficulty": 3,
@@ -418,5 +390,313 @@
     ],
     "correctAnswerIndex": 2,
     "explanation": "It rang. She stared at it. Nobody her age had ever seen one do that."
+  },
+  {
+    "id": "dat-031",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "Who pays on the first date?",
+    "answers": [
+      "The woman",
+      "The restaurant, moved by their love",
+      "The man, while saying “We could split it”",
+      "They each pay for what they ate"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "She reached for her bag slowly, like a cowboy who doesn’t want to shoot."
+  },
+  {
+    "id": "dat-032",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What do women want?",
+    "answers": [
+      "A kind man",
+      "A tall man",
+      "World peace",
+      "Someone who’s good with spreadsheets"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "He’s kind, he’s funny, and he’s saved four lives. He’s also five foot six, so no."
+  },
+  {
+    "id": "dat-033",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What do men want?",
+    "answers": [
+      "Any woman who answers",
+      "Someone who shares his passion for jazz",
+      "A soulmate",
+      "A woman who challenges him"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "His type is “yes”. He’s been told that it isn’t a type."
+  },
+  {
+    "id": "dat-034",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "Who looks nothing like their photos?",
+    "answers": [
+      "People who had a good photographer",
+      "Bridges",
+      "Everybody looks exactly the same",
+      "Women, thanks to filters"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He was looking for a deer with sparkles round its head. She walked in with a nose."
+  },
+  {
+    "id": "dat-035",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "Who lies about their age?",
+    "answers": [
+      "Trees",
+      "Wine",
+      "Women",
+      "Men"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "She turned twenty-nine again last week. Her daughter turns thirty in May."
+  },
+  {
+    "id": "dat-036",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "Who lies about their height, salary and number of exes?",
+    "answers": [
+      "Giraffes",
+      "People filling in a tax form",
+      "Women",
+      "Men"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "He’s short, he’s broke, and it was one. She moved to another country."
+  },
+  {
+    "id": "dat-037",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What attracts women to a man with a yacht?",
+    "answers": [
+      "His personality",
+      "Their shared love of sailing knots",
+      "The sea air",
+      "The yacht"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It’s sixty metres long, and it sleeps twelve. The personality, that is."
+  },
+  {
+    "id": "dat-038",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "Why is he dating a woman half his age?",
+    "answers": [
+      "Love is blind",
+      "Women his age know better",
+      "They met at a lecture on pensions",
+      "She laughs at his jokes, and means it"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She’s never heard of the Berlin Wall. He helped to build it."
+  },
+  {
+    "id": "dat-039",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "Why is she dating a man twice her age?",
+    "answers": [
+      "He’s rich, and he coughs",
+      "His hair",
+      "Older men make better dancers",
+      "She’s always loved history"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She takes him to all his check-ups. She asks the doctor to round it up or down."
+  },
+  {
+    "id": "dat-040",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What does a bad boy do for a living?",
+    "answers": [
+      "Crime",
+      "Something in insurance, but moodily",
+      "He borrows her car",
+      "He restores motorbikes with orphans"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "He has a neck tattoo, a dark past and no travel card."
+  },
+  {
+    "id": "dat-041",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "Who’s “totally over it” but watched your story in twelve seconds?",
+    "answers": [
+      "Your boss",
+      "Your ex",
+      "Your best friend",
+      "Your mum, by accident"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She’s over it. She’s so over it that she’s seen it from three accounts."
+  },
+  {
+    "id": "dat-042",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What does a man text his ex at 2 a.m.?",
+    "answers": [
+      "“I still have your umbrella”",
+      "“I hope that you’ve found happiness”",
+      "“Happy birthday”",
+      "“You up?”"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "She was up. She was up with somebody else."
+  },
+  {
+    "id": "dat-043",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does a woman do right after a break-up?",
+    "answers": [
+      "Cuts her own fringe",
+      "Calls his mother",
+      "Takes up a quiet hobby",
+      "Nothing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’ll miss him for a week. She’ll miss the fringe until spring."
+  },
+  {
+    "id": "dat-044",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What does a man do right after a break-up?",
+    "answers": [
+      "Reads about feelings",
+      "Writes her a long and honest letter",
+      "Joins a gym and posts it",
+      "Cries in front of his friends"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Day one. There’s a photo. There’s no day two."
+  },
+  {
+    "id": "dat-045",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "How does every man describe his ex?",
+    "answers": [
+      "“Too good for me”",
+      "“Crazy”",
+      "“Lovely”",
+      "“Someone I didn’t listen to enough”"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "All five of them were crazy. He’s the only thing they’ve got in common."
+  },
+  {
+    "id": "dat-046",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "How does every woman describe her ex?",
+    "answers": [
+      "“A narcissist”",
+      "“A sweetheart”",
+      "“A bit untidy”",
+      "“Someone I simply grew apart from”"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She’s seen two videos about it. He forgot her birthday, so it’s confirmed."
+  },
+  {
+    "id": "dat-047",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "Who posts “Finally happy” with a sunset?",
+    "answers": [
+      "A retired couple",
+      "Someone who’s forgotten all about their ex",
+      "Someone who isn’t",
+      "A photographer"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It went up at 23:47. It was for one person. He didn’t like it."
+  },
+  {
+    "id": "dat-048",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "What does a woman find out about her ex’s new girlfriend?",
+    "answers": [
+      "Her name",
+      "Nothing, she never looked",
+      "That she seems like a nice person",
+      "Everything, by lunchtime"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "She’s got the job, the school and the dog’s name. “I just came across it.”"
+  },
+  {
+    "id": "dat-049",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does he want back after the break-up?",
+    "answers": [
+      "The photo from their first holiday",
+      "The PlayStation",
+      "His letters",
+      "Her"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "She can keep the flat, the car and the dog. Not the controller."
+  },
+  {
+    "id": "dat-050",
+    "category": "Dating",
+    "difficulty": 3,
+    "question": "What’s his new girlfriend like, according to his ex?",
+    "answers": [
+      "Someone she’d like to have coffee with",
+      "Charming",
+      "Very different",
+      "A cheaper version of her"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "“I’m happy for him,” she said. She then made the face."
+  },
+  {
+    "id": "dat-051",
+    "category": "Dating",
+    "difficulty": 1,
+    "question": "When does an ex come back?",
+    "answers": [
+      "Never, once it’s over it’s over",
+      "When you need them",
+      "The minute you’re happy",
+      "After a year of therapy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "You’d got a new man and a new haircut. “Hey stranger.”"
+  },
+  {
+    "id": "dat-052",
+    "category": "Dating",
+    "difficulty": 2,
+    "question": "What does “We’re still friends” mean about an ex?",
+    "answers": [
+      "One of them’s still hoping",
+      "They’ve both moved on completely",
+      "They share a car",
+      "They’re friends"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "He helped her move house. He carried the bed. For her and Marco."
   }
 ]

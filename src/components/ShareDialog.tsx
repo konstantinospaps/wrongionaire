@@ -49,7 +49,7 @@ export function ShareDialog({ card, text, onClose }: { card: CardContent; text: 
         {ready && <img src={ready.url} alt={`${heading}. ${big}. ${line}`} className="size-full animate-rise" />}
         {image === 'failed' && <p className="p-6 text-haze">{t.share.failed}</p>}
       </div>
-      <p className="mt-4 text-haze">{text}</p>
+      <p className="mt-4 whitespace-pre-line text-haze">{text}</p>
       <div className="mt-4 flex flex-wrap gap-2">
         {canShare && <Button icon="share" onClick={share}>{t.share.native}</Button>}
         <Button look={canShare ? 'outline' : 'gold'} icon={copied ? 'check' : 'copy'} onClick={async () => (await copyText(`${text} ${link}`.trim())) && flashCopied()}>

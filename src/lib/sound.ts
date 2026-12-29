@@ -100,6 +100,20 @@ const sounds = {
     tone({ freq: 262, to: 116, at: 0.78, length: 1.1, type: 'sawtooth', volume: 0.16, cutoff: 1100 })
     tone({ freq: 60, to: 32, at: 0.78, length: 1.1, type: 'sine', volume: 0.4 })
   },
+  accused() {
+    ;[116.5, 110, 82.4].forEach((f, i) => brass(f, i * 0.42, 0.55, 0.14))
+    tone({ freq: 55, to: 30, at: 0.84, length: 1.6, type: 'sine', volume: 0.5 })
+  },
+  objection() {
+    tone({ freq: 185, length: 0.4, type: 'square', volume: 0.16, cutoff: 1800 })
+    tone({ freq: 139, length: 0.4, type: 'sawtooth', volume: 0.16, cutoff: 1800 })
+  },
+  gavel() {
+    for (const at of [0, 0.24, 0.62]) {
+      tone({ freq: 210, to: 70, at, length: 0.16, type: 'sine', volume: 0.55 })
+      noise({ at, length: 0.07, volume: 0.2, from: 1800, to: 600 })
+    }
+  },
   levelUp: () => [659.25, 987.77, 1318.5].forEach((f, i) => tone({ freq: f, at: i * 0.07, length: 0.4, volume: 0.1, type: 'sine' })),
   lifeline() {
     noise({ length: 0.5, volume: 0.09, from: 400, to: 7000 })

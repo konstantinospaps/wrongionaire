@@ -22,7 +22,7 @@ const asked = async (page: Page) => {
   const q = bank.find((b) => b.question === text)!
   return { ...q, intended: q.answers[q.correctAnswerIndex]! }
 }
-const option = (page: Page, text: string) => page.locator('[data-answer]').filter({ hasText: text }).first()
+const option = (page: Page, text: string) => page.locator('[data-answer]').filter({ has: page.getByText(text, { exact: true }) })
 async function answer(page: Page, right = true) {
   const q = await asked(page)
   const text = right ? q.intended : q.answers.find((a) => a !== q.intended)!
@@ -55,7 +55,7 @@ it('plays all 15 questions to victory, saves the score, shares it and restarts',
   const download = page.waitForEvent('download')
   await page.getByRole('link', { name: 'Save image' }).click()
   expect((await download).suggestedFilename()).toBe('wrongionaire.png')
-  await page.getByRole('button', { name: 'Close' }).click()
+  await page.getByRole('button', { name: 'Close', exact: true }).click()
 
   await page.getByRole('button', { name: 'Play again' }).click()
   expect(await page.locator('[data-progress]').textContent()).toBe('Question 1 of 15')
@@ -81,8 +81,10 @@ it('runs all three lifelines, once each', async () => {
   const page = await start()
   const before = await asked(page)
   await page.locator('[data-lifeline=audience]').click()
-  const votes = await page.locator('[data-answer]').allTextContents()
-  expect(votes.map((v) => Number(/(\d+)%$/.exec(v)![1])).reduce((a, b) => a + b)).toBe(100)
+  // Read the percentages alone: an answer can itself end in a number.
+  const votes = await page.locator('[data-answer] > span').filter({ hasText: /^\d+%$/ }).allTextContents()
+  expect(votes).toHaveLength(4)
+  expect(votes.map((v) => parseInt(v)).reduce((a, b) => a + b)).toBe(100)
   await page.locator('[data-lifeline=fifty]').click()
   expect(await page.locator('[data-look=removed]').count()).toBe(2)
   expect(await option(page, before.intended).getAttribute('data-look')).toBe('idle')
@@ -133,7 +135,7 @@ it.each([['small phone', 320, 568], ['phone', PHONE.width, PHONE.height], ['tabl
     if (width < 1024) {
       await page.getByRole('button', { name: 'Show prize ladder' }).click()
       expect(await page.locator('dialog li').count()).toBe(15)
-      await page.getByRole('button', { name: 'Close' }).click()
+      await page.getByRole('button', { name: 'Close', exact: true }).click()
     }
     await answer(page, false)
     await page.locator('[data-screen=over]').waitFor()

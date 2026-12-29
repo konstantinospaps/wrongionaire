@@ -2,17 +2,21 @@ import { useEffect, useState } from 'react'
 import { Avatar } from '../../components/Avatar'
 import { Button } from '../../components/Button'
 import { Confetti } from '../../components/Confetti'
+import { GuiltyBadge } from '../../components/GuiltyBadge'
 import { Podium } from '../../components/Podium'
 import { ShareDialog } from '../../components/ShareDialog'
 import { t } from '../../copy'
 import { sound } from '../../lib/sound'
 import type { RoomView } from '../../party/RoomConnection'
 import { standings } from '../../party/standings'
+import { crimesOf } from '../../party/trials'
+import type { RoomPlayer } from '../../party/types'
 import type { Party } from '../../party/useParty'
 
 export function PartyResults({ view, party }: { view: RoomView; party: Party }) {
   const { room, myId } = view
   const [sharing, setSharing] = useState(false)
+  const [showing, setShowing] = useState(false)
   const asked = room.settings.questionCount
   const table = standings(room.players)
   const me = table.find((p) => p.id === myId)!
@@ -20,8 +24,18 @@ export function PartyResults({ view, party }: { view: RoomView; party: Party }) 
   const isHost = room.hostId === myId
   const host = room.players.find((p) => p.id === room.hostId)
   const keen = room.players.filter((p) => p.ready && p.connected && p.id !== room.hostId).length
-  const isVote = room.settings.mode === 'room'
+  const isVote = room.settings.mode !== 'quiz'
   const verdict = (correct: number) => (isVote ? t.party.voteVerdicts : t.party.verdicts).find((v) => correct / asked >= v.atLeast)!.text
+
+  const crimes = crimesOf(room)
+  /** Everything the room pinned on a player, what they were convicted of first. */
+  const chargesOf = (p: RoomPlayer) => {
+    const all = (p.record ?? []).map(t.party.crime)
+    const worst = crimes[p.id]
+    return worst ? [worst, ...all.filter((c) => c !== worst)] : all
+  }
+  const wanted = [...room.players].sort((a, b) => chargesOf(b).length - chargesOf(a).length)
+  const mine = chargesOf(me)
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -60,6 +74,34 @@ export function PartyResults({ view, party }: { view: RoomView; party: Party }) 
           ))}
         </ol>
       </section>
+      {isVote && (
+        <section className="w-full text-left" data-records>
+          <h2 className="mb-3 font-display text-2xl font-bold">{t.party.records}</h2>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {wanted.map((p) => {
+              const charges = chargesOf(p)
+              return (
+                <li key={p.id} className="panel p-4" data-record={p.name} data-charges={charges.length}>
+                  <div className="flex items-center gap-3">
+                    <Avatar name={p.name} avatar={p.avatar} />
+                    <span className="min-w-0"><b className="block truncate">{p.name}</b><span className="text-sm text-haze">{t.party.charges(charges.length)}</span></span>
+                  </div>
+                  {crimes[p.id] && <div className="mt-3"><GuiltyBadge crime={crimes[p.id]!} /></div>}
+                  <ul className="mt-2 space-y-1 text-sm text-haze">{charges.filter((c) => c !== crimes[p.id]).map((c) => <li key={c}>{c}</li>)}</ul>
+                </li>
+              )
+            })}
+          </ul>
+          <Button look="outline" size="lg" icon="share" className="mt-4 w-full" onClick={() => setShowing(true)}>{t.party.shareRecords}</Button>
+        </section>
+      )}
+      {showing && (
+        <ShareDialog
+          card={{ heading: t.party.recordHeading(me.name), big: t.party.charges(mine.length), line: mine[0] ?? '' }}
+          text={t.party.recordsText(wanted.map((p) => t.party.recordLine(p.name, chargesOf(p).length, chargesOf(p)[0])))}
+          onClose={() => setShowing(false)}
+        />
+      )}
       {sharing && (
         <ShareDialog
           card={{ heading: me.rank === 1 ? (isVote ? t.party.voteWinner : t.party.winner) : `${me.name}, ${t.share.cardParty(me.rank, table.length)}`, big: me.rank === 1 ? me.name : t.share.points(me.score), line: `${me.rank === 1 ? `${t.share.points(me.score)}, ` : ''}${t.party.correctCount(me.correct, asked)}. ${verdict(me.correct)}` }}
