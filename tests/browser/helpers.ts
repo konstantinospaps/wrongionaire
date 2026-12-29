@@ -28,6 +28,10 @@ export async function openTheatre() {
       await page.goto(url + path)
       return page
     },
+    /** Saves a picture when SHOTS names a folder. */
+    async shot(page: Page, name: string) {
+      if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}.png`, fullPage: true })
+    },
     async close() {
       await browser.close()
       await server.close()

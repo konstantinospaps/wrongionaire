@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sample-who-001",
+    "question": "Who is most likely to befriend a pigeon?",
+    "explanation": "{name} says it’s networking."
+  },
+  {
+    "id": "sample-who-002",
+    "question": "Who is most likely to name their sourdough starter?",
+    "explanation": "{name} has asked us to use its full title."
+  },
+  {
+    "id": "sample-who-003",
+    "question": "Who is most likely to bring a spreadsheet to a picnic?",
+    "explanation": "{name} has a tab for the wasps."
+  },
+  {
+    "id": "sample-who-004",
+    "question": "Who is most likely to get stuck in a jumper?",
+    "explanation": "{name} is fine. {name} lives there now."
+  },
+  {
+    "id": "sample-who-005",
+    "question": "Who is most likely to clap when the plane lands?",
+    "explanation": "{name} was this close to a standing ovation."
+  },
+  {
+    "id": "sample-who-006",
+    "question": "Who is most likely to lose an argument with a toddler?",
+    "explanation": "{name} made some good points. The toddler had a drum."
+  },
+  {
+    "id": "sample-who-007",
+    "question": "Who is most likely to own eleven tote bags and never carry one?",
+    "explanation": "{name} left them all in the car, in a tote bag."
+  },
+  {
+    "id": "sample-who-008",
+    "question": "Who is most likely to cry at a furniture shop?",
+    "explanation": "{name} saw a very brave little lamp."
+  },
+  {
+    "id": "sample-who-009",
+    "question": "Who is most likely to wear sunglasses indoors?",
+    "explanation": "{name} can’t see any of us, and prefers it."
+  },
+  {
+    "id": "sample-who-010",
+    "question": "Who is most likely to narrate their own cooking?",
+    "explanation": "{name} is plating up for a camera that isn’t there."
+  },
+  {
+    "id": "sample-who-011",
+    "question": "Who is most likely to wave at a boat?",
+    "explanation": "The boat did not wave back at {name}. It never does."
+  },
+  {
+    "id": "sample-who-012",
+    "question": "Who is most likely to take up fencing for three days?",
+    "explanation": "{name} still owns the trousers."
+  },
+  {
+    "id": "sample-who-013",
+    "question": "Who is most likely to rehearse a phone call before making it?",
+    "explanation": "{name} was thrown by “hello”."
+  },
+  {
+    "id": "sample-who-014",
+    "question": "Who is most likely to thank a cash machine?",
+    "explanation": "{name} was raised properly, by somebody."
+  },
+  {
+    "id": "sample-who-015",
+    "question": "Who is most likely to start a band with no instruments?",
+    "explanation": "{name} is on vibes."
+  },
+  {
+    "id": "sample-who-016",
+    "question": "Who is most likely to keep the box, just in case?",
+    "explanation": "{name} has a box for the boxes."
+  },
+  {
+    "id": "sample-who-017",
+    "question": "Who is most likely to bow after parking?",
+    "explanation": "{name} was across two spaces."
+  },
+  {
+    "id": "sample-who-018",
+    "question": "Who is most likely to turn a short walk into an expedition?",
+    "explanation": "{name} packed a flare."
+  },
+  {
+    "id": "sample-who-019",
+    "question": "Who is most likely to correct a menu with a pen?",
+    "explanation": "{name} was asked to leave before the desserts, or desert’s."
+  },
+  {
+    "id": "sample-who-020",
+    "question": "Who is most likely to have a nemesis at the gym?",
+    "explanation": "The nemesis has never heard of {name}."
+  }
+]

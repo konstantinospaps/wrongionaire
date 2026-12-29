@@ -10,7 +10,18 @@ export type Category = (typeof CATEGORIES)[number]
 
 export type Phase = 'lobby' | 'countdown' | 'question' | 'reveal' | 'leaderboard' | 'finished'
 
+/** quiz: guess the stereotype. room: vote for one of the players. */
+export type PartyMode = 'quiz' | 'room'
+export const MIN_PLAYERS: Record<PartyMode, number> = { quiz: 2, room: 3 }
+export const MAX_OWN_QUESTIONS = 5
+
+export interface OwnQuestion {
+  id: string
+  text: string
+}
+
 export interface RoomSettings {
+  mode: PartyMode
   questionCount: 10 | 15
   seconds: 15 | 20 | 30
   categories: Category[]
@@ -28,6 +39,7 @@ export interface RoomPlayer {
   correct: number
   /** Whether they have locked an answer. What they chose stays secret until the reveal. */
   answered: boolean
+  /** Always null in a vote: those stay anonymous. */
   choice?: number | null
   points?: number
   isCorrect?: boolean
@@ -35,11 +47,17 @@ export interface RoomPlayer {
 
 export interface RoomQuestion {
   text: string
-  category: Category
+  category: Category | 'Who in This Room?'
   options: string[]
   /** Only sent once the question is over. */
   correct?: number
-  explanation?: string
+  explanation?: string | null
+  /** In a vote: who each option is, and whether a player wrote the question. */
+  candidates?: string[]
+  own?: boolean
+  /** In a vote, once it is over: votes per option, and the most-voted options. */
+  votes?: number[]
+  winners?: number[]
 }
 
 /** The room as the server describes it. Browsers display it and never change it. */
@@ -55,6 +73,8 @@ export interface RoomState {
   startsAt: number | null
   endsAt: number | null
   settings: RoomSettings
+  /** How many questions the players have written and not been asked yet. */
+  ownQuestions: number
   question: RoomQuestion | null
   players: RoomPlayer[]
 }
@@ -63,6 +83,7 @@ export interface RoomState {
 export interface RoomReply extends RoomState {
   serverNow: number
   myChoice: number | null
+  myQuestions: OwnQuestion[]
 }
 
 export const PARTY_ERRORS = [
@@ -76,6 +97,9 @@ export const PARTY_ERRORS = [
   'GAME_IN_PROGRESS',
   'ROOM_FULL',
   'NEED_TWO_PLAYERS',
+  'NEED_THREE_PLAYERS',
+  'BAD_QUESTION',
+  'TOO_MANY_QUESTIONS',
   'NOT_ALL_READY',
   'NOT_ENOUGH_QUESTIONS',
   'BAD_SETTINGS',

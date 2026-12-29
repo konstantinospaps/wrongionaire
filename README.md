@@ -11,6 +11,7 @@
 
 ## Features
 
+- **Two party games.** In the quiz, the stereotype wins. In "Who in this room?", the answers are the players: everyone votes in secret and the majority is right. Players can write their own questions for it.
 - **Real-time rooms.** Join by code or invite link. Everyone gets the same question, the same answer order and the same deadline.
 - **A server that referees.** Timing, scoring and turns are decided in the database, so a modified browser gains nothing.
 - **Reconnection.** Reload mid-question and you return to your seat, score and locked answer. If the host disappears, the room passes to someone else.
@@ -38,6 +39,7 @@ sequenceDiagram
 There is no separate game server. The rules are Postgres functions in [`supabase/migrations`](supabase/migrations), and the browser displays the state they return.
 
 - **Hidden answers.** Browsers have no access to any table. They can only call the game's functions, which send the right answer and other players' choices at the reveal and not before.
+- **Secret votes.** In "Who in this room?", the server counts the votes and never tells anyone who voted for whom, not even after the reveal.
 - **Races.** Each change locks its room first. One answer per player is a primary key, so twenty simultaneous clicks still count once.
 - **Fair clocks.** Speed points use the time an answer reaches the server. Each device estimates its offset from the server's clock, so countdowns agree.
 - **Missed messages.** Every state carries a version number, and a check-in every four seconds repairs whatever a dropped connection missed.
@@ -63,15 +65,15 @@ npm run supabase:start
 npm run dev
 ```
 
-**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, which Git ignores, and run it again.
+**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions and a few [sample votes](supabase/who-in-this-room.example.json) in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, and votes in `supabase/who-in-this-room.json`. Git ignores both. Then run it again.
 
 ## Tests
 
 | Command | What it checks |
 |---|---|
 | `npm test` | Solo rules, lifelines, the server clock and every question |
-| `npm run test:party` | Rooms, timing, scoring, cheating and reconnection, with up to 16 simulated players |
-| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and a full four-player game |
+| `npm run test:party` | Rooms, timing, scoring, votes, cheating and reconnection, with up to 16 simulated players |
+| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and full games of both party modes |
 
 The last two need the local Supabase from the steps above. The browser tests also need Chrome; set `CHROME` to its path if it isn't found.
 

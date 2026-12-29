@@ -4,7 +4,7 @@ import { allIn, API_KEY, API_URL, closeAll, db, intended, newPlayer, newRoom, op
 
 afterEach(closeAll)
 const code = (promise: Promise<unknown>) => promise.then(() => 'OK', (error) => error.code)
-const TABLES = ['questions', 'rooms', 'room_players', 'room_questions', 'room_answers', 'player_seen']
+const TABLES = ['questions', 'rooms', 'room_players', 'room_questions', 'room_answers', 'player_seen', 'room_prompts']
 
 describe('secrets', () => {
   it('shows nobody the answer or the others\' choices before the reveal', async () => {
@@ -46,7 +46,7 @@ describe('secrets', () => {
 
   it('does not expose the internal functions', async () => {
     const [ana] = (await newRoom('Ana', 'Bo')) as [Player]
-    for (const fn of ['advance', 'snapshot', 'publish', 'tick_rooms']) {
+    for (const fn of ['advance', 'snapshot', 'publish', 'tick_rooms', 'vote_question', 'count_votes']) {
       expect((await ana.supabase.rpc(fn, { p_room: room(ana).roomId })).error, fn).not.toBeNull()
       expect((await ana.supabase.schema('private').rpc(fn, {})).error, fn).not.toBeNull()
     }
@@ -99,6 +99,7 @@ describe('rules of the room', () => {
     const p_room = room(ana).roomId
     const calls: [string, object][] = [
       ['sync_room', {}], ['set_ready', { p_ready: true }], ['start_game', {}], ['leave_room', {}], ['rematch', {}],
+      ['add_question', { p_question: 'Who?' }], ['remove_question', { p_question: crypto.randomUUID() }],
       ['submit_answer', { p_position: 1, p_choice: 0 }], ['remove_player', { p_player: ana.id }],
       ['update_settings', { p_question_count: 10, p_seconds: 15, p_categories: ['Dating'], p_speed_bonus: true }],
     ]
@@ -137,7 +138,7 @@ describe('rules of the room', () => {
   it('rejects bad settings, names and codes', async () => {
     const [ana] = (await newRoom('Ana', 'Bo')) as [Player]
     const s = room(ana).settings
-    for (const bad of [{ questionCount: 500 }, { seconds: 1 }, { categories: [] }, { categories: ['Nope'] }]) {
+    for (const bad of [{ questionCount: 500 }, { seconds: 1 }, { categories: [] }, { categories: ['Nope'] }, { categories: ['Who in This Room?'] }, { mode: 'chaos' }]) {
       expect(await code(ana.link.updateSettings({ ...s, ...bad } as typeof s))).toBe('BAD_SETTINGS')
     }
     const bo = await newPlayer('x')

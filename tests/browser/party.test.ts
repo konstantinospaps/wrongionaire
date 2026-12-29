@@ -69,8 +69,9 @@ it('runs a real ten-question game in four browsers, through a reload, a podium a
 
     const right = await intendedText(code)
     const press = (page: Page, correct: boolean) => {
+      const exact = page.getByText(right, { exact: true }) // "Men" is also part of "Women"
       const options = page.locator('[data-answer]')
-      return (correct ? options.filter({ hasText: right }) : options.filter({ hasNotText: right })).first().click()
+      return (correct ? options.filter({ has: exact }) : options.filter({ hasNot: exact })).first().click()
     }
     await press(host, true)
     await bo.locator('ul [title=Ana] svg').waitFor() // Bo sees that Ana locked in, not what
@@ -112,6 +113,53 @@ it('runs a real ten-question game in four browsers, through a reload, a podium a
   await host.getByText('1 player wants a rematch.').waitFor()
   await host.getByRole('button', { name: 'Rematch' }).click()
   await Promise.all(pages.map((p) => p.locator('[data-room-code]').waitFor()))
+  expect(theatre.problems).toEqual([])
+}, 90_000)
+
+it('plays "Who in this room?" with a question written by a guest', async () => {
+  const { host, guests, pages, code } = await openRoom(['Ana', 'Bo', 'Wolfeschlegelst'])
+  const [bo, cy] = guests as [Page, Page]
+  await host.getByRole('button', { name: 'Who in this room?' }).click()
+  await bo.getByLabel('Who is most likely to…').fill('marry a llama?')
+  await bo.getByRole('button', { name: 'Add', exact: true }).click()
+  await bo.locator('[data-own-question]', { hasText: 'Who is most likely to marry a llama?' }).waitFor()
+  await host.getByText('The others have written 1. Good luck.').waitFor()
+  expect(await host.getByText('llama').count()).toBe(0)
+  for (const page of pages) expect(await overflows(page)).toBe(0)
+  await cy.setViewportSize({ width: 320, height: 640 }) // the smallest phone, for the whole game
+  expect(await overflows(cy)).toBe(0)
+  await theatre.shot(bo, 'vote-lobby')
+  await theatre.shot(host, 'vote-lobby-host')
+  for (const page of guests) await page.getByRole('button', { name: 'I’m ready' }).click()
+  await host.locator('[data-ready=true]').nth(2).waitFor()
+  await host.getByRole('button', { name: 'Start the show' }).click()
+
+  let llama = false
+  for (let n = 1; n <= 10; n++) {
+    await reach(pages, code, 'question', n)
+    await Promise.all(pages.map((p) => p.locator('[data-question]').waitFor()))
+    if ((await texts([host], '[data-question]'))[0]!.includes('llama')) {
+      llama = true
+      await host.getByText('Written by someone in this room').waitFor()
+    }
+    const votes = n === 1 ? [0, 0, 1] : n === 2 ? [0, 1, 2] : [1, 1, 1]
+    await Promise.all(pages.map((p, i) => p.locator('[data-answer]').nth(votes[i]!).click()))
+    await Promise.all(pages.map((p) => p.locator(`[data-phase=reveal][data-position="${n}"]`).waitFor({ timeout: 5000 })))
+    if (n === 1) {
+      expect(await bo.locator('[data-votes]').evaluateAll((all) => all.map((x) => (x as HTMLElement).dataset.votes))).toEqual(['2', '1', '0'])
+      expect((await texts(pages, '[data-verdict]')).map((v) => v!.includes('agrees with you'))).toEqual([true, true, false])
+      expect(await cy.locator('[data-look=wrong]').count()).toBe(1)
+      await theatre.shot(cy, 'vote-reveal')
+      await theatre.shot(host, 'vote-reveal-host')
+    }
+    if (n === 2) await cy.getByText('No two of you agree').waitFor()
+    for (const page of pages) expect(await overflows(page)).toBe(0)
+    if (n < 10) await reach(pages, code, 'leaderboard', n)
+  }
+  expect(llama).toBe(true)
+  await skip(code)
+  await Promise.all(pages.map((p) => p.locator('[data-phase=finished]').waitFor()))
+  await host.getByText('Knows this room far too well').waitFor()
   expect(theatre.problems).toEqual([])
 }, 90_000)
 

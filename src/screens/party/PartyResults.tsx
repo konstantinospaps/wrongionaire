@@ -20,7 +20,8 @@ export function PartyResults({ view, party }: { view: RoomView; party: Party }) 
   const isHost = room.hostId === myId
   const host = room.players.find((p) => p.id === room.hostId)
   const keen = room.players.filter((p) => p.ready && p.connected && p.id !== room.hostId).length
-  const verdict = (correct: number) => t.party.verdicts.find((v) => correct / asked >= v.atLeast)!.text
+  const isVote = room.settings.mode === 'room'
+  const verdict = (correct: number) => (isVote ? t.party.voteVerdicts : t.party.verdicts).find((v) => correct / asked >= v.atLeast)!.text
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -31,7 +32,7 @@ export function PartyResults({ view, party }: { view: RoomView; party: Party }) 
     <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-7 pt-2 pb-16 text-center" data-phase="finished">
       <Confetti />
       <div>
-        <p className="text-lg text-haze">{winners.length > 1 ? t.party.winnerTie : t.party.winner}</p>
+        <p className="text-lg text-haze">{isVote ? t.party.voteWinner : winners.length > 1 ? t.party.winnerTie : t.party.winner}</p>
         <h1 className="gold-text animate-pop px-2 py-1 font-display text-[clamp(2.4rem,10vw,4.8rem)] leading-tight font-extrabold break-words" data-winner>{winners.map((p) => p.name).join(' & ')}</h1>
       </div>
       <Podium top={table.slice(0, 3)} />
@@ -61,7 +62,7 @@ export function PartyResults({ view, party }: { view: RoomView; party: Party }) 
       </section>
       {sharing && (
         <ShareDialog
-          card={{ heading: me.rank === 1 ? t.party.winner : `${me.name}, ${t.share.cardParty(me.rank, table.length)}`, big: me.rank === 1 ? me.name : t.share.points(me.score), line: `${me.rank === 1 ? `${t.share.points(me.score)}, ` : ''}${t.party.correctCount(me.correct, asked)}. ${verdict(me.correct)}` }}
+          card={{ heading: me.rank === 1 ? (isVote ? t.party.voteWinner : t.party.winner) : `${me.name}, ${t.share.cardParty(me.rank, table.length)}`, big: me.rank === 1 ? me.name : t.share.points(me.score), line: `${me.rank === 1 ? `${t.share.points(me.score)}, ` : ''}${t.party.correctCount(me.correct, asked)}. ${verdict(me.correct)}` }}
           text={t.share.partyText(me.rank, table.length, me.score)}
           onClose={() => setSharing(false)}
         />
