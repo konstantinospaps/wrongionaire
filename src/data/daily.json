@@ -1,0 +1,1416 @@
+{
+  "geography": [
+    {
+      "question": "What’s the capital of Australia?",
+      "answers": [
+        "Canberra",
+        "Wherever the barbecue is",
+        "Sydney",
+        "Melbourne"
+      ],
+      "note": "Sydney and Melbourne couldn’t agree, so they built a third city in between."
+    },
+    {
+      "question": "Which country has the most time zones, counting its overseas territories?",
+      "answers": [
+        "France",
+        "Greece, one per relative",
+        "Russia",
+        "The United States"
+      ],
+      "note": "Twelve, thanks to islands all over the world. Russia has eleven."
+    },
+    {
+      "question": "What’s the smallest country in the world?",
+      "answers": [
+        "Vatican City",
+        "My first flat",
+        "Monaco",
+        "San Marino"
+      ],
+      "note": "It’s less than half a square kilometre. Monaco looks huge next to it."
+    },
+    {
+      "question": "Which country is shaped like a boot?",
+      "answers": [
+        "Italy",
+        "Bootswana",
+        "Portugal",
+        "Croatia"
+      ],
+      "note": "It’s been about to kick Sicily for a very long time."
+    },
+    {
+      "question": "Which is the longest river in South America?",
+      "answers": [
+        "The Amazon",
+        "The queue at Rio airport",
+        "The Orinoco",
+        "The Paraná"
+      ],
+      "note": "It carries more water than any other river on Earth."
+    },
+    {
+      "question": "What’s the capital of Canada?",
+      "answers": [
+        "Ottawa",
+        "“Sorry”",
+        "Toronto",
+        "Vancouver"
+      ],
+      "note": "Everybody says Toronto. Ottawa is far too polite to correct them."
+    },
+    {
+      "question": "Which two continents does Istanbul stand on?",
+      "answers": [
+        "Europe and Asia",
+        "Traffic and tea",
+        "Asia and Africa",
+        "Europe and Africa"
+      ],
+      "note": "You can have breakfast in Europe and be stuck in traffic in Asia by nine."
+    },
+    {
+      "question": "Which is the largest island in the world?",
+      "answers": [
+        "Greenland",
+        "Any island, if you’ve missed the last ferry",
+        "Madagascar",
+        "Borneo"
+      ],
+      "note": "It’s mostly ice. Whoever chose the name was selling something."
+    },
+    {
+      "question": "Which desert covers most of northern Africa?",
+      "answers": [
+        "The Sahara",
+        "The office fridge on a Friday",
+        "The Gobi",
+        "The Kalahari"
+      ],
+      "note": "It’s about as big as the United States, with worse parking."
+    },
+    {
+      "question": "What’s the highest mountain above sea level?",
+      "answers": [
+        "Mount Everest",
+        "The laundry pile",
+        "K2",
+        "Mount Kilimanjaro"
+      ],
+      "note": "It’s 8,849 metres. There’s now a queue at the top."
+    },
+    {
+      "question": "Which country has the most people?",
+      "answers": [
+        "India",
+        "Whichever one is in front of me at the bakery",
+        "China",
+        "The United States"
+      ],
+      "note": "It passed China in 2023."
+    },
+    {
+      "question": "Which sea is so salty that you float in it?",
+      "answers": [
+        "The Dead Sea",
+        "My mother-in-law’s soup",
+        "The Red Sea",
+        "The Black Sea"
+      ],
+      "note": "It’s nearly ten times saltier than the ocean. Don’t shave first."
+    },
+    {
+      "question": "What’s the capital of Brazil?",
+      "answers": [
+        "Brasília",
+        "The beach",
+        "Rio de Janeiro",
+        "São Paulo"
+      ],
+      "note": "It was built from nothing and opened in 1960. From above, it looks like an aeroplane."
+    },
+    {
+      "question": "Which country has the city of Marrakesh?",
+      "answers": [
+        "Morocco",
+        "The one where I bought four carpets",
+        "Tunisia",
+        "Egypt"
+      ],
+      "note": "You went in for a lamp. You came out with a rug and a cousin."
+    },
+    {
+      "question": "Which ocean is the largest?",
+      "answers": [
+        "The Pacific",
+        "The one between him and the dishwasher",
+        "The Atlantic",
+        "The Indian"
+      ],
+      "note": "All the land in the world would fit in it, with room for more."
+    },
+    {
+      "question": "Which country has around 6,000 islands and islets?",
+      "answers": [
+        "Greece",
+        "Ikea",
+        "Malta",
+        "Italy"
+      ],
+      "note": "People live on a bit more than 220 of them. In August, on all of them at once."
+    },
+    {
+      "question": "What’s the capital of New Zealand?",
+      "answers": [
+        "Wellington",
+        "Middle-earth",
+        "Auckland",
+        "Christchurch"
+      ],
+      "note": "Auckland is much bigger, and still not over it."
+    },
+    {
+      "question": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
+      "answers": [
+        "The Danube",
+        "Beer",
+        "The Rhine",
+        "The Elbe"
+      ],
+      "note": "No other river passes through so many capitals."
+    },
+    {
+      "question": "In which country is Machu Picchu?",
+      "answers": [
+        "Peru",
+        "Everybody’s dating profile",
+        "Mexico",
+        "Bolivia"
+      ],
+      "note": "The Incas built it at 2,430 metres. Everyone in the photo is out of breath."
+    },
+    {
+      "question": "Which is the only US state made up entirely of islands?",
+      "answers": [
+        "Hawaii",
+        "Florida, emotionally",
+        "Alaska",
+        "Rhode Island"
+      ],
+      "note": "Rhode Island isn’t an island. Nobody’s apologised."
+    }
+  ],
+  "tv": [
+    {
+      "question": "What’s the name of the coffee shop in “Friends”?",
+      "answers": [
+        "Central Perk",
+        "Six Adults With No Jobs",
+        "Café Nervosa",
+        "Monk’s"
+      ],
+      "note": "The sofa was always free. That’s how you know it’s fiction."
+    },
+    {
+      "question": "What does Walter White teach in “Breaking Bad”?",
+      "answers": [
+        "Chemistry",
+        "Small business management",
+        "Physics",
+        "Biology"
+      ],
+      "note": "He really brought the subject to life. And then to an end."
+    },
+    {
+      "question": "Which family sits on the Iron Throne when “Game of Thrones” begins?",
+      "answers": [
+        "Baratheon",
+        "The one with the best lawyer",
+        "Stark",
+        "Tyrell"
+      ],
+      "note": "Robert Baratheon is king. For seven episodes."
+    },
+    {
+      "question": "In which town do the Simpsons live?",
+      "answers": [
+        "Springfield",
+        "Next to Flanders, sadly",
+        "Shelbyville",
+        "Quahog"
+      ],
+      "note": "Nobody will ever tell you which state it’s in."
+    },
+    {
+      "question": "What’s the name of the paper company in “The Office” (US)?",
+      "answers": [
+        "Dunder Mifflin",
+        "Prison Mike & Sons",
+        "Wernham Hogg",
+        "Initech"
+      ],
+      "note": "In Scranton, Pennsylvania. Wernham Hogg is the British one."
+    },
+    {
+      "question": "What’s Eleven’s favourite food in “Stranger Things”?",
+      "answers": [
+        "Eggo waffles",
+        "Government property",
+        "Pizza",
+        "Pancakes"
+      ],
+      "note": "She can flip a van with her mind. She still steals from the freezer."
+    },
+    {
+      "question": "What’s the name of the hand that crawls around in “Wednesday”?",
+      "answers": [
+        "Thing",
+        "Handrew",
+        "Lurch",
+        "Cousin Itt"
+      ],
+      "note": "He has no body and he’s still the best listener in the family."
+    },
+    {
+      "question": "Who lives in a pineapple under the sea?",
+      "answers": [
+        "SpongeBob SquarePants",
+        "A man who couldn’t afford Athens",
+        "Patrick Star",
+        "Squidward Tentacles"
+      ],
+      "note": "Patrick lives under a rock. The market’s been difficult for everyone."
+    },
+    {
+      "question": "What’s Sherlock Holmes’s address?",
+      "answers": [
+        "221B Baker Street",
+        "“Beware of the flatmate”",
+        "10 Downing Street",
+        "4 Privet Drive"
+      ],
+      "note": "People still send letters there."
+    },
+    {
+      "question": "Which chess piece gives “The Queen’s Gambit” its name?",
+      "answers": [
+        "The queen",
+        "The quiet one in the corner",
+        "The king",
+        "The rook"
+      ],
+      "note": "It’s an old opening that offers up a pawn. After the show, chess sets sold out."
+    },
+    {
+      "question": "What do the robbers wear in “Money Heist”?",
+      "answers": [
+        "Red overalls and Dalí masks",
+        "Whatever was clean",
+        "Black suits and clown masks",
+        "Blue overalls and Picasso masks"
+      ],
+      "note": "Salvador Dalí, moustache included."
+    },
+    {
+      "question": "What are the players playing for in “Squid Game”?",
+      "answers": [
+        "45.6 billion won",
+        "Exposure",
+        "One million dollars",
+        "A house in Seoul"
+      ],
+      "note": "There were 456 players, at a hundred million won each."
+    },
+    {
+      "question": "What’s the name of the pub in “Peaky Blinders”?",
+      "answers": [
+        "The Garrison",
+        "The Haircut",
+        "The Queen Vic",
+        "The Winchester"
+      ],
+      "note": "Tommy had a private room. Nobody asked what for."
+    },
+    {
+      "question": "What’s the Lannisters’ official motto in “Game of Thrones”?",
+      "answers": [
+        "“Hear Me Roar!”",
+        "“It’s Complicated”",
+        "“A Lannister always pays his debts”",
+        "“Winter Is Coming”"
+      ],
+      "note": "The one about debts is only a saying. The other thing about them isn’t on the shield either."
+    },
+    {
+      "question": "What’s Dr. House’s first name?",
+      "answers": [
+        "Gregory",
+        "Doctor",
+        "James",
+        "Robert"
+      ],
+      "note": "It’s never lupus. Except once."
+    },
+    {
+      "question": "Which building is Homer Simpson’s workplace?",
+      "answers": [
+        "A nuclear power plant",
+        "Moe’s, basically",
+        "A brewery",
+        "A car factory"
+      ],
+      "note": "He’s the safety inspector. Sleep well."
+    },
+    {
+      "question": "What’s Joey’s famous line in “Friends”?",
+      "answers": [
+        "“How you doin’?”",
+        "“Are you going to finish that?”",
+        "“We were on a break!”",
+        "“Oh. My. God.”"
+      ],
+      "note": "It worked on nearly everyone. It won’t work for you."
+    },
+    {
+      "question": "Which city is “The Wire” set in?",
+      "answers": [
+        "Baltimore",
+        "The one with all the payphones",
+        "Chicago",
+        "Detroit"
+      ],
+      "note": "Its creator had been a crime reporter there."
+    },
+    {
+      "question": "What’s the name of the bar in “How I Met Your Mother”?",
+      "answers": [
+        "MacLaren’s",
+        "The One From Every Episode",
+        "Paddy’s Pub",
+        "Cheers"
+      ],
+      "note": "It took nine seasons to meet the mother, and one episode to annoy everybody."
+    },
+    {
+      "question": "Who’s the head of the family in “The Sopranos”?",
+      "answers": [
+        "Tony",
+        "His mother",
+        "Paulie",
+        "Silvio"
+      ],
+      "note": "He ran New Jersey. He also saw a therapist, which is more than most men will do."
+    }
+  ],
+  "food": [
+    {
+      "question": "What’s the main ingredient in hummus?",
+      "answers": [
+        "Chickpeas",
+        "Garlic, judging by his breath",
+        "Lentils",
+        "White beans"
+      ],
+      "note": "The word is simply Arabic for “chickpeas”."
+    },
+    {
+      "question": "Which country does Gouda cheese come from?",
+      "answers": [
+        "The Netherlands",
+        "My fridge, at midnight",
+        "Switzerland",
+        "Germany"
+      ],
+      "note": "It’s named after a town where it was sold. You’ve been pronouncing it wrong."
+    },
+    {
+      "question": "What are the three colours of a Margherita pizza?",
+      "answers": [
+        "Red, white and green",
+        "Burnt, very burnt and cheese",
+        "Red, yellow and black",
+        "White, green and orange"
+      ],
+      "note": "Tomato, mozzarella and basil, like the Italian flag."
+    },
+    {
+      "question": "What’s sushi rice seasoned with?",
+      "answers": [
+        "Rice vinegar",
+        "Regret at the bill",
+        "Soy sauce",
+        "Lemon juice"
+      ],
+      "note": "The word “sushi” is about the rice, not the fish."
+    },
+    {
+      "question": "Which nut is in classic pesto genovese?",
+      "answers": [
+        "Pine nuts",
+        "The chef",
+        "Walnuts",
+        "Cashews"
+      ],
+      "note": "Look at the price of pine nuts and you’ll understand the cashews in yours."
+    },
+    {
+      "question": "What’s tzatziki made of?",
+      "answers": [
+        "Yoghurt, cucumber and garlic",
+        "Everything you’ll taste until Thursday",
+        "Cream, dill and lemon",
+        "Feta, mint and oil"
+      ],
+      "note": "Don’t plan any kissing."
+    },
+    {
+      "question": "Which country’s traditional coffee comes with the grounds at the bottom, so grandmothers can read your future?",
+      "answers": [
+        "Greece",
+        "The one where she sees a wedding every time",
+        "Sweden",
+        "Italy"
+      ],
+      "note": "Flip the cup, wait, and find out that you should call your mother."
+    },
+    {
+      "question": "What’s the main spirit in a mojito?",
+      "answers": [
+        "White rum",
+        "Bad decisions",
+        "Vodka",
+        "Gin"
+      ],
+      "note": "And enough mint to feel that you had a salad."
+    },
+    {
+      "question": "What’s tofu made from?",
+      "answers": [
+        "Soya beans",
+        "Somebody’s good intentions",
+        "Rice",
+        "Chickpeas"
+      ],
+      "note": "It tastes of whatever you do to it."
+    },
+    {
+      "question": "What gives a traditional paella its yellow colour?",
+      "answers": [
+        "Saffron",
+        "The tourist’s sunburn",
+        "Mustard",
+        "Egg yolk"
+      ],
+      "note": "Gram for gram, it’s one of the most expensive foods in the world."
+    },
+    {
+      "question": "Which fruit is dried to make a prune?",
+      "answers": [
+        "The plum",
+        "Grandpa",
+        "The fig",
+        "The grape"
+      ],
+      "note": "It’s a plum with experience."
+    },
+    {
+      "question": "What’s the main ingredient of guacamole?",
+      "answers": [
+        "The avocado",
+        "“Guac is extra”",
+        "The lime",
+        "The coriander"
+      ],
+      "note": "It’s botanically a berry. It’s ripe for eleven minutes."
+    },
+    {
+      "question": "What’s feta traditionally made from?",
+      "answers": [
+        "Mainly sheep’s milk",
+        "National pride",
+        "Cow’s milk",
+        "Buffalo’s milk"
+      ],
+      "note": "Goat’s milk is allowed, up to 30 per cent. In the EU, only Greece can call it feta."
+    },
+    {
+      "question": "Where do croissants have their roots?",
+      "answers": [
+        "Austria",
+        "On your jumper, in pieces",
+        "France",
+        "Belgium"
+      ],
+      "note": "They descend from the Viennese kipferl. Don’t bring it up in Paris."
+    },
+    {
+      "question": "What’s in the middle of a Scotch egg?",
+      "answers": [
+        "A boiled egg",
+        "Scotland",
+        "A potato",
+        "Haggis"
+      ],
+      "note": "It’s wrapped in sausage meat and fried, in case the egg felt healthy."
+    },
+    {
+      "question": "Which pasta’s name means “little worms”?",
+      "answers": [
+        "Vermicelli",
+        "The one he overcooked",
+        "Penne",
+        "Farfalle"
+      ],
+      "note": "Farfalle means butterflies. Penne means pens. Enjoy your worms."
+    },
+    {
+      "question": "Which country invented the Caesar salad?",
+      "answers": [
+        "Mexico",
+        "Somebody on a diet, with bacon",
+        "Italy",
+        "The United States"
+      ],
+      "note": "It’s from a restaurant in Tijuana, run by an Italian called Caesar Cardini."
+    },
+    {
+      "question": "What is a vegetarian allowed to eat that a vegan isn’t?",
+      "answers": [
+        "Cheese",
+        "A steak, if nobody’s looking",
+        "Bread",
+        "Mushrooms"
+      ],
+      "note": "This is why vegetarians look happier."
+    },
+    {
+      "question": "What’s the hot part of a chilli pepper called?",
+      "answers": [
+        "Capsaicin",
+        "“It’s not even that spicy”",
+        "Caffeine",
+        "Curcumin"
+      ],
+      "note": "Water won’t help. Milk will. Pride makes it worse."
+    },
+    {
+      "question": "What’s wasabi in most restaurants really made from?",
+      "answers": [
+        "Horseradish",
+        "Toothpaste",
+        "Green chilli",
+        "Avocado"
+      ],
+      "note": "Real wasabi is expensive. Yours is horseradish with food colouring."
+    }
+  ],
+  "films": [
+    {
+      "question": "Which film features the line “I’ll be back”?",
+      "answers": [
+        "The Terminator",
+        "Dad, Going Out for Milk",
+        "Rambo",
+        "RoboCop"
+      ],
+      "note": "He said it in 1984. He’s kept his word far too many times since."
+    },
+    {
+      "question": "Who directed “Jaws”?",
+      "answers": [
+        "Steven Spielberg",
+        "The shark’s agent",
+        "George Lucas",
+        "Alfred Hitchcock"
+      ],
+      "note": "The mechanical shark kept breaking, so you hardly see it. That’s why it’s scary."
+    },
+    {
+      "question": "What does the red pill do in “The Matrix”?",
+      "answers": [
+        "Shows you the truth",
+        "Clears your nose",
+        "Sends you back to sleep",
+        "Makes you fly"
+      ],
+      "note": "The blue one lets you go home. Everyone over forty would take the blue one."
+    },
+    {
+      "question": "Which ship sinks in the 1997 film with Leonardo DiCaprio?",
+      "answers": [
+        "The Titanic",
+        "Their relationship",
+        "The Lusitania",
+        "The Poseidon"
+      ],
+      "note": "There was room on that door."
+    },
+    {
+      "question": "What’s the name of the lion who becomes king in “The Lion King”?",
+      "answers": [
+        "Simba",
+        "Kevin",
+        "Mufasa",
+        "Nala"
+      ],
+      "note": "His father was Mufasa. You’re crying already."
+    },
+    {
+      "question": "What school does Harry Potter go to?",
+      "answers": [
+        "Hogwarts",
+        "One that failed every safety inspection",
+        "Durmstrang",
+        "Beauxbatons"
+      ],
+      "note": "There’s a troll, a giant snake and a murderous tree. The parents’ evening must be long."
+    },
+    {
+      "question": "What colour is Shrek?",
+      "answers": [
+        "Green",
+        "The colour of my neighbour in January",
+        "Blue",
+        "Brown"
+      ],
+      "note": "His name comes from a Yiddish and German word for “fright”."
+    },
+    {
+      "question": "Which trilogy ends with “The Return of the King”?",
+      "answers": [
+        "The Lord of the Rings",
+        "Dad Finds a Parking Space",
+        "The Hobbit",
+        "The Chronicles of Narnia"
+      ],
+      "note": "It has about five endings, and won eleven Oscars."
+    },
+    {
+      "question": "Which object does Frodo have to destroy?",
+      "answers": [
+        "A ring",
+        "His feet, by walking",
+        "A sword",
+        "A crown"
+      ],
+      "note": "Nine hours of film. They had eagles the whole time."
+    },
+    {
+      "question": "What’s the name of the cowboy doll in “Toy Story”?",
+      "answers": [
+        "Woody",
+        "Another toy he stepped on barefoot",
+        "Buzz",
+        "Rex"
+      ],
+      "note": "He’s voiced by Tom Hanks."
+    },
+    {
+      "question": "Which film won the Oscar for Best Picture for 2019, the first not in English to do so?",
+      "answers": [
+        "Parasite",
+        "My Brother-in-Law on the Sofa",
+        "Roma",
+        "Amélie"
+      ],
+      "note": "It’s South Korean, and it’s also about somebody who won’t leave the house."
+    },
+    {
+      "question": "Who played the Joker in “The Dark Knight”?",
+      "answers": [
+        "Heath Ledger",
+        "A tax inspector",
+        "Joaquin Phoenix",
+        "Jared Leto"
+      ],
+      "note": "He won an Oscar for it, after his death."
+    },
+    {
+      "question": "What’s Darth Vader to Luke Skywalker?",
+      "answers": [
+        "His father",
+        "A warning about black clothes",
+        "His uncle",
+        "His brother"
+      ],
+      "note": "He never actually says “Luke, I am your father”. It’s “No, I am your father.”"
+    },
+    {
+      "question": "Which animal is the chef in “Ratatouille”?",
+      "answers": [
+        "A rat",
+        "A Frenchman, technically",
+        "A mouse",
+        "A raccoon"
+      ],
+      "note": "Every restaurant has one. This one got a good review."
+    },
+    {
+      "question": "What was life like, according to Forrest Gump’s mother?",
+      "answers": [
+        "A box of chocolates",
+        "A phone contract",
+        "A long road",
+        "A football game"
+      ],
+      "note": "You never know what you’re going to get. Unless you read the card in the lid."
+    },
+    {
+      "question": "Which city’s mafia family is “The Godfather” about?",
+      "answers": [
+        "New York’s",
+        "The one with the best meatballs",
+        "Chicago’s",
+        "Las Vegas’s"
+      ],
+      "note": "Marlon Brando’s cat wasn’t in the script. It purred over his lines."
+    },
+    {
+      "question": "What’s the name of the island in “Jurassic Park”?",
+      "answers": [
+        "Isla Nublar",
+        "Bad Idea Island",
+        "Skull Island",
+        "Isla Mujeres"
+      ],
+      "note": "It means “cloudy island”. The dinosaurs weren’t in the brochure."
+    },
+    {
+      "question": "What does E.T. want to do?",
+      "answers": [
+        "Phone home",
+        "Avoid paying for the taxi",
+        "Eat Elliott",
+        "Conquer the Earth"
+      ],
+      "note": "He’s the only teenager’s friend who ever called his family."
+    },
+    {
+      "question": "In “Home Alone”, where’s the family flying to when they forget Kevin?",
+      "answers": [
+        "Paris",
+        "Peace and quiet",
+        "London",
+        "Miami"
+      ],
+      "note": "They only noticed over the Atlantic."
+    },
+    {
+      "question": "Which actor played James Bond first in the cinema?",
+      "answers": [
+        "Sean Connery",
+        "A man with no health insurance",
+        "Roger Moore",
+        "George Lazenby"
+      ],
+      "note": "“Dr. No”, 1962. The martini was already shaken."
+    }
+  ],
+  "music": [
+    {
+      "question": "Which band sang “Bohemian Rhapsody”?",
+      "answers": [
+        "Queen",
+        "Six drunk people in a car",
+        "The Beatles",
+        "Led Zeppelin"
+      ],
+      "note": "Nobody knows what it’s about. Everybody knows all of it."
+    },
+    {
+      "question": "Which city are the Beatles from?",
+      "answers": [
+        "Liverpool",
+        "The jukebox",
+        "Manchester",
+        "London"
+      ],
+      "note": "John, Paul, George and the one your dad says was underrated."
+    },
+    {
+      "question": "How many strings does a standard violin have?",
+      "answers": [
+        "Four",
+        "Enough to upset the neighbours",
+        "Six",
+        "Five"
+      ],
+      "note": "G, D, A and E. A beginner can find the notes in between."
+    },
+    {
+      "question": "Who’s known as the King of Pop?",
+      "answers": [
+        "Michael Jackson",
+        "Whoever has the aux cable",
+        "Prince",
+        "Elvis Presley"
+      ],
+      "note": "Elvis is the King of Rock and Roll. They were very organised about it."
+    },
+    {
+      "question": "Which country won Eurovision in 1974 with “Waterloo”?",
+      "answers": [
+        "Sweden",
+        "The one with the tightest trousers",
+        "Belgium",
+        "Norway"
+      ],
+      "note": "It was ABBA. They sang about a French defeat, in Britain, in satin."
+    },
+    {
+      "question": "What did Beethoven lose as he grew older?",
+      "answers": [
+        "His hearing",
+        "The receipt",
+        "His sight",
+        "His right hand"
+      ],
+      "note": "He wrote the Ninth Symphony when he was almost completely deaf."
+    },
+    {
+      "question": "Which country is reggae from?",
+      "answers": [
+        "Jamaica",
+        "Your cousin’s gap year",
+        "Cuba",
+        "Trinidad and Tobago"
+      ],
+      "note": "Bob Marley took it everywhere."
+    },
+    {
+      "question": "Who sang “Someone Like You”?",
+      "answers": [
+        "Adele",
+        "You, in the shower, badly",
+        "Amy Winehouse",
+        "Duffy"
+      ],
+      "note": "She named her albums after her age. Then she turned thirty and we all felt it."
+    },
+    {
+      "question": "What’s Lady Gaga’s real first name?",
+      "answers": [
+        "Stefani",
+        "Lady",
+        "Alecia",
+        "Katheryn"
+      ],
+      "note": "Stefani Germanotta. The stage name comes from a Queen song."
+    },
+    {
+      "question": "How many keys does a standard piano have?",
+      "answers": [
+        "88",
+        "One that sticks",
+        "76",
+        "100"
+      ],
+      "note": "52 white and 36 black. The person in your building uses four."
+    },
+    {
+      "question": "Which instrument did Jimi Hendrix play?",
+      "answers": [
+        "Guitar",
+        "His neighbours’ nerves",
+        "Drums",
+        "Saxophone"
+      ],
+      "note": "He was left-handed, and often just turned a right-handed guitar upside down."
+    },
+    {
+      "question": "Which Swedish group sang “Dancing Queen”?",
+      "answers": [
+        "ABBA",
+        "Every aunt at every wedding",
+        "Roxette",
+        "Ace of Base"
+      ],
+      "note": "You can’t stop her. She’s taken her shoes off."
+    },
+    {
+      "question": "Who composed the famous music for “Zorba the Greek”?",
+      "answers": [
+        "Mikis Theodorakis",
+        "A waiter with broken plates",
+        "Manos Hadjidakis",
+        "Vangelis"
+      ],
+      "note": "The film’s from 1964. Every taverna has been playing it since, and getting faster."
+    },
+    {
+      "question": "What nationality was Mozart, by today’s borders?",
+      "answers": [
+        "Austrian",
+        "Child prodigy",
+        "German",
+        "Czech"
+      ],
+      "note": "He was born in Salzburg, which has been selling him as chocolate ever since."
+    },
+    {
+      "question": "Which singer is called “The Boss”?",
+      "answers": [
+        "Bruce Springsteen",
+        "His wife",
+        "Billy Joel",
+        "Bob Dylan"
+      ],
+      "note": "He’s said he doesn’t like bosses."
+    },
+    {
+      "question": "What was Elvis Presley’s home called?",
+      "answers": [
+        "Graceland",
+        "Gluten Land",
+        "Neverland",
+        "Paisley Park"
+      ],
+      "note": "It’s in Memphis. Neverland was Michael Jackson’s and Paisley Park was Prince’s."
+    },
+    {
+      "question": "What was unusual about Freddie Mercury’s microphone stand?",
+      "answers": [
+        "It had no base",
+        "It was the calm one in the band",
+        "It was made of gold",
+        "It was a walking stick"
+      ],
+      "note": "It snapped during an early show. He liked it better without the base."
+    },
+    {
+      "question": "Which language is “Despacito” mostly sung in?",
+      "answers": [
+        "Spanish",
+        "Hips",
+        "Portuguese",
+        "Italian"
+      ],
+      "note": "It means “slowly”. Nobody’s ever danced to it slowly."
+    },
+    {
+      "question": "How many members does BTS have?",
+      "answers": [
+        "Seven",
+        "Forty million, on Twitter",
+        "Five",
+        "Nine"
+      ],
+      "note": "If you got this one wrong, please don’t go online."
+    },
+    {
+      "question": "Which opera has the “Toreador Song”?",
+      "answers": [
+        "Carmen",
+        "The one he slept through",
+        "Aida",
+        "Tosca"
+      ],
+      "note": "It’s by Bizet, a Frenchman. It flopped at first, and now you can’t order tapas without it."
+    }
+  ],
+  "history": [
+    {
+      "question": "In which year did the Berlin Wall fall?",
+      "answers": [
+        "1989",
+        "The year of the terrible hair",
+        "1991",
+        "1985"
+      ],
+      "note": "A spokesman read out the wrong thing at a press conference, and people simply went."
+    },
+    {
+      "question": "Who was the first person to walk on the Moon?",
+      "answers": [
+        "Neil Armstrong",
+        "A cameraman, obviously",
+        "Buzz Aldrin",
+        "Yuri Gagarin"
+      ],
+      "note": "Aldrin was second, nineteen minutes later. Nobody ever lets him forget it."
+    },
+    {
+      "question": "Which empire built the Colosseum?",
+      "answers": [
+        "The Roman",
+        "The souvenir sellers",
+        "The Greek",
+        "The Ottoman"
+      ],
+      "note": "It held about 50,000 people. The toilets were a different story."
+    },
+    {
+      "question": "Which city was buried by Vesuvius in the year 79?",
+      "answers": [
+        "Pompeii",
+        "My suitcase, by my wife’s shoes",
+        "Rome",
+        "Syracuse"
+      ],
+      "note": "They’ve found bakeries, bars and very rude graffiti."
+    },
+    {
+      "question": "What was the Trojan Horse made of?",
+      "answers": [
+        "Wood",
+        "Free antivirus software",
+        "Bronze",
+        "Stone"
+      ],
+      "note": "“Beware of Greeks bearing gifts.” They were on time for once, too."
+    },
+    {
+      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "answers": [
+        "Michelangelo",
+        "A builder who said “two weeks”",
+        "Leonardo da Vinci",
+        "Raphael"
+      ],
+      "note": "It took him about four years. He said that he was really a sculptor."
+    },
+    {
+      "question": "Which queen of Egypt was with Julius Caesar, and then with Mark Antony?",
+      "answers": [
+        "Cleopatra",
+        "Elizabeth Taylor",
+        "Nefertiti",
+        "Hatshepsut"
+      ],
+      "note": "Her family was Greek. She lived closer in time to the Moon landing than to the Great Pyramid."
+    },
+    {
+      "question": "In which year did the Titanic sink?",
+      "answers": [
+        "1912",
+        "The year they sold the wrong size of door",
+        "1905",
+        "1920"
+      ],
+      "note": "It was her very first voyage. The band kept playing."
+    },
+    {
+      "question": "Which country gave the Statue of Liberty to the USA?",
+      "answers": [
+        "France",
+        "A wedding guest with no gift list",
+        "Britain",
+        "Italy"
+      ],
+      "note": "It arrived in pieces, in more than two hundred crates. No instructions."
+    },
+    {
+      "question": "How long did the Hundred Years’ War last?",
+      "answers": [
+        "116 years",
+        "As long as a meeting that could’ve been an email",
+        "100 years",
+        "99 years"
+      ],
+      "note": "From 1337 to 1453. Historians round down."
+    },
+    {
+      "question": "Where were the ancient Olympic Games held?",
+      "answers": [
+        "Olympia",
+        "In front of the wrong tourists",
+        "Athens",
+        "Sparta"
+      ],
+      "note": "The athletes competed naked. The sponsors had nowhere to put the logo."
+    },
+    {
+      "question": "Who was the first emperor of Rome?",
+      "answers": [
+        "Augustus",
+        "A salad",
+        "Julius Caesar",
+        "Nero"
+      ],
+      "note": "Julius Caesar was dictator, but never emperor. He had an appointment on 15 March."
+    },
+    {
+      "question": "Which wall did the Romans build across northern England?",
+      "answers": [
+        "Hadrian’s Wall",
+        "The one that stopped nobody but the sheep",
+        "The Antonine Wall",
+        "Offa’s Dyke"
+      ],
+      "note": "Begun in 122. It was about 117 kilometres long, and it rained on all of it."
+    },
+    {
+      "question": "Which French emperor lost at Waterloo?",
+      "answers": [
+        "Napoleon",
+        "The one with the hand in the coat",
+        "Louis XVI",
+        "Charlemagne"
+      ],
+      "note": "He wasn’t that short, either. He was about average for his time."
+    },
+    {
+      "question": "Where did the Great Fire of London start in 1666?",
+      "answers": [
+        "In a bakery",
+        "In a group chat",
+        "In a theatre",
+        "In a brewery"
+      ],
+      "note": "On Pudding Lane. The toast was ready."
+    },
+    {
+      "question": "Which philosopher taught Alexander the Great?",
+      "answers": [
+        "Aristotle",
+        "His mother, every day",
+        "Socrates",
+        "Plato"
+      ],
+      "note": "Socrates taught Plato, Plato taught Aristotle, and Aristotle got the rich kid."
+    },
+    {
+      "question": "What did ancient Egyptians put in rich people’s tombs for the journey?",
+      "answers": [
+        "Food and drink",
+        "A mother’s “just in case”",
+        "Nothing",
+        "Only a map"
+      ],
+      "note": "Tutankhamun had meat, bread and wine with him. His grandmother packed it."
+    },
+    {
+      "question": "Which country did the Vikings NOT come from?",
+      "answers": [
+        "Finland",
+        "IKEA",
+        "Denmark",
+        "Norway"
+      ],
+      "note": "They came from Denmark, Norway and Sweden, and they didn’t have horns on their helmets."
+    },
+    {
+      "question": "Who was British prime minister for most of the Second World War?",
+      "answers": [
+        "Winston Churchill",
+        "A cigar with a hat",
+        "Neville Chamberlain",
+        "Clement Attlee"
+      ],
+      "note": "He did part of it from his bed. He’d get on well with remote work."
+    },
+    {
+      "question": "Which invention is Johannes Gutenberg famous for?",
+      "answers": [
+        "The printing press with movable type",
+        "The word limit",
+        "The telescope",
+        "The steam engine"
+      ],
+      "note": "Around 1450, in Mainz. Typos followed immediately."
+    }
+  ],
+  "animals": [
+    {
+      "question": "What’s the fastest land animal?",
+      "answers": [
+        "The cheetah",
+        "A mother who’s heard a biscuit tin",
+        "The lion",
+        "The horse"
+      ],
+      "note": "It can only keep it up for a few hundred metres. Then it needs a lie-down."
+    },
+    {
+      "question": "How many hearts does an octopus have?",
+      "answers": [
+        "Three",
+        "None, like my ex",
+        "One",
+        "Eight"
+      ],
+      "note": "Two for the gills, one for the rest. And blue blood."
+    },
+    {
+      "question": "Which bird can fly backwards?",
+      "answers": [
+        "The hummingbird",
+        "One that forgot its keys",
+        "The swallow",
+        "The kingfisher"
+      ],
+      "note": "It’s also so hungry that it feeds all day long."
+    },
+    {
+      "question": "What do you call a group of lions?",
+      "answers": [
+        "A pride",
+        "A problem",
+        "A pack",
+        "A herd"
+      ],
+      "note": "The lionesses do most of the hunting. He looks after the hair."
+    },
+    {
+      "question": "Which is the largest animal ever known to have lived?",
+      "answers": [
+        "The blue whale",
+        "Him, on the sofa, after Christmas",
+        "The megalodon",
+        "The African elephant"
+      ],
+      "note": "Its heart weighs well over a hundred kilos."
+    },
+    {
+      "question": "What do pandas mostly eat?",
+      "answers": [
+        "Bamboo",
+        "The zoo’s budget",
+        "Fish",
+        "Fruit"
+      ],
+      "note": "They eat for around half the day, and it barely fills them."
+    },
+    {
+      "question": "Which male animal gets pregnant?",
+      "answers": [
+        "The seahorse",
+        "A man with a cold",
+        "The penguin",
+        "The koala"
+      ],
+      "note": "Hundreds of babies at once. He doesn’t get any presents."
+    },
+    {
+      "question": "What’s the tallest animal in the world?",
+      "answers": [
+        "The giraffe",
+        "The man in front of you at a concert",
+        "The elephant",
+        "The ostrich"
+      ],
+      "note": "It has seven bones in its neck. So do you."
+    },
+    {
+      "question": "Which mammal can truly fly?",
+      "answers": [
+        "The bat",
+        "A cat who’s seen a cucumber",
+        "The flying squirrel",
+        "The sugar glider"
+      ],
+      "note": "The squirrel only glides. It has very good marketing."
+    },
+    {
+      "question": "What do bees make honey from?",
+      "answers": [
+        "Nectar",
+        "Overtime",
+        "Pollen",
+        "Beeswax"
+      ],
+      "note": "One bee makes about a twelfth of a teaspoon in her life. You’ve just put three in your tea."
+    },
+    {
+      "question": "How many legs does a spider have?",
+      "answers": [
+        "Eight",
+        "It depends how close it is",
+        "Six",
+        "Ten"
+      ],
+      "note": "Insects have six. When it’s on your pillow, nobody counts."
+    },
+    {
+      "question": "Which animal’s fingerprints look amazingly like ours?",
+      "answers": [
+        "The koala",
+        "The cat, all over the glass table",
+        "The raccoon",
+        "The otter"
+      ],
+      "note": "Even experts can struggle to tell them apart. It sleeps about twenty hours, so it has an alibi."
+    },
+    {
+      "question": "What do you call a baby kangaroo?",
+      "answers": [
+        "A joey",
+        "A pocket expense",
+        "A cub",
+        "A calf"
+      ],
+      "note": "It’s the size of a bean when it’s born."
+    },
+    {
+      "question": "Which penguin is the biggest?",
+      "answers": [
+        "The emperor penguin",
+        "The one who takes the wedding photos",
+        "The king penguin",
+        "The Humboldt penguin"
+      ],
+      "note": "The male keeps the egg on his feet for two months, in the dark, without eating."
+    },
+    {
+      "question": "Where do polar bears live in the wild?",
+      "answers": [
+        "The Arctic",
+        "In the adverts",
+        "Antarctica",
+        "Both"
+      ],
+      "note": "So no polar bear has ever met a penguin. Somebody should tell Christmas cards."
+    },
+    {
+      "question": "How long does a mayfly usually live as an adult?",
+      "answers": [
+        "About a day",
+        "Until he reads your message",
+        "About a month",
+        "About a year"
+      ],
+      "note": "It has no working mouth. It has other plans."
+    },
+    {
+      "question": "What do cats do for most of the day?",
+      "answers": [
+        "Sleep",
+        "Judge",
+        "Hunt",
+        "Wash"
+      ],
+      "note": "Twelve to sixteen hours. The rest is for judging."
+    },
+    {
+      "question": "Which animal sleeps standing up, and can also lie down?",
+      "answers": [
+        "The horse",
+        "Dad, at a wedding",
+        "The dog",
+        "The hippo"
+      ],
+      "note": "Its legs lock. It still has to lie down for deep sleep."
+    },
+    {
+      "question": "What does a chameleon mostly change colour for?",
+      "answers": [
+        "Mood, signals and temperature",
+        "Fashion week",
+        "Matching any background",
+        "Swimming"
+      ],
+      "note": "It’s less about hiding than about showing off."
+    },
+    {
+      "question": "Which part of the elephant is packed with tens of thousands of tiny muscles?",
+      "answers": [
+        "The trunk",
+        "The part that sat on you",
+        "The ears",
+        "The legs"
+      ],
+      "note": "One study counted about 90,000 bundles. You’ve got some 600 muscles, and you still pulled one yesterday."
+    }
+  ]
+}

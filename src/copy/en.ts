@@ -57,6 +57,34 @@ export const en = {
       'Wrongionaire makes fun of stereotypes by taking them far too seriously. Nothing in it is true, except the part about the butter.',
   },
 
+  daily: {
+    title: (theme: string) => `Today’s five: ${theme}`,
+    themes: { geography: 'Geography', tv: 'Famous TV shows', food: 'Food and drink', films: 'Films', music: 'Music', history: 'History', animals: 'Animals' },
+    teaser: 'Five questions a day. Here, for once, the truth wins.',
+    doneToday: 'Done for today. See your result.',
+    pick: 'Pick the true answer. One of them is only there to tempt you.',
+    right: 'True, and correct',
+    wrong: 'Wrong, and not even funny',
+    funny: 'Funny, but no',
+    next: 'Next question',
+    finish: 'See my result',
+    score: (n: number) => `${n} of 5 correct`,
+    verdicts: [
+      'Nothing. Not one. The jokes got you every time.',
+      'One. Even the audience was hoping for more.',
+      'Two. You were in the room when it was explained.',
+      'Three. You’d be allowed to hold the pen at a pub quiz.',
+      'Four. So close that you’ll be unbearable about it.',
+      'Five out of five. Nobody’s going to enjoy talking to you today.',
+    ],
+    streak: (n: number) => (n === 1 ? 'Day one of your streak' : `${n} days in a row`),
+    streakShort: (n: number) => plural(n, 'day', 'days'),
+    toSolo: 'Play the main show',
+    tomorrow: (theme: string, h: number, m: number) => `Tomorrow: ${theme}. The next five are out in ${h} h ${m} min.`,
+    shareText: (theme: string, score: number, squares: string, streak: number) =>
+      `Wrongionaire, today’s five: ${theme}\n${squares} ${score}/5${streak > 1 ? `\n${streak} days in a row` : ''}`,
+  },
+
   lifelines: {
     fifty: { name: '50/50', text: 'Two answers leave the stage in shame.' },
     audience: { name: 'Ask the Audience', text: 'A hundred strangers with opinions and no evidence.' },

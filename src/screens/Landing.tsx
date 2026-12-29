@@ -6,12 +6,16 @@ import { Stage } from '../components/Stage'
 import { TopBar } from '../components/TopBar'
 import { Wordmark } from '../components/Wordmark'
 import { t } from '../copy'
+import { dayOf, PER_DAY, themeOf } from '../game/daily'
 import type { Lifeline } from '../game/types'
+import { dailyProgress } from '../lib/daily'
 import { highScores } from '../lib/scores'
 
-export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () => void }) {
+export function Landing({ onSolo, onParty, onDaily }: { onSolo: () => void; onParty: () => void; onDaily: () => void }) {
   const [scores] = useState(highScores)
   const best = scores[0]
+  const [today] = useState(() => dailyProgress(dayOf(new Date())))
+  const todayDone = today.picks.length === PER_DAY
   return (
     <Stage audience>
       <TopBar plain />
@@ -25,6 +29,10 @@ export function Landing({ onSolo, onParty }: { onSolo: () => void; onParty: () =
             <Button size="lg" className="flex-1" onClick={onSolo}>{t.landing.solo}</Button>
             <Button size="lg" look="outline" className="flex-1" onClick={onParty}>{t.landing.party}</Button>
           </div>
+          <button type="button" onClick={onDaily} data-daily className="mt-3 flex min-h-14 w-full max-w-md animate-rise items-center justify-between gap-3 rounded-xl border border-line bg-stage/80 px-4 py-2 text-left transition hover:border-gold hover:bg-velvet">
+            <span><b className="block text-gold-light">{t.daily.title(t.daily.themes[themeOf(today.day)])}</b><span className="text-sm text-haze">{todayDone ? t.daily.doneToday : t.daily.teaser}</span></span>
+            {today.streak > 0 && <span className="shrink-0 text-sm font-bold text-gold">{t.daily.streakShort(today.streak)}</span>}
+          </button>
           {best && <p className="mt-4 font-semibold text-gold">{t.landing.best(t.prize(best.prize))}</p>}
         </section>
 

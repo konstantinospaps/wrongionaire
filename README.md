@@ -13,6 +13,7 @@
 
 ## Features
 
+- **Today's five.** A daily quiz with a theme for each day of the week, the same five questions for everybody, and a streak to keep. Here, for once, the true answer wins.
 - **Two party games.** In the quiz, the stereotype wins. In "Who in this room?", the answers are the players: everyone votes in secret and the majority is right. Players can write their own questions for it, and there is an 18+ version.
 - **Defend yourself.** When the room gangs up on someone, they get 30 seconds to talk their way out. The others can object, then judge in secret. The guilty wear a badge for the rest of the game.
 - **Real-time rooms.** Join by code or invite link. Everyone gets the same question, the same answer order and the same deadline.
@@ -74,9 +75,9 @@ npm run dev
 
 | Command | What it checks |
 |---|---|
-| `npm test` | Solo rules, lifelines, the server clock and every question |
+| `npm test` | Solo rules, lifelines, the daily quiz, the server clock and every question |
 | `npm run test:party` | Rooms, timing, scoring, votes, trials, cheating and reconnection, with up to 16 simulated players |
-| `npm run test:browser` | The real app in Chromium: solo, phone layouts, and full games of the party modes |
+| `npm run test:browser` | The real app in Chromium: solo, the daily quiz, phone layouts, and full games of the party modes |
 
 The last two need the local Supabase from the steps above. The browser tests also need Chrome; set `CHROME` to its path if it isn't found.
 
