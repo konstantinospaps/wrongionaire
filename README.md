@@ -68,7 +68,7 @@ npm run supabase:start
 npm run dev
 ```
 
-**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions and sample votes ([standard](supabase/who-in-this-room.example.json) and [18+](supabase/who-in-this-room-18.example.json)) in their place. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, and votes in `supabase/who-in-this-room.json` and `supabase/who-in-this-room-18.json`. Git ignores them all. Then run it again.
+**The live game's party questions are not in this repository**, because their answers would be readable by anyone playing. `npm run seed` uses the solo questions and a few [sample votes](supabase/who-in-this-room.example.json) in their place. The 18+ version borrows the same samples. To use your own, put JSON files with the same shape as [`src/data/questions`](src/data/questions) in `supabase/questions`, and votes in `supabase/who-in-this-room.json` and `supabase/who-in-this-room-18.json`. Git ignores them all. Then run it again.
 
 ## Tests
 
