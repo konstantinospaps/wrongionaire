@@ -13,7 +13,7 @@
 
 ## Features
 
-- **Today's five.** A daily quiz with a theme for each day of the week, the same five questions for everybody, and a streak to keep. Here, for once, the true answer wins.
+- **Today's five.** A daily quiz with a theme for each day of the week, the same five questions for everybody, and a streak to keep.
 - **Two party games.** In the quiz, the stereotype wins. In "Who in this room?", the answers are the players: everyone votes in secret and the majority is right. Players can write their own questions for it, and there is an 18+ version.
 - **Defend yourself.** When the room gangs up on someone, they get 30 seconds to talk their way out. The others can object, then judge in secret. The guilty wear a badge for the rest of the game.
 - **Real-time rooms.** Join by code or invite link. Everyone gets the same question, the same answer order and the same deadline.

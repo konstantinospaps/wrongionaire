@@ -13,7 +13,7 @@ import { dailyProgress, saveDailyPick, type DailyProgress } from '../lib/daily'
 import { useAnswerKeys } from '../lib/hooks'
 import { sound } from '../lib/sound'
 
-/** Five questions a day, the same for everybody. Here the truth wins. */
+/** Five questions a day, the same for everybody. */
 export function DailyGame({ onHome, onSolo }: { onHome: () => void; onSolo: () => void }) {
   const [daily, setDaily] = useState(() => dailyOf(dayOf(new Date())))
   const [progress, setProgress] = useState(() => dailyProgress(daily.day))
@@ -63,7 +63,7 @@ export function DailyGame({ onHome, onSolo }: { onHome: () => void; onSolo: () =
           <div className="min-h-36 text-center" aria-live="polite">
             {!revealed ? <p className="text-haze">{t.daily.pick}</p> : (
               <div className="animate-pop space-y-3">
-                <p className={`font-display text-2xl font-extrabold ${right ? 'text-hit' : 'text-miss'}`} data-verdict>{right ? t.daily.right : mine === question.funny ? t.daily.funny : t.daily.wrong}</p>
+                <p className={`font-display text-2xl font-extrabold ${right ? 'text-hit' : 'text-miss'}`} data-verdict>{right ? t.daily.right : t.daily.wrong}</p>
                 <p className="mx-auto max-w-2xl text-haze sm:text-lg">{question.note}</p>
                 <Button size="lg" className="w-full sm:w-72" onClick={next}>{index + 1 < PER_DAY ? t.daily.next : t.daily.finish}</Button>
               </div>

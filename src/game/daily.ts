@@ -9,10 +9,8 @@ export const PER_DAY = 5
 export interface DailyQuestion {
   text: string
   options: string[]
-  /** The slot of the true answer, which is the one that counts here. */
+  /** The slot of the stereotype, which wins as in the rest of the game. */
   correct: number
-  /** The slot of the joke. */
-  funny: number
   note: string
 }
 export interface Daily {
@@ -42,7 +40,7 @@ export function dailyOf(day: number): Daily {
     theme,
     questions: all.slice(week * PER_DAY, (week + 1) * PER_DAY).map(({ question, answers, note }) => {
       const options = shuffled(answers, random)
-      return { text: question, options, correct: options.indexOf(answers[0]!), funny: options.indexOf(answers[1]!), note }
+      return { text: question, options, correct: options.indexOf(answers[0]!), note }
     }),
   }
 }

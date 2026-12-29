@@ -34,7 +34,7 @@ it('gives everyone the same five, a new theme daily, and nothing twice for four 
     expect(questions).toHaveLength(5)
     for (const q of questions) {
       const source = bank[theme].find((b) => b.question === q.text)!
-      expect([q.options[q.correct], q.options[q.funny]]).toEqual(source.answers.slice(0, 2))
+      expect(q.options[q.correct]).toBe(source.answers[0])
     }
   }
   const slots = days.flatMap((d) => d.questions.map((q) => q.correct))

@@ -20,7 +20,7 @@ it.each([['small phone', { width: 320, height: 568 }], ['desktop', DESKTOP]])('p
     const source = bank.tv.find((b) => b.question === text)!
     const answer = source.answers[n === 2 ? 1 : 0]!
     await page.locator('[data-answer]').filter({ has: page.getByText(answer, { exact: true }) }).click()
-    expect(await page.locator('[data-verdict]').textContent()).toBe(n === 2 ? 'Funny, but no' : 'True, and correct')
+    expect(await page.locator('[data-verdict]').textContent()).toBe(n === 2 ? 'Far too sensible' : 'Exactly')
     expect(await overflows(page)).toBe(0)
     if (n === 2) await theatre.shot(page, `daily-question-${name}`)
     if (n === 3) { // a reload keeps the place

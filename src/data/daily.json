@@ -1,1416 +1,1416 @@
 {
   "geography": [
     {
-      "question": "What’s the capital of Australia?",
+      "question": "What does a man call being lost in a foreign city?",
       "answers": [
-        "Canberra",
-        "Wherever the barbecue is",
-        "Sydney",
-        "Melbourne"
+        "“The scenic route”",
+        "Being lost",
+        "A reason to ask somebody",
+        "Bad luck"
       ],
-      "note": "Sydney and Melbourne couldn’t agree, so they built a third city in between."
+      "note": "He’s passed the same church four times. He says it’s a different church."
     },
     {
-      "question": "Which country has the most time zones, counting its overseas territories?",
+      "question": "What colour is the Englishman on day two in Crete?",
       "answers": [
-        "France",
-        "Greece, one per relative",
-        "Russia",
-        "The United States"
+        "Red",
+        "White",
+        "Golden brown",
+        "Blue"
       ],
-      "note": "Twelve, thanks to islands all over the world. Russia has eleven."
+      "note": "He said the sun “isn’t that strong”. He’s now sleeping on his front."
     },
     {
-      "question": "What’s the smallest country in the world?",
+      "question": "They have three days in Rome. What does she want to see?",
       "answers": [
-        "Vatican City",
-        "My first flat",
-        "Monaco",
-        "San Marino"
+        "The shoe shops",
+        "The Colosseum",
+        "The Vatican",
+        "The Forum"
       ],
-      "note": "It’s less than half a square kilometre. Monaco looks huge next to it."
+      "note": "He saw the Colosseum. Through the shop window, holding the bags."
     },
     {
-      "question": "Which country is shaped like a boot?",
+      "question": "Where’s the centre of the world, according to a Parisian?",
       "answers": [
-        "Italy",
-        "Bootswana",
-        "Portugal",
-        "Croatia"
+        "Paris",
+        "The Equator",
+        "New York",
+        "Jerusalem"
       ],
-      "note": "It’s been about to kick Sicily for a very long time."
+      "note": "Everywhere else is “the provinces”. That includes you."
     },
     {
-      "question": "Which is the longest river in South America?",
+      "question": "Where’s Dad four hours before the flight?",
       "answers": [
-        "The Amazon",
-        "The queue at Rio airport",
-        "The Orinoco",
-        "The Paraná"
+        "At the airport, already annoyed",
+        "In bed",
+        "At work",
+        "In the shower, singing"
       ],
-      "note": "It carries more water than any other river on Earth."
+      "note": "He’s holding all the passports. Nobody else may touch the passports."
     },
     {
-      "question": "What’s the capital of Canada?",
+      "question": "They have three days in Barcelona. What does he want to see?",
       "answers": [
-        "Ottawa",
-        "“Sorry”",
-        "Toronto",
-        "Vancouver"
+        "The football stadium",
+        "The cathedral",
+        "Gaudí’s houses",
+        "The market"
       ],
-      "note": "Everybody says Toronto. Ottawa is far too polite to correct them."
+      "note": "He cried in there. He didn’t cry at the wedding."
     },
     {
-      "question": "Which two continents does Istanbul stand on?",
+      "question": "What does an Australian say about water with sharks in it?",
       "answers": [
-        "Europe and Asia",
-        "Traffic and tea",
-        "Asia and Africa",
-        "Europe and Africa"
+        "“Come on in, it’s lovely”",
+        "“Get out, now”",
+        "“Call somebody”",
+        "“I’ll stay on the beach”"
       ],
-      "note": "You can have breakfast in Europe and be stuck in traffic in Asia by nine."
+      "note": "The last shark was only a small one. He’ll show you the scar."
     },
     {
-      "question": "Which is the largest island in the world?",
+      "question": "Whose fault is it when they get lost on holiday?",
       "answers": [
-        "Greenland",
-        "Any island, if you’ve missed the last ferry",
-        "Madagascar",
-        "Borneo"
+        "Hers, she had the map",
+        "His, he was driving",
+        "The satnav’s",
+        "The road signs’"
       ],
-      "note": "It’s mostly ice. Whoever chose the name was selling something."
+      "note": "He ignored her at three junctions. It was still her map."
     },
     {
-      "question": "Which desert covers most of northern Africa?",
+      "question": "What does an American call a building from 1950?",
       "answers": [
-        "The Sahara",
-        "The office fridge on a Friday",
-        "The Gobi",
-        "The Kalahari"
+        "Historic",
+        "New",
+        "Ugly",
+        "A bit boring"
       ],
-      "note": "It’s about as big as the United States, with worse parking."
+      "note": "There’s a plaque and a gift shop. Your grandmother’s fridge is older than that."
     },
     {
-      "question": "What’s the highest mountain above sea level?",
+      "question": "What does a Norwegian call minus fifteen?",
       "answers": [
-        "Mount Everest",
-        "The laundry pile",
-        "K2",
-        "Mount Kilimanjaro"
+        "Fresh",
+        "An emergency",
+        "Freezing",
+        "A reason to stay in"
       ],
-      "note": "It’s 8,849 metres. There’s now a queue at the top."
+      "note": "The baby’s having her nap outside."
     },
     {
-      "question": "Which country has the most people?",
+      "question": "Where does a couple go to save the relationship?",
       "answers": [
-        "India",
-        "Whichever one is in front of me at the bakery",
-        "China",
-        "The United States"
+        "Venice",
+        "Therapy",
+        "Her mother’s",
+        "Nowhere, they talk at home"
       ],
-      "note": "It passed China in 2023."
+      "note": "They fought in the gondola. It’s a small boat, and it was a long hour."
     },
     {
-      "question": "Which sea is so salty that you float in it?",
+      "question": "What does a man learn to say in every language?",
       "answers": [
-        "The Dead Sea",
-        "My mother-in-law’s soup",
-        "The Red Sea",
-        "The Black Sea"
+        "“Two beers, please”",
+        "“Thank you”",
+        "“I’m sorry”",
+        "“Where’s the museum?”"
       ],
-      "note": "It’s nearly ten times saltier than the ocean. Don’t shave first."
+      "note": "He’s been to eleven countries. He can say “sorry” in none of them."
     },
     {
-      "question": "What’s the capital of Brazil?",
+      "question": "What does a Greek wear when it’s eighteen degrees?",
       "answers": [
-        "Brasília",
-        "The beach",
-        "Rio de Janeiro",
-        "São Paulo"
+        "A winter coat",
+        "Shorts",
+        "A T-shirt",
+        "Swimming trunks"
       ],
-      "note": "It was built from nothing and opened in 1960. From above, it looks like an aeroplane."
+      "note": "His mother called. There’s a draught somewhere in the country."
     },
     {
-      "question": "Which country has the city of Marrakesh?",
+      "question": "What does a mum remember about every country she’s visited?",
       "answers": [
-        "Morocco",
-        "The one where I bought four carpets",
-        "Tunisia",
-        "Egypt"
+        "The state of the toilets",
+        "The capital",
+        "The history",
+        "The language"
       ],
-      "note": "You went in for a lamp. You came out with a rug and a cousin."
+      "note": "Portugal: very clean. She’s told everybody."
     },
     {
-      "question": "Which ocean is the largest?",
+      "question": "What does a Dutchman call a hill?",
       "answers": [
-        "The Pacific",
-        "The one between him and the dishwasher",
-        "The Atlantic",
-        "The Indian"
+        "A mountain",
+        "A hill",
+        "A slope",
+        "A nice place for a picnic"
       ],
-      "note": "All the land in the world would fit in it, with room for more."
+      "note": "It’s eleven metres high. He’s bought boots."
     },
     {
-      "question": "Which country has around 6,000 islands and islets?",
+      "question": "What does a Brit wear when it’s eighteen degrees?",
       "answers": [
-        "Greece",
-        "Ikea",
-        "Malta",
-        "Italy"
+        "As little as possible",
+        "A winter coat",
+        "A raincoat",
+        "A thick jumper"
       ],
-      "note": "People live on a bit more than 220 of them. In August, on all of them at once."
+      "note": "The shirt’s off and the barbecue’s out. It’ll rain at four."
     },
     {
-      "question": "What’s the capital of New Zealand?",
+      "question": "What does a Texan say about your country?",
       "answers": [
-        "Wellington",
-        "Middle-earth",
-        "Auckland",
-        "Christchurch"
+        "“It’d fit into Texas”",
+        "“It’s beautiful”",
+        "“It’s very old”",
+        "“It’s a long way away”"
       ],
-      "note": "Auckland is much bigger, and still not over it."
+      "note": "Four times, he says. He’s measured it."
     },
     {
-      "question": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
+      "question": "Who takes the window seat and needs the toilet five times?",
       "answers": [
-        "The Danube",
-        "Beer",
-        "The Rhine",
-        "The Elbe"
+        "She does",
+        "He does",
+        "The baby",
+        "The man with the laptop"
       ],
-      "note": "No other river passes through so many capitals."
+      "note": "She’s climbed over the same stranger ten times. They’re practically engaged."
     },
     {
-      "question": "In which country is Machu Picchu?",
+      "question": "What does a man do at the top of a mountain?",
       "answers": [
-        "Peru",
-        "Everybody’s dating profile",
-        "Mexico",
-        "Bolivia"
+        "Puts his hands on his hips",
+        "Cries",
+        "Enjoys the silence",
+        "Calls his mother"
       ],
-      "note": "The Incas built it at 2,430 metres. Everyone in the photo is out of breath."
+      "note": "He nods at the valley as if he’d built it."
     },
     {
-      "question": "Which is the only US state made up entirely of islands?",
+      "question": "How much did Dad pay for the carpet in Marrakesh?",
       "answers": [
-        "Hawaii",
-        "Florida, emotionally",
-        "Alaska",
-        "Rhode Island"
+        "Too much, and he thinks he won",
+        "The right price",
+        "Half of what it’s worth",
+        "Nothing, he walked away"
       ],
-      "note": "Rhode Island isn’t an island. Nobody’s apologised."
+      "note": "He haggled for an hour. They still tell the story in the shop."
     }
   ],
   "tv": [
     {
-      "question": "What’s the name of the coffee shop in “Friends”?",
+      "question": "Ross from “Friends” says they were on a break. Who agrees with him?",
       "answers": [
-        "Central Perk",
-        "Six Adults With No Jobs",
-        "Café Nervosa",
-        "Monk’s"
+        "Men",
+        "Women",
+        "Rachel",
+        "Anyone who’s been cheated on"
       ],
-      "note": "The sofa was always free. That’s how you know it’s fiction."
+      "note": "The argument’s older than most marriages. It’s ended a few, too."
     },
     {
-      "question": "What does Walter White teach in “Breaking Bad”?",
+      "question": "“Game of Thrones” has the Red Wedding. What did your family stop speaking over?",
       "answers": [
-        "Chemistry",
-        "Small business management",
-        "Physics",
-        "Biology"
+        "The seating plan",
+        "A massacre",
+        "The throne",
+        "A dragon"
       ],
-      "note": "He really brought the subject to life. And then to an end."
+      "note": "Aunt Maria sat next to the toilets. She’ll take it to the grave."
     },
     {
-      "question": "Which family sits on the Iron Throne when “Game of Thrones” begins?",
+      "question": "What does Homer Simpson have that every husband wants?",
       "answers": [
-        "Baratheon",
-        "The one with the best lawyer",
-        "Stark",
-        "Tyrell"
+        "A wife who puts up with it",
+        "A good job",
+        "A full head of hair",
+        "A quiet home"
       ],
-      "note": "Robert Baratheon is king. For seven episodes."
+      "note": "Decades of marriage, and she’s still there. Science can’t explain it."
     },
     {
-      "question": "In which town do the Simpsons live?",
+      "question": "“Bridgerton” is on. What does he say?",
       "answers": [
-        "Springfield",
-        "Next to Flanders, sadly",
-        "Shelbyville",
-        "Quahog"
+        "“I’m not watching this”",
+        "“Finally”",
+        "“Turn it up”",
+        "“I’ve read all the books”"
       ],
-      "note": "Nobody will ever tell you which state it’s in."
+      "note": "He’s standing behind the sofa. He’s been standing there for three episodes."
     },
     {
-      "question": "What’s the name of the paper company in “The Office” (US)?",
+      "question": "Where do the doctors of “Grey’s Anatomy” spend the night shift?",
       "answers": [
-        "Dunder Mifflin",
-        "Prison Mike & Sons",
-        "Wernham Hogg",
-        "Initech"
+        "In a cupboard with a colleague",
+        "With the patients",
+        "In the canteen",
+        "In surgery"
       ],
-      "note": "In Scranton, Pennsylvania. Wernham Hogg is the British one."
+      "note": "The patient’s stable. The marriage isn’t."
     },
     {
-      "question": "What’s Eleven’s favourite food in “Stranger Things”?",
+      "question": "Walter White hid a drug empire from his wife. What can’t your husband hide?",
       "answers": [
-        "Eggo waffles",
-        "Government property",
-        "Pizza",
-        "Pancakes"
+        "One text from a Jessica",
+        "A drug empire",
+        "A second car",
+        "A parking ticket"
       ],
-      "note": "She can flip a van with her mind. She still steals from the freezer."
+      "note": "His phone’s face down on the table. It’s never been face down before."
     },
     {
-      "question": "What’s the name of the hand that crawls around in “Wednesday”?",
+      "question": "What does every man think after one episode of “Peaky Blinders”?",
       "answers": [
-        "Thing",
-        "Handrew",
-        "Lurch",
-        "Cousin Itt"
+        "That he’d suit that haircut",
+        "That crime’s wrong",
+        "That he should drink less",
+        "That Birmingham looks nice"
       ],
-      "note": "He has no body and he’s still the best listener in the family."
+      "note": "He’s bought the cap, too. He works in insurance."
     },
     {
-      "question": "Who lives in a pineapple under the sea?",
+      "question": "Why does she watch true crime before going to sleep?",
       "answers": [
-        "SpongeBob SquarePants",
-        "A man who couldn’t afford Athens",
-        "Patrick Star",
-        "Squidward Tentacles"
+        "She’s taking notes",
+        "It relaxes her",
+        "She likes the music",
+        "She wants to join the police"
       ],
-      "note": "Patrick lives under a rock. The market’s been difficult for everyone."
+      "note": "He’s started making his own coffee."
     },
     {
-      "question": "What’s Sherlock Holmes’s address?",
+      "question": "“The Crown” is on. What does Dad do?",
       "answers": [
-        "221B Baker Street",
-        "“Beware of the flatmate”",
-        "10 Downing Street",
-        "4 Privet Drive"
+        "Explains what really happened",
+        "Cries",
+        "Watches it quietly",
+        "Leaves the room"
       ],
-      "note": "People still send letters there."
+      "note": "He wasn’t there either."
     },
     {
-      "question": "Which chess piece gives “The Queen’s Gambit” its name?",
+      "question": "Who watched the next episode without you and pretends to be surprised?",
       "answers": [
-        "The queen",
-        "The quiet one in the corner",
-        "The king",
-        "The rook"
+        "Your wife",
+        "Your husband",
+        "Your mother",
+        "Your flatmate"
       ],
-      "note": "It’s an old opening that offers up a pawn. After the show, chess sets sold out."
+      "note": "She gasped two seconds early."
     },
     {
-      "question": "What do the robbers wear in “Money Heist”?",
+      "question": "A sex scene comes on in “Game of Thrones”, and the whole family’s watching. What does Dad do?",
       "answers": [
-        "Red overalls and Dalí masks",
-        "Whatever was clean",
-        "Black suits and clown masks",
-        "Blue overalls and Picasso masks"
+        "Goes to check the boiler",
+        "Turns it up",
+        "Explains it",
+        "Holds your mother’s hand"
       ],
-      "note": "Salvador Dalí, moustache included."
+      "note": "It’s July. The boiler’s been off since April."
     },
     {
-      "question": "What are the players playing for in “Squid Game”?",
+      "question": "What does a contestant on “Love Island” call four days together?",
       "answers": [
-        "45.6 billion won",
-        "Exposure",
-        "One million dollars",
-        "A house in Seoul"
+        "A serious relationship",
+        "A holiday",
+        "A nice start",
+        "Too early to say"
       ],
-      "note": "There were 456 players, at a hundred million won each."
+      "note": "He’d take a bullet for her. A new girl’s arriving on Thursday."
     },
     {
-      "question": "What’s the name of the pub in “Peaky Blinders”?",
+      "question": "What does Dad do during “Who Wants to Be a Millionaire”?",
       "answers": [
-        "The Garrison",
-        "The Haircut",
-        "The Queen Vic",
-        "The Winchester"
+        "Shouts the wrong answer",
+        "Whispers the right one",
+        "Takes notes",
+        "Phones a friend"
       ],
-      "note": "Tommy had a private room. Nobody asked what for."
+      "note": "“I knew that,” he says, once they’ve said it."
     },
     {
-      "question": "What’s the Lannisters’ official motto in “Game of Thrones”?",
+      "question": "What does the boss in “The Office” believe about himself?",
       "answers": [
-        "“Hear Me Roar!”",
-        "“It’s Complicated”",
-        "“A Lannister always pays his debts”",
-        "“Winter Is Coming”"
+        "That he’s the funny one",
+        "That he’s too strict",
+        "That he’s replaceable",
+        "That he talks too much"
       ],
-      "note": "The one about debts is only a saying. The other thing about them isn’t on the shield either."
+      "note": "Everybody laughed. Everybody’s got a mortgage."
     },
     {
-      "question": "What’s Dr. House’s first name?",
+      "question": "Sherlock Holmes needs a clue. What does a wife need?",
       "answers": [
-        "Gregory",
-        "Doctor",
-        "James",
-        "Robert"
+        "One look at his face",
+        "Two clues",
+        "A warrant",
+        "A magnifying glass"
       ],
-      "note": "It’s never lupus. Except once."
+      "note": "She knew before he’d closed the door."
     },
     {
-      "question": "Which building is Homer Simpson’s workplace?",
+      "question": "What does a Greek mother say while she watches “MasterChef”?",
       "answers": [
-        "A nuclear power plant",
-        "Moe’s, basically",
-        "A brewery",
-        "A car factory"
+        "“Mine’s better”",
+        "“What a chef”",
+        "“I’ll try that one”",
+        "“I’d never manage that”"
       ],
-      "note": "He’s the safety inspector. Sleep well."
+      "note": "He’s got two Michelin stars. She’s got a tray of pastitsio and no doubts."
     },
     {
-      "question": "What’s Joey’s famous line in “Friends”?",
+      "question": "What does Dr. House have in common with your grandfather?",
       "answers": [
-        "“How you doin’?”",
-        "“Are you going to finish that?”",
-        "“We were on a break!”",
-        "“Oh. My. God.”"
+        "He’s rude, and he calls it honesty",
+        "A medical degree",
+        "A motorbike",
+        "A gift for the piano"
       ],
-      "note": "It worked on nearly everyone. It won’t work for you."
+      "note": "The difference is that House is usually right."
     },
     {
-      "question": "Which city is “The Wire” set in?",
+      "question": "In every group of friends, who’s the Samantha from “Sex and the City”?",
       "answers": [
-        "Baltimore",
-        "The one with all the payphones",
-        "Chicago",
-        "Detroit"
+        "The one who says she isn’t",
+        "The shy one",
+        "The married one",
+        "Nobody"
       ],
-      "note": "Its creator had been a crime reporter there."
+      "note": "The other three had answered before you finished the question."
     },
     {
-      "question": "What’s the name of the bar in “How I Met Your Mother”?",
+      "question": "What does Mum ask about every actor on the screen?",
       "answers": [
-        "MacLaren’s",
-        "The One From Every Episode",
-        "Paddy’s Pub",
-        "Cheers"
+        "“What else was he in?”",
+        "“Who’s the director?”",
+        "“Is he any good?”",
+        "“How did he prepare for this?”"
       ],
-      "note": "It took nine seasons to meet the mother, and one episode to annoy everybody."
+      "note": "You’re not allowed to watch the end until somebody remembers."
     },
     {
-      "question": "Who’s the head of the family in “The Sopranos”?",
+      "question": "She says “Just one more episode.” When do they go to bed?",
       "answers": [
-        "Tony",
-        "His mother",
-        "Paulie",
-        "Silvio"
+        "When it’s getting light",
+        "In an hour",
+        "Straight after it",
+        "Before midnight"
       ],
-      "note": "He ran New Jersey. He also saw a therapist, which is more than most men will do."
+      "note": "He’s got a meeting at nine. He’ll be there in body."
     }
   ],
   "food": [
     {
-      "question": "What’s the main ingredient in hummus?",
+      "question": "What does a man need before he can cook?",
       "answers": [
-        "Chickpeas",
-        "Garlic, judging by his breath",
-        "Lentils",
-        "White beans"
+        "An audience",
+        "A recipe",
+        "An apron",
+        "An onion"
       ],
-      "note": "The word is simply Arabic for “chickpeas”."
+      "note": "He’s made one omelette. He’s waiting for the applause."
     },
     {
-      "question": "Which country does Gouda cheese come from?",
+      "question": "She says “I’m not hungry, I’ll just have some of yours.” What’s left for you?",
       "answers": [
-        "The Netherlands",
-        "My fridge, at midnight",
-        "Switzerland",
-        "Germany"
+        "The plate",
+        "Half",
+        "Most of it",
+        "All of it, she was joking"
       ],
-      "note": "It’s named after a town where it was sold. You’ve been pronouncing it wrong."
+      "note": "There’s one chip. It’s the burnt one."
     },
     {
-      "question": "What are the three colours of a Margherita pizza?",
+      "question": "What does an Italian do when he sees pineapple on a pizza?",
       "answers": [
-        "Red, white and green",
-        "Burnt, very burnt and cheese",
-        "Red, yellow and black",
-        "White, green and orange"
+        "Goes into mourning",
+        "Tries a slice",
+        "Asks for the recipe",
+        "Picks it off politely"
       ],
-      "note": "Tomato, mozzarella and basil, like the Italian flag."
+      "note": "The funeral’s on Thursday. No flowers, no fruit."
     },
     {
-      "question": "What’s sushi rice seasoned with?",
+      "question": "How does a man order his steak?",
       "answers": [
-        "Rice vinegar",
-        "Regret at the bill",
-        "Soy sauce",
-        "Lemon juice"
+        "Rare, so the others can hear",
+        "Well done",
+        "However the chef likes it",
+        "With a salad instead of chips"
       ],
-      "note": "The word “sushi” is about the rice, not the fish."
+      "note": "He’s been chewing since eight."
     },
     {
-      "question": "Which nut is in classic pesto genovese?",
+      "question": "What does Grandma say after your third plate?",
       "answers": [
-        "Pine nuts",
-        "The chef",
-        "Walnuts",
-        "Cashews"
+        "“You’ve eaten nothing”",
+        "“Well done”",
+        "“That’s enough now”",
+        "“Leave some for the others”"
       ],
-      "note": "Look at the price of pine nuts and you’ll understand the cashews in yours."
+      "note": "You look pale, too. She’s frying something."
     },
     {
-      "question": "What’s tzatziki made of?",
+      "question": "What does a Brit do in a crisis?",
       "answers": [
-        "Yoghurt, cucumber and garlic",
-        "Everything you’ll taste until Thursday",
-        "Cream, dill and lemon",
-        "Feta, mint and oil"
+        "Puts the kettle on",
+        "Panics",
+        "Calls the police",
+        "Cries on a stranger"
       ],
-      "note": "Don’t plan any kissing."
+      "note": "The roof’s gone. Do you take milk?"
     },
     {
-      "question": "Which country’s traditional coffee comes with the grounds at the bottom, so grandmothers can read your future?",
+      "question": "How hot does he want his curry?",
       "answers": [
-        "Greece",
-        "The one where she sees a wedding every time",
-        "Sweden",
-        "Italy"
+        "Hotter than he can take",
+        "Mild",
+        "Medium",
+        "Whatever the cook suggests"
       ],
-      "note": "Flip the cup, wait, and find out that you should call your mother."
+      "note": "“It’s fine,” he says. His ears have gone red."
     },
     {
-      "question": "What’s the main spirit in a mojito?",
+      "question": "What does she say about dessert?",
       "answers": [
-        "White rum",
-        "Bad decisions",
-        "Vodka",
-        "Gin"
+        "“We’ll share one”",
+        "“No, thank you”",
+        "“One each, please”",
+        "“I’m too full”"
       ],
-      "note": "And enough mint to feel that you had a salad."
+      "note": "Two spoons came. Only one of them got dirty."
     },
     {
-      "question": "What’s tofu made from?",
+      "question": "He cooked. Who’s doing the washing-up?",
       "answers": [
-        "Soya beans",
-        "Somebody’s good intentions",
-        "Rice",
-        "Chickpeas"
+        "She is",
+        "He is",
+        "The guests are",
+        "They’re doing it together"
       ],
-      "note": "It tastes of whatever you do to it."
+      "note": "He used eleven pans for one sauce. He’s resting."
     },
     {
-      "question": "What gives a traditional paella its yellow colour?",
+      "question": "What’s on a Greek table for two?",
       "answers": [
-        "Saffron",
-        "The tourist’s sunburn",
-        "Mustard",
-        "Egg yolk"
+        "Food for eight",
+        "Two salads",
+        "A candle and two glasses",
+        "Exactly what they ordered"
       ],
-      "note": "Gram for gram, it’s one of the most expensive foods in the world."
+      "note": "And a little something from the house, in case you’re still hungry."
     },
     {
-      "question": "Which fruit is dried to make a prune?",
+      "question": "What does he do when the waiter lets him taste the wine?",
       "answers": [
-        "The plum",
-        "Grandpa",
-        "The fig",
-        "The grape"
+        "Nods as if he knew",
+        "Sends it back",
+        "Asks what it is",
+        "Says that he can’t tell"
       ],
-      "note": "It’s a plum with experience."
+      "note": "It could’ve been vinegar. He’d still have nodded."
     },
     {
-      "question": "What’s the main ingredient of guacamole?",
+      "question": "What does a French chef do when you ask for ketchup?",
       "answers": [
-        "The avocado",
-        "“Guac is extra”",
-        "The lime",
-        "The coriander"
+        "Takes it personally",
+        "Brings it",
+        "Asks how much",
+        "Joins you"
       ],
-      "note": "It’s botanically a berry. It’s ripe for eleven minutes."
+      "note": "He’s sitting down now. Somebody’s holding his hand."
     },
     {
-      "question": "What’s feta traditionally made from?",
+      "question": "When does the diet start?",
       "answers": [
-        "Mainly sheep’s milk",
-        "National pride",
-        "Cow’s milk",
-        "Buffalo’s milk"
+        "On Monday",
+        "Today",
+        "Right after breakfast",
+        "It started last week"
       ],
-      "note": "Goat’s milk is allowed, up to 30 per cent. In the EU, only Greece can call it feta."
+      "note": "It’s Tuesday. There’s no point in rushing it."
     },
     {
-      "question": "Where do croissants have their roots?",
+      "question": "What does a vegan bring to a barbecue?",
       "answers": [
-        "Austria",
-        "On your jumper, in pieces",
-        "France",
-        "Belgium"
+        "A speech",
+        "A salad",
+        "Some sausages",
+        "Nothing"
       ],
-      "note": "They descend from the Viennese kipferl. Don’t bring it up in Paris."
+      "note": "There’s plenty left. Nobody’s asked for seconds."
     },
     {
-      "question": "What’s in the middle of a Scotch egg?",
+      "question": "What does he eat while she’s away for the weekend?",
       "answers": [
-        "A boiled egg",
-        "Scotland",
-        "A potato",
-        "Haggis"
+        "The same pizza, three times",
+        "Fish and vegetables",
+        "Home-made soup",
+        "The meals she left, heated up"
       ],
-      "note": "It’s wrapped in sausage meat and fried, in case the egg felt healthy."
+      "note": "He didn’t use a plate, either. It’s the cleanest the kitchen’s ever been."
     },
     {
-      "question": "Which pasta’s name means “little worms”?",
+      "question": "What does a Spaniard call a meal at one o’clock?",
       "answers": [
-        "Vermicelli",
-        "The one he overcooked",
-        "Penne",
-        "Farfalle"
+        "Breakfast",
+        "Lunch",
+        "Late",
+        "Dinner"
       ],
-      "note": "Farfalle means butterflies. Penne means pens. Enjoy your worms."
+      "note": "Lunch is at three. Dinner’s when you’ve gone to bed."
     },
     {
-      "question": "Which country invented the Caesar salad?",
+      "question": "What does an American call a small drink?",
       "answers": [
-        "Mexico",
-        "Somebody on a diet, with bacon",
-        "Italy",
-        "The United States"
+        "A litre of it",
+        "An espresso",
+        "Half a glass",
+        "A sip"
       ],
-      "note": "It’s from a restaurant in Tijuana, run by an Italian called Caesar Cardini."
+      "note": "It’s got a handle, and the refill’s free."
     },
     {
-      "question": "What is a vegetarian allowed to eat that a vegan isn’t?",
+      "question": "What does a German miss most when he’s abroad?",
       "answers": [
-        "Cheese",
-        "A steak, if nobody’s looking",
-        "Bread",
-        "Mushrooms"
+        "The bread",
+        "The weather",
+        "His colleagues",
+        "The sea"
       ],
-      "note": "This is why vegetarians look happier."
+      "note": "He’ll describe it to you. Then he’ll describe the other forty kinds."
     },
     {
-      "question": "What’s the hot part of a chilli pepper called?",
+      "question": "What does a hipster know about his coffee?",
       "answers": [
-        "Capsaicin",
-        "“It’s not even that spicy”",
-        "Caffeine",
-        "Curcumin"
+        "The farmer’s first name",
+        "The price",
+        "That it’s hot",
+        "Nothing, he just drinks it"
       ],
-      "note": "Water won’t help. Milk will. Pride makes it worse."
+      "note": "It took eleven minutes. It tastes of lemon, and it’s supposed to."
     },
     {
-      "question": "What’s wasabi in most restaurants really made from?",
+      "question": "Who finishes the children’s plates?",
       "answers": [
-        "Horseradish",
-        "Toothpaste",
-        "Green chilli",
-        "Avocado"
+        "Dad",
+        "The dog",
+        "The children",
+        "Nobody"
       ],
-      "note": "Real wasabi is expensive. Yours is horseradish with food colouring."
+      "note": "He “wasn’t really hungry”. That’s his third dinner."
     }
   ],
   "films": [
     {
-      "question": "Which film features the line “I’ll be back”?",
+      "question": "In “Titanic”, Rose promises Jack that she’ll never let go. How long does it take?",
       "answers": [
-        "The Terminator",
-        "Dad, Going Out for Milk",
-        "Rambo",
-        "RoboCop"
+        "About a minute",
+        "The rest of her life",
+        "Until the summer",
+        "A few years"
       ],
-      "note": "He said it in 1984. He’s kept his word far too many times since."
+      "note": "There was room on that door. No man’s ever forgotten it."
     },
     {
-      "question": "Who directed “Jaws”?",
+      "question": "What does James Bond never do after a night with a woman?",
       "answers": [
-        "Steven Spielberg",
-        "The shark’s agent",
-        "George Lucas",
-        "Alfred Hitchcock"
+        "Call her",
+        "Sleep",
+        "Shoot somebody",
+        "Order a drink"
       ],
-      "note": "The mechanical shark kept breaking, so you hardly see it. That’s why it’s scary."
+      "note": "Every woman’s met him. Hers drove a Fiat."
     },
     {
-      "question": "What does the red pill do in “The Matrix”?",
+      "question": "What does the woman in an action film run in?",
       "answers": [
-        "Shows you the truth",
-        "Clears your nose",
-        "Sends you back to sleep",
-        "Makes you fly"
+        "High heels",
+        "Trainers",
+        "Army boots",
+        "Something sensible"
       ],
-      "note": "The blue one lets you go home. Everyone over forty would take the blue one."
+      "note": "Through the jungle, with a dinosaur behind her. Her hair looks great."
     },
     {
-      "question": "Which ship sinks in the 1997 film with Leonardo DiCaprio?",
+      "question": "Why did women find the man in “Fifty Shades of Grey” so romantic?",
       "answers": [
-        "The Titanic",
-        "Their relationship",
-        "The Lusitania",
-        "The Poseidon"
+        "He had a helicopter",
+        "He was a good listener",
+        "He wrote poems",
+        "He was always on time"
       ],
-      "note": "There was room on that door."
+      "note": "Give the same man a bus pass, and it’s a crime film."
     },
     {
-      "question": "What’s the name of the lion who becomes king in “The Lion King”?",
+      "question": "In “Shrek”, a princess marries an ogre. What do women call that?",
       "answers": [
-        "Simba",
-        "Kevin",
-        "Mufasa",
-        "Nala"
+        "A normal marriage",
+        "A fairy tale",
+        "A crime",
+        "A waste of a dress"
       ],
-      "note": "His father was Mufasa. You’re crying already."
+      "note": "He burps, he lives in a swamp, and his loudest friend’s always there."
     },
     {
-      "question": "What school does Harry Potter go to?",
+      "question": "Why does he take her to a horror film?",
       "answers": [
-        "Hogwarts",
-        "One that failed every safety inspection",
-        "Durmstrang",
-        "Beauxbatons"
+        "So that she’ll grab his arm",
+        "For the story",
+        "For the popcorn",
+        "She asked him to"
       ],
-      "note": "There’s a troll, a giant snake and a murderous tree. The parents’ evening must be long."
+      "note": "She did hold his arm. He’d asked her to."
     },
     {
-      "question": "What colour is Shrek?",
+      "question": "The shy girl takes off her glasses. What happens?",
       "answers": [
-        "Green",
-        "The colour of my neighbour in January",
-        "Blue",
-        "Brown"
+        "She’s suddenly beautiful",
+        "She walks into a door",
+        "She can’t read the menu",
+        "Nothing"
       ],
-      "note": "His name comes from a Yiddish and German word for “fright”."
+      "note": "Nobody had noticed for two years. They were very strong glasses."
     },
     {
-      "question": "Which trilogy ends with “The Return of the King”?",
+      "question": "What does he say when he cries at “The Lion King”?",
       "answers": [
-        "The Lord of the Rings",
-        "Dad Finds a Parking Space",
-        "The Hobbit",
-        "The Chronicles of Narnia"
+        "“There’s something in my eye”",
+        "“It’s so sad”",
+        "“Hold me”",
+        "“I cry at everything”"
       ],
-      "note": "It has about five endings, and won eleven Oscars."
+      "note": "It’s in both eyes. It’s always at the same minute."
     },
     {
-      "question": "Which object does Frodo have to destroy?",
+      "question": "Who keeps asking questions all through the film?",
       "answers": [
-        "A ring",
-        "His feet, by walking",
-        "A sword",
-        "A crown"
+        "She does",
+        "He does",
+        "The man in front",
+        "The popcorn seller"
       ],
-      "note": "Nine hours of film. They had eagles the whole time."
+      "note": "“Who’s that? Is he bad? Why’s he got a knife?” It started two minutes ago."
     },
     {
-      "question": "What’s the name of the cowboy doll in “Toy Story”?",
+      "question": "What accent does the villain have in an American film?",
       "answers": [
-        "Woody",
-        "Another toy he stepped on barefoot",
-        "Buzz",
-        "Rex"
+        "British",
+        "American",
+        "Canadian",
+        "Australian"
       ],
-      "note": "He’s voiced by Tom Hanks."
+      "note": "He’s got a plan, a white cat and an excellent tailor."
     },
     {
-      "question": "Which film won the Oscar for Best Picture for 2019, the first not in English to do so?",
+      "question": "How did the prince recognise Cinderella after dancing with her all night?",
       "answers": [
-        "Parasite",
-        "My Brother-in-Law on the Sofa",
-        "Roma",
-        "Amélie"
+        "By her shoe size",
+        "By her face",
+        "By her voice",
+        "By her name"
       ],
-      "note": "It’s South Korean, and it’s also about somebody who won’t leave the house."
+      "note": "He’d looked at her for hours. He couldn’t have told you the colour of her hair."
     },
     {
-      "question": "Who played the Joker in “The Dark Knight”?",
+      "question": "The girl in a horror film hears a noise in the cellar. What does she do?",
       "answers": [
-        "Heath Ledger",
-        "A tax inspector",
-        "Joaquin Phoenix",
-        "Jared Leto"
+        "Goes to look, in her underwear",
+        "Calls the police",
+        "Leaves the house",
+        "Locks the door and waits"
       ],
-      "note": "He won an Oscar for it, after his death."
+      "note": "The light’s broken as well. She’s brought a candle."
     },
     {
-      "question": "What’s Darth Vader to Luke Skywalker?",
+      "question": "He’s just seen “Fast & Furious”. How does he drive home?",
       "answers": [
-        "His father",
-        "A warning about black clothes",
-        "His uncle",
-        "His brother"
+        "As if he were in it",
+        "Very carefully",
+        "He lets her drive",
+        "He takes the bus"
       ],
-      "note": "He never actually says “Luke, I am your father”. It’s “No, I am your father.”"
+      "note": "It’s a Nissan Micra. There’s a child seat in the back."
     },
     {
-      "question": "Which animal is the chef in “Ratatouille”?",
+      "question": "What does a cop in a film have two days before he dies?",
       "answers": [
-        "A rat",
-        "A Frenchman, technically",
-        "A mouse",
-        "A raccoon"
+        "Plans for his retirement",
+        "A bad feeling",
+        "A cold",
+        "An argument with his boss"
       ],
-      "note": "Every restaurant has one. This one got a good review."
+      "note": "He’s just shown somebody a photo of the boat."
     },
     {
-      "question": "What was life like, according to Forrest Gump’s mother?",
+      "question": "“I don’t mind, you choose.” Who chooses the film?",
       "answers": [
-        "A box of chocolates",
-        "A phone contract",
-        "A long road",
-        "A football game"
+        "She does, after he’s chosen six",
+        "He does",
+        "They choose it together",
+        "The children do"
       ],
-      "note": "You never know what you’re going to get. Unless you read the card in the lid."
+      "note": "He chose. She minded."
     },
     {
-      "question": "Which city’s mafia family is “The Godfather” about?",
+      "question": "What do seven dwarfs living together need Snow White for?",
       "answers": [
-        "New York’s",
-        "The one with the best meatballs",
-        "Chicago’s",
-        "Las Vegas’s"
+        "The housework",
+        "Her singing",
+        "Her advice",
+        "Company"
       ],
-      "note": "Marlon Brando’s cat wasn’t in the script. It purred over his lines."
+      "note": "Seven grown men, one house, and nobody could find the broom."
     },
     {
-      "question": "What’s the name of the island in “Jurassic Park”?",
+      "question": "How does a French film end?",
       "answers": [
-        "Isla Nublar",
-        "Bad Idea Island",
-        "Skull Island",
-        "Isla Mujeres"
+        "With a cigarette and no answers",
+        "With a wedding",
+        "With an explosion",
+        "With a song on the beach"
       ],
-      "note": "It means “cloudy island”. The dinosaurs weren’t in the brochure."
+      "note": "She left. Or he did. Somebody looked at the sea."
     },
     {
-      "question": "What does E.T. want to do?",
+      "question": "In a romantic comedy, how does he stop her from leaving?",
       "answers": [
-        "Phone home",
-        "Avoid paying for the taxi",
-        "Eat Elliott",
-        "Conquer the Earth"
+        "He runs through the airport",
+        "He sends a message",
+        "He asks her in time",
+        "He doesn’t, he respects it"
       ],
-      "note": "He’s the only teenager’s friend who ever called his family."
+      "note": "Your husband wouldn’t park. He’d slow down."
     },
     {
-      "question": "In “Home Alone”, where’s the family flying to when they forget Kevin?",
+      "question": "What does Dad do during “The Godfather”?",
       "answers": [
-        "Paris",
-        "Peace and quiet",
-        "London",
-        "Miami"
+        "Says every line before the actors",
+        "Asks who everybody is",
+        "Covers his eyes",
+        "Falls in love with Sicily"
       ],
-      "note": "They only noticed over the Atlantic."
+      "note": "He does the voice, too. The children have asked him to stop."
     },
     {
-      "question": "Which actor played James Bond first in the cinema?",
+      "question": "What does a man do after watching “Rocky”?",
       "answers": [
-        "Sean Connery",
-        "A man with no health insurance",
-        "Roger Moore",
-        "George Lazenby"
+        "Four press-ups",
+        "A long run at dawn",
+        "Joins a boxing club",
+        "Nothing at all"
       ],
-      "note": "“Dr. No”, 1962. The martini was already shaken."
+      "note": "He needed ice afterwards. He’s told everybody that he trains."
     }
   ],
   "music": [
     {
-      "question": "Which band sang “Bohemian Rhapsody”?",
+      "question": "Why does a teenage boy learn to play the guitar?",
       "answers": [
-        "Queen",
-        "Six drunk people in a car",
-        "The Beatles",
-        "Led Zeppelin"
+        "Girls",
+        "His grandmother",
+        "The school orchestra",
+        "A love of the instrument"
       ],
-      "note": "Nobody knows what it’s about. Everybody knows all of it."
+      "note": "He knows one song. It’s “Wonderwall”."
     },
     {
-      "question": "Which city are the Beatles from?",
+      "question": "What do you call a musician without a girlfriend?",
       "answers": [
-        "Liverpool",
-        "The jukebox",
-        "Manchester",
-        "London"
+        "Homeless",
+        "Single",
+        "Focused",
+        "A genius"
       ],
-      "note": "John, Paul, George and the one your dad says was underrated."
+      "note": "His amplifier’s already at his mother’s."
     },
     {
-      "question": "How many strings does a standard violin have?",
+      "question": "What do women do when “Dancing Queen” comes on?",
       "answers": [
-        "Four",
-        "Enough to upset the neighbours",
-        "Six",
-        "Five"
+        "Scream and take their shoes off",
+        "Sit down",
+        "Ask who sings it",
+        "Go and get their coats"
       ],
-      "note": "G, D, A and E. A beginner can find the notes in between."
+      "note": "She’s fifty-three, not seventeen. Go on, tell her."
     },
     {
-      "question": "Who’s known as the King of Pop?",
+      "question": "What do men do on the dance floor?",
       "answers": [
-        "Michael Jackson",
-        "Whoever has the aux cable",
-        "Prince",
-        "Elvis Presley"
+        "Hold a drink and nod",
+        "Spin",
+        "Lead",
+        "Dance"
       ],
-      "note": "Elvis is the King of Rock and Roll. They were very organised about it."
+      "note": "The feet haven’t moved since 2009."
     },
     {
-      "question": "Which country won Eurovision in 1974 with “Waterloo”?",
+      "question": "What does Dad say about today’s music?",
       "answers": [
-        "Sweden",
-        "The one with the tightest trousers",
-        "Belgium",
-        "Norway"
+        "“That’s just noise”",
+        "“Turn it up”",
+        "“Who’s this? I like it”",
+        "“It’s better than ours was”"
       ],
-      "note": "It was ABBA. They sang about a French defeat, in Britain, in satin."
+      "note": "His father said the same about the Beatles."
     },
     {
-      "question": "What did Beethoven lose as he grew older?",
+      "question": "What does Taylor Swift give an ex?",
       "answers": [
-        "His hearing",
-        "The receipt",
-        "His sight",
-        "His right hand"
+        "A song about him",
+        "His jumper back",
+        "A second chance",
+        "Some peace and quiet"
       ],
-      "note": "He wrote the Ninth Symphony when he was almost completely deaf."
+      "note": "The whole stadium knows it. So does his mother."
     },
     {
-      "question": "Which country is reggae from?",
+      "question": "What does a woman sing after a break-up?",
       "answers": [
-        "Jamaica",
-        "Your cousin’s gap year",
-        "Cuba",
-        "Trinidad and Tobago"
+        "“I Will Survive”",
+        "“Happy Birthday”",
+        "“Jingle Bells”",
+        "The national anthem"
       ],
-      "note": "Bob Marley took it everywhere."
+      "note": "Into a hairbrush, to three friends and an empty bottle."
     },
     {
-      "question": "Who sang “Someone Like You”?",
+      "question": "Who gets the girls in a band?",
       "answers": [
-        "Adele",
-        "You, in the shower, badly",
-        "Amy Winehouse",
-        "Duffy"
+        "The singer",
+        "The drummer",
+        "The bass player",
+        "The sound engineer"
       ],
-      "note": "She named her albums after her age. Then she turned thirty and we all felt it."
+      "note": "The bass player’s really nice. He’s helping to carry the boxes."
     },
     {
-      "question": "What’s Lady Gaga’s real first name?",
+      "question": "What’s a DJ doing with all those buttons?",
       "answers": [
-        "Stefani",
-        "Lady",
-        "Alecia",
-        "Katheryn"
+        "Nothing",
+        "Mixing",
+        "Checking the volume",
+        "Writing a song"
       ],
-      "note": "Stefani Germanotta. The stage name comes from a Queen song."
+      "note": "He pressed “play” at eleven. The hand on the headphones is for the photos."
     },
     {
-      "question": "How many keys does a standard piano have?",
+      "question": "What does a husband do at the opera?",
       "answers": [
-        "88",
-        "One that sticks",
-        "76",
-        "100"
+        "Sleeps",
+        "Cries",
+        "Hums along",
+        "Reads the translation"
       ],
-      "note": "52 white and 36 black. The person in your building uses four."
+      "note": "The applause woke him up. He joined in, standing."
     },
     {
-      "question": "Which instrument did Jimi Hendrix play?",
+      "question": "What does he play in the car on the first date?",
       "answers": [
-        "Guitar",
-        "His neighbours’ nerves",
-        "Drums",
-        "Saxophone"
+        "Something he looked up that morning",
+        "His real playlist",
+        "The news",
+        "Whatever she likes"
       ],
-      "note": "He was left-handed, and often just turned a right-handed guitar upside down."
+      "note": "His most played song is “Barbie Girl”. The phone’s just said so out loud."
     },
     {
-      "question": "Which Swedish group sang “Dancing Queen”?",
+      "question": "What does a singer do in an opera when she’s been stabbed?",
       "answers": [
-        "ABBA",
-        "Every aunt at every wedding",
-        "Roxette",
-        "Ace of Base"
+        "Sings for ten more minutes",
+        "Dies",
+        "Calls for a doctor",
+        "Falls over quietly"
       ],
-      "note": "You can’t stop her. She’s taken her shoes off."
+      "note": "There’s a second verse. The knife’s still in."
     },
     {
-      "question": "Who composed the famous music for “Zorba the Greek”?",
+      "question": "Who’s in the middle of the dance floor at every wedding?",
       "answers": [
-        "Mikis Theodorakis",
-        "A waiter with broken plates",
-        "Manos Hadjidakis",
-        "Vangelis"
+        "The uncle with the tie round his head",
+        "The priest",
+        "The photographer",
+        "The couple, alone and in love"
       ],
-      "note": "The film’s from 1964. Every taverna has been playing it since, and getting faster."
+      "note": "He’s got one move. People are standing back."
     },
     {
-      "question": "What nationality was Mozart, by today’s borders?",
+      "question": "What does the metal fan with the skulls on his jacket do at home?",
       "answers": [
-        "Austrian",
-        "Child prodigy",
-        "German",
-        "Czech"
+        "Cuddles his cat",
+        "Worships the devil",
+        "Fights",
+        "Smashes guitars"
       ],
-      "note": "He was born in Salzburg, which has been selling him as chocolate ever since."
+      "note": "She’s called Princess. She’s got her own chair."
     },
     {
-      "question": "Which singer is called “The Boss”?",
+      "question": "What does a jazz fan say when you don’t like it?",
       "answers": [
-        "Bruce Springsteen",
-        "His wife",
-        "Billy Joel",
-        "Bob Dylan"
+        "“You don’t understand it”",
+        "“Fair enough”",
+        "“Me neither”",
+        "“I’ll change it”"
       ],
-      "note": "He’s said he doesn’t like bosses."
+      "note": "He’s nodding. Not to the beat, just in general."
     },
     {
-      "question": "What was Elvis Presley’s home called?",
+      "question": "What’s a Greek man singing about at four in the morning?",
       "answers": [
-        "Graceland",
-        "Gluten Land",
-        "Neverland",
-        "Paisley Park"
+        "A woman who left him",
+        "The sea",
+        "His job",
+        "Football"
       ],
-      "note": "It’s in Memphis. Neverland was Michael Jackson’s and Paisley Park was Prince’s."
+      "note": "He’s been married for thirty years. She’s at home. Nobody’s left anybody."
     },
     {
-      "question": "What was unusual about Freddie Mercury’s microphone stand?",
+      "question": "How does he sing along in the car?",
       "answers": [
-        "It had no base",
-        "It was the calm one in the band",
-        "It was made of gold",
-        "It was a walking stick"
+        "Loudly, with the wrong words",
+        "Softly",
+        "In perfect harmony",
+        "He doesn’t, he listens"
       ],
-      "note": "It snapped during an early show. He liked it better without the base."
+      "note": "He’s known this song for thirty years. It was never about a chicken."
     },
     {
-      "question": "Which language is “Despacito” mostly sung in?",
+      "question": "What do the neighbours’ children practise at eight on a Sunday?",
       "answers": [
-        "Spanish",
-        "Hips",
-        "Portuguese",
-        "Italian"
+        "The recorder",
+        "Chess",
+        "Their handwriting",
+        "Yoga"
       ],
-      "note": "It means “slowly”. Nobody’s ever danced to it slowly."
+      "note": "It’s the same four notes. Their parents have gone out."
     },
     {
-      "question": "How many members does BTS have?",
+      "question": "What’s every Italian love song about?",
       "answers": [
-        "Seven",
-        "Forty million, on Twitter",
-        "Five",
-        "Nine"
+        "Dying without her",
+        "Splitting the bill",
+        "The weather",
+        "Mutual respect"
       ],
-      "note": "If you got this one wrong, please don’t go online."
+      "note": "He can’t eat, he can’t sleep. He’s put on three kilos."
     },
     {
-      "question": "Which opera has the “Toreador Song”?",
+      "question": "Who liked the band before it was famous?",
       "answers": [
-        "Carmen",
-        "The one he slept through",
-        "Aida",
-        "Tosca"
+        "The man with the beard and the record player",
+        "The singer’s mother",
+        "Your dentist",
+        "Nobody, they were terrible"
       ],
-      "note": "It’s by Bizet, a Frenchman. It flopped at first, and now you can’t order tapas without it."
+      "note": "He stopped liking them on the day you’d heard of them."
     }
   ],
   "history": [
     {
-      "question": "In which year did the Berlin Wall fall?",
+      "question": "Why did Odysseus need ten years to get home?",
       "answers": [
-        "1989",
-        "The year of the terrible hair",
-        "1991",
-        "1985"
+        "He wouldn’t ask for directions",
+        "The wind",
+        "The gods",
+        "The sea monsters"
       ],
-      "note": "A spokesman read out the wrong thing at a press conference, and people simply went."
+      "note": "He told his wife there’d been a Cyclops. Every husband’s got a Cyclops."
     },
     {
-      "question": "Who was the first person to walk on the Moon?",
+      "question": "What did cavemen say when they came home without a mammoth?",
       "answers": [
-        "Neil Armstrong",
-        "A cameraman, obviously",
-        "Buzz Aldrin",
-        "Yuri Gagarin"
+        "“It was this big”",
+        "“We failed”",
+        "“Let’s try vegetables”",
+        "“It’s your turn tomorrow”"
       ],
-      "note": "Aldrin was second, nineteen minutes later. Nobody ever lets him forget it."
+      "note": "It got away. They always get away."
     },
     {
-      "question": "Which empire built the Colosseum?",
+      "question": "Why did Henry VIII need six wives?",
       "answers": [
-        "The Roman",
-        "The souvenir sellers",
-        "The Greek",
-        "The Ottoman"
+        "It was never his fault",
+        "He loved weddings",
+        "He was unlucky",
+        "He was lonely"
       ],
-      "note": "It held about 50,000 people. The toilets were a different story."
+      "note": "He’d like you to know that they were all crazy."
     },
     {
-      "question": "Which city was buried by Vesuvius in the year 79?",
+      "question": "What did Socrates’ wife think of his philosophy?",
       "answers": [
-        "Pompeii",
-        "My suitcase, by my wife’s shoes",
-        "Rome",
-        "Syracuse"
+        "That it didn’t pay the rent",
+        "That it was very deep",
+        "That it would last",
+        "That she’d like to hear more"
       ],
-      "note": "They’ve found bakeries, bars and very rude graffiti."
+      "note": "He said he knew nothing. She’d been telling him for years."
     },
     {
-      "question": "What was the Trojan Horse made of?",
+      "question": "What does a builder have in common with Michelangelo?",
       "answers": [
-        "Wood",
-        "Free antivirus software",
-        "Bronze",
-        "Stone"
+        "Four years for one ceiling",
+        "A love of marble",
+        "A steady hand",
+        "A sense of beauty"
       ],
-      "note": "“Beware of Greeks bearing gifts.” They were on time for once, too."
+      "note": "At least Michelangelo turned up."
     },
     {
-      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "question": "What did Cleopatra do before she met Julius Caesar?",
       "answers": [
-        "Michelangelo",
-        "A builder who said “two weeks”",
-        "Leonardo da Vinci",
-        "Raphael"
+        "Got ready for three hours",
+        "Read a map",
+        "Wrote him a letter",
+        "Prayed"
       ],
-      "note": "It took him about four years. He said that he was really a sculptor."
+      "note": "He was waiting downstairs. It felt longer than Gaul."
     },
     {
-      "question": "Which queen of Egypt was with Julius Caesar, and then with Mark Antony?",
+      "question": "What would a Trojan wife have said about the wooden horse?",
       "answers": [
-        "Cleopatra",
-        "Elizabeth Taylor",
-        "Nefertiti",
-        "Hatshepsut"
+        "“You’re not bringing that in here”",
+        "“How lovely”",
+        "“Who’s it from?”",
+        "“Put it in the bedroom”"
       ],
-      "note": "Her family was Greek. She lived closer in time to the Moon landing than to the Great Pyramid."
+      "note": "Nobody asked her. The city was gone by the morning."
     },
     {
-      "question": "In which year did the Titanic sink?",
+      "question": "What does Grandpa say about his time in the army?",
       "answers": [
-        "1912",
-        "The year they sold the wrong size of door",
-        "1905",
-        "1920"
+        "That he ran the place",
+        "That he peeled potatoes",
+        "That he can’t remember",
+        "That it was boring"
       ],
-      "note": "It was her very first voyage. The band kept playing."
+      "note": "He was there for eighteen months. He peeled potatoes."
     },
     {
-      "question": "Which country gave the Statue of Liberty to the USA?",
+      "question": "What did a man do right after discovering fire?",
       "answers": [
-        "France",
-        "A wedding guest with no gift list",
-        "Britain",
-        "Italy"
+        "Invited his friends to stand around it",
+        "Put it out",
+        "Cooked some vegetables",
+        "Went to bed early"
       ],
-      "note": "It arrived in pieces, in more than two hundred crates. No instructions."
+      "note": "One of them held the stick. Nobody else was allowed to touch the stick."
     },
     {
-      "question": "How long did the Hundred Years’ War last?",
+      "question": "Why does Napoleon have his hand in his jacket?",
       "answers": [
-        "116 years",
-        "As long as a meeting that could’ve been an email",
-        "100 years",
-        "99 years"
+        "He’s looking for his keys",
+        "It’s a noble pose",
+        "He’s cold",
+        "He’s hiding a map"
       ],
-      "note": "From 1337 to 1453. Historians round down."
+      "note": "“They were here a minute ago, Josephine.”"
     },
     {
-      "question": "Where were the ancient Olympic Games held?",
+      "question": "What did Penelope do while Odysseus was away?",
       "answers": [
-        "Olympia",
-        "In front of the wrong tourists",
-        "Athens",
-        "Sparta"
-      ],
-      "note": "The athletes competed naked. The sponsors had nowhere to put the logo."
-    },
-    {
-      "question": "Who was the first emperor of Rome?",
-      "answers": [
-        "Augustus",
-        "A salad",
-        "Julius Caesar",
-        "Nero"
-      ],
-      "note": "Julius Caesar was dictator, but never emperor. He had an appointment on 15 March."
-    },
-    {
-      "question": "Which wall did the Romans build across northern England?",
-      "answers": [
-        "Hadrian’s Wall",
-        "The one that stopped nobody but the sheep",
-        "The Antonine Wall",
-        "Offa’s Dyke"
-      ],
-      "note": "Begun in 122. It was about 117 kilometres long, and it rained on all of it."
-    },
-    {
-      "question": "Which French emperor lost at Waterloo?",
-      "answers": [
-        "Napoleon",
-        "The one with the hand in the coat",
-        "Louis XVI",
-        "Charlemagne"
-      ],
-      "note": "He wasn’t that short, either. He was about average for his time."
-    },
-    {
-      "question": "Where did the Great Fire of London start in 1666?",
-      "answers": [
-        "In a bakery",
-        "In a group chat",
-        "In a theatre",
-        "In a brewery"
-      ],
-      "note": "On Pudding Lane. The toast was ready."
-    },
-    {
-      "question": "Which philosopher taught Alexander the Great?",
-      "answers": [
-        "Aristotle",
-        "His mother, every day",
-        "Socrates",
-        "Plato"
-      ],
-      "note": "Socrates taught Plato, Plato taught Aristotle, and Aristotle got the rich kid."
-    },
-    {
-      "question": "What did ancient Egyptians put in rich people’s tombs for the journey?",
-      "answers": [
-        "Food and drink",
-        "A mother’s “just in case”",
+        "Everything",
         "Nothing",
-        "Only a map"
+        "Cried by the sea",
+        "Moved in with her mother"
       ],
-      "note": "Tutankhamun had meat, bread and wine with him. His grandmother packed it."
+      "note": "The child, the house, the kingdom and 108 men who wouldn’t leave. Then he came home and wanted a bath."
     },
     {
-      "question": "Which country did the Vikings NOT come from?",
+      "question": "Why did Columbus say that he’d reached Asia?",
       "answers": [
-        "Finland",
-        "IKEA",
-        "Denmark",
-        "Norway"
+        "He wouldn’t admit he was wrong",
+        "His map was old",
+        "It was dark",
+        "It smelled like Asia"
       ],
-      "note": "They came from Denmark, Norway and Sweden, and they didn’t have horns on their helmets."
+      "note": "He stuck to it for the rest of his life. You’ve been in a car with that man."
     },
     {
-      "question": "Who was British prime minister for most of the Second World War?",
+      "question": "What did the Vikings’ wives say when the ships left for England?",
       "answers": [
-        "Winston Churchill",
-        "A cigar with a hat",
-        "Neville Chamberlain",
-        "Clement Attlee"
+        "“Bring something nice back”",
+        "“Don’t go”",
+        "“Write to me”",
+        "“Say hello from us”"
       ],
-      "note": "He did part of it from his bed. He’d get on well with remote work."
+      "note": "They brought back half a monastery. It didn’t go with the curtains."
     },
     {
-      "question": "Which invention is Johannes Gutenberg famous for?",
+      "question": "What did the cavewoman say about their new cave?",
       "answers": [
-        "The printing press with movable type",
-        "The word limit",
-        "The telescope",
-        "The steam engine"
+        "“We need a rug”",
+        "“It’s perfect”",
+        "“It’s a bit dark”",
+        "“Where’s the bear?”"
       ],
-      "note": "Around 1450, in Mainz. Typos followed immediately."
+      "note": "He thought it was finished. He’d put his stick in it."
+    },
+    {
+      "question": "How did a man impress women in the Middle Ages?",
+      "answers": [
+        "He got hit by a man on a horse",
+        "He listened",
+        "He could read",
+        "He washed"
+      ],
+      "note": "Now he does it with a motorbike. She’s still looking at the one with the castle."
+    },
+    {
+      "question": "Helen left her husband, and the Greeks sent a thousand ships. What does a modern man send?",
+      "answers": [
+        "Forty-one messages",
+        "A thousand ships",
+        "Flowers",
+        "Nothing, he lets her go"
+      ],
+      "note": "The first one says “Fine.” The last one says “please”."
+    },
+    {
+      "question": "What did the men of ancient Athens do in the square all day?",
+      "answers": [
+        "Fixed the world, without working",
+        "Shopped",
+        "Trained",
+        "Worked"
+      ],
+      "note": "It’s two and a half thousand years later. Now they’ve got coffee."
+    },
+    {
+      "question": "Why did Marie Antoinette need another pair of shoes?",
+      "answers": [
+        "She had nothing to wear",
+        "The old ones were broken",
+        "The palace was cold",
+        "She walked a lot"
+      ],
+      "note": "The people had no bread. She understood. She had no beige."
+    },
+    {
+      "question": "What did the first men on the Moon leave behind?",
+      "answers": [
+        "Their things, all over the floor",
+        "A poem",
+        "A thank-you note",
+        "Everything tidy"
+      ],
+      "note": "Boots, cameras, bags. They said they’d get them later."
+    },
+    {
+      "question": "How did the Romans avoid asking for directions?",
+      "answers": [
+        "They built the roads straight",
+        "They stayed at home",
+        "They followed the stars",
+        "They asked their wives"
+      ],
+      "note": "A man will move a mountain before he’ll stop and ask."
     }
   ],
   "animals": [
     {
-      "question": "What’s the fastest land animal?",
+      "question": "What does the lion do while the lionesses hunt?",
       "answers": [
-        "The cheetah",
-        "A mother who’s heard a biscuit tin",
-        "The lion",
-        "The horse"
+        "Lies down and looks important",
+        "Hunts too",
+        "Looks after the cubs",
+        "Cleans up"
       ],
-      "note": "It can only keep it up for a few hundred metres. Then it needs a lie-down."
+      "note": "He’ll eat first, though. He’s had a long day."
     },
     {
-      "question": "How many hearts does an octopus have?",
+      "question": "What does your dog think when you’ve taken the bins out?",
       "answers": [
-        "Three",
-        "None, like my ex",
-        "One",
-        "Eight"
+        "That you’re back from the war",
+        "That you smell",
+        "That it’s dinner time",
+        "Nothing much"
       ],
-      "note": "Two for the gills, one for the rest. And blue blood."
+      "note": "Your wife didn’t look up."
     },
     {
-      "question": "Which bird can fly backwards?",
+      "question": "What does a praying mantis do that a wife only thinks about?",
       "answers": [
-        "The hummingbird",
-        "One that forgot its keys",
-        "The swallow",
-        "The kingfisher"
+        "Bites his head off",
+        "Builds a nest",
+        "Flies away",
+        "Sleeps in"
       ],
-      "note": "It’s also so hungry that it feeds all day long."
+      "note": "He’d asked what was for dinner."
     },
     {
-      "question": "What do you call a group of lions?",
+      "question": "Who said “No dog in this house” and now sleeps next to it?",
       "answers": [
-        "A pride",
-        "A problem",
-        "A pack",
-        "A herd"
+        "Dad",
+        "Mum",
+        "Grandma",
+        "The cat"
       ],
-      "note": "The lionesses do most of the hunting. He looks after the hair."
+      "note": "He cooks chicken for it. He’s never cooked chicken for you."
     },
     {
-      "question": "Which is the largest animal ever known to have lived?",
+      "question": "What does your cat think you are?",
       "answers": [
-        "The blue whale",
-        "Him, on the sofa, after Christmas",
-        "The megalodon",
-        "The African elephant"
+        "Staff",
+        "Its mother",
+        "A friend",
+        "A very large cat"
       ],
-      "note": "Its heart weighs well over a hundred kilos."
+      "note": "Dinner was four minutes late. It’s been noted."
     },
     {
-      "question": "What do pandas mostly eat?",
+      "question": "What does a peacock have in common with a man at the gym?",
       "answers": [
-        "Bamboo",
-        "The zoo’s budget",
-        "Fish",
-        "Fruit"
+        "All show, and thin legs",
+        "Good manners",
+        "A healthy diet",
+        "Natural modesty"
       ],
-      "note": "They eat for around half the day, and it barely fills them."
+      "note": "He’s turning round slowly, so that everybody can see. Nobody asked."
     },
     {
-      "question": "Which male animal gets pregnant?",
+      "question": "There’s a spider in the bath. What does she do?",
       "answers": [
-        "The seahorse",
-        "A man with a cold",
-        "The penguin",
-        "The koala"
+        "Screams his name",
+        "Picks it up",
+        "Has her bath",
+        "Opens the window for it"
       ],
-      "note": "Hundreds of babies at once. He doesn’t get any presents."
+      "note": "He’s come with a slipper. He’s just as scared, but he’s got a slipper."
     },
     {
-      "question": "What’s the tallest animal in the world?",
+      "question": "What does a tiny dog do when it meets a huge one?",
       "answers": [
-        "The giraffe",
-        "The man in front of you at a concert",
-        "The elephant",
-        "The ostrich"
+        "Starts a fight",
+        "Hides",
+        "Says hello",
+        "Walks past"
       ],
-      "note": "It has seven bones in its neck. So do you."
+      "note": "He weighs three kilos, and somebody’s holding him back. Every bar’s got one."
     },
     {
-      "question": "Which mammal can truly fly?",
+      "question": "Why does the male bird sing at five in the morning?",
       "answers": [
-        "The bat",
-        "A cat who’s seen a cucumber",
-        "The flying squirrel",
-        "The sugar glider"
+        "He wants a girlfriend",
+        "He’s happy",
+        "He’s hungry",
+        "He loves the sunrise"
       ],
-      "note": "The squirrel only glides. It has very good marketing."
+      "note": "He’s been under her window since four. He hasn’t got a job, either."
     },
     {
-      "question": "What do bees make honey from?",
+      "question": "What do you call a woman with three cats?",
       "answers": [
-        "Nectar",
-        "Overtime",
-        "Pollen",
-        "Beeswax"
+        "Single",
+        "Allergic",
+        "A vet",
+        "Busy"
       ],
-      "note": "One bee makes about a twelfth of a teaspoon in her life. You’ve just put three in your tea."
+      "note": "They’ve all got human names. One of them’s named after her ex."
     },
     {
-      "question": "How many legs does a spider have?",
+      "question": "Who does she call “my love” these days?",
       "answers": [
-        "Eight",
-        "It depends how close it is",
-        "Six",
-        "Ten"
-      ],
-      "note": "Insects have six. When it’s on your pillow, nobody counts."
-    },
-    {
-      "question": "Which animal’s fingerprints look amazingly like ours?",
-      "answers": [
-        "The koala",
-        "The cat, all over the glass table",
-        "The raccoon",
-        "The otter"
-      ],
-      "note": "Even experts can struggle to tell them apart. It sleeps about twenty hours, so it has an alibi."
-    },
-    {
-      "question": "What do you call a baby kangaroo?",
-      "answers": [
-        "A joey",
-        "A pocket expense",
-        "A cub",
-        "A calf"
-      ],
-      "note": "It’s the size of a bean when it’s born."
-    },
-    {
-      "question": "Which penguin is the biggest?",
-      "answers": [
-        "The emperor penguin",
-        "The one who takes the wedding photos",
-        "The king penguin",
-        "The Humboldt penguin"
-      ],
-      "note": "The male keeps the egg on his feet for two months, in the dark, without eating."
-    },
-    {
-      "question": "Where do polar bears live in the wild?",
-      "answers": [
-        "The Arctic",
-        "In the adverts",
-        "Antarctica",
-        "Both"
-      ],
-      "note": "So no polar bear has ever met a penguin. Somebody should tell Christmas cards."
-    },
-    {
-      "question": "How long does a mayfly usually live as an adult?",
-      "answers": [
-        "About a day",
-        "Until he reads your message",
-        "About a month",
-        "About a year"
-      ],
-      "note": "It has no working mouth. It has other plans."
-    },
-    {
-      "question": "What do cats do for most of the day?",
-      "answers": [
-        "Sleep",
-        "Judge",
-        "Hunt",
-        "Wash"
-      ],
-      "note": "Twelve to sixteen hours. The rest is for judging."
-    },
-    {
-      "question": "Which animal sleeps standing up, and can also lie down?",
-      "answers": [
-        "The horse",
-        "Dad, at a wedding",
         "The dog",
-        "The hippo"
+        "Her husband",
+        "The baby",
+        "Her boss"
       ],
-      "note": "Its legs lock. It still has to lie down for deep sleep."
+      "note": "He looked up when she said it. She was talking to the dog."
     },
     {
-      "question": "What does a chameleon mostly change colour for?",
+      "question": "What does a fisherman catch on a Sunday?",
       "answers": [
-        "Mood, signals and temperature",
-        "Fashion week",
-        "Matching any background",
-        "Swimming"
+        "Six hours away from his wife",
+        "A fish",
+        "A cold",
+        "Nothing, it’s about nature"
       ],
-      "note": "It’s less about hiding than about showing off."
+      "note": "He’s never brought home a fish. She’s never asked."
     },
     {
-      "question": "Which part of the elephant is packed with tens of thousands of tiny muscles?",
+      "question": "Which animal is your mother when you come home at four in the morning?",
       "answers": [
-        "The trunk",
-        "The part that sat on you",
-        "The ears",
-        "The legs"
+        "An owl",
+        "A bear",
+        "A mouse",
+        "A sheep"
       ],
-      "note": "One study counted about 90,000 bundles. You’ve got some 600 muscles, and you still pulled one yesterday."
+      "note": "She’s sitting in the dark. She’s not angry, she says."
+    },
+    {
+      "question": "Why does he walk his sister’s puppy in the park?",
+      "answers": [
+        "To meet women",
+        "For the exercise",
+        "To help his sister",
+        "The puppy needs it"
+      ],
+      "note": "It works. They all want to see the puppy again."
+    },
+    {
+      "question": "What does a daughter’s pony cost?",
+      "answers": [
+        "Her father’s savings",
+        "A few apples",
+        "A bit of hay",
+        "Less than a bicycle"
+      ],
+      "note": "She wanted to try it once. He’s on first-name terms with the vet."
+    },
+    {
+      "question": "What’s the first thing a married couple’s parrot learns to say?",
+      "answers": [
+        "“You never listen”",
+        "“Hello”",
+        "“Good night, darling”",
+        "“I love you”"
+      ],
+      "note": "It does both voices. Guests have stopped coming."
+    },
+    {
+      "question": "Why’s it so easy for a penguin to be faithful?",
+      "answers": [
+        "They all look the same",
+        "They’re romantic",
+        "They’re religious",
+        "They’re too cold"
+      ],
+      "note": "He’s gone home with the wrong one twice. Nobody’s said anything."
+    },
+    {
+      "question": "What do gorillas and men in meetings have in common?",
+      "answers": [
+        "They make noise to look in charge",
+        "They listen",
+        "They share the fruit",
+        "They leave early"
+      ],
+      "note": "He beat his chest for twenty minutes. She’d already sent the email."
+    },
+    {
+      "question": "What does a Swiss farmer know about each of his cows?",
+      "answers": [
+        "Her name, and her birthday",
+        "Her price",
+        "Nothing",
+        "That she’s a cow"
+      ],
+      "note": "There are forty of them. He’s forgotten his wife’s birthday."
+    },
+    {
+      "question": "Why is a seagull like your friend who’s on a diet?",
+      "answers": [
+        "It only eats from your plate",
+        "It’s always early",
+        "It hates fish",
+        "It’s very quiet"
+      ],
+      "note": "It said that it didn’t want any chips."
     }
   ]
 }
