@@ -111,14 +111,14 @@ describe('who in this room?', () => {
   it('deals unseen questions first when the group opens another room', async () => {
     const players = await voteRoom('Ana', 'Bo', 'Cy')
     const [ana] = players as Trio
-    const { rows: bank } = await db.query(`select id from questions where active and category = 'Who in This Room?' order by id`)
-    const [fresh, seen] = [bank.slice(0, 10), bank.slice(10)]
-    expect(seen.length).toBeGreaterThan(0)
     await db.query(
-      `insert into player_seen (user_id, question_id) select $1, unnest($2::text[])`, [ana.id, seen.map((q) => q.id)])
+      `insert into player_seen (user_id, question_id) select $1, id from questions
+       where category = 'Who in This Room?' and active and id not in (
+         select id from questions where category = 'Who in This Room?' and active order by id limit 10)`, [ana.id])
+    const fresh = await db.query(`select id from questions where category = 'Who in This Room?' and active order by id limit 10`)
     await ana.link.start()
     const { rows } = await db.query(`select question_id as id from room_questions where room_id = $1 order by 1`, [room(ana).roomId])
-    expect(rows).toEqual(fresh)
+    expect(rows.map((r) => r.id)).toEqual(fresh.rows.map((r) => r.id))
   })
 })
 

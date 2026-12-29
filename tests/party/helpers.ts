@@ -82,7 +82,7 @@ export async function skip(player: Player) {
 
 /** Opens the current question for answers without its short lead. */
 export const openNow = (player: Player) =>
-  db.query(`update rooms set phase_started_at = clock_timestamp() where id = $1 and phase = 'question'`, [
+  db.query(`update rooms set phase_started_at = clock_timestamp() where id = $1 and phase in ('question', 'writing')`, [
     room(player).roomId,
   ])
 

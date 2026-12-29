@@ -61,12 +61,8 @@ export function TrialScene({ view, party }: { view: RoomView; party: Party }) {
 interface PartProps { view: RoomView; party: Party; trial: Trial; name: string; isMe: boolean }
 
 function Speech({ view, party, trial, name, isMe }: PartProps) {
-  const [resting, setResting] = useState(false)
-  useEffect(() => {
-    if (!resting) return
-    const timer = setTimeout(() => setResting(false), 1200)
-    return () => clearTimeout(timer)
-  }, [resting])
+  // One each. The server counts no more than that either.
+  const [objected, setObjected] = useState(false)
   const objector = view.room.players.find((p) => p.id === trial.objector)
   return (
     <>
@@ -80,8 +76,8 @@ function Speech({ view, party, trial, name, isMe }: PartProps) {
           <p className="text-sm text-haze">{t.party.pleadText}</p>
         </div>
       ) : (
-        <button type="button" disabled={resting} onClick={() => { setResting(true); void party.act((link) => link.objection()) }}
-          className="grid size-44 place-items-center rounded-full border-4 border-[#ff9aa8] bg-[radial-gradient(circle_at_35%_25%,#ff5a6e,#8c1230_80%)] font-display text-2xl font-extrabold shadow-[0_10px_0_#4d0a1c] transition active:translate-y-2 active:shadow-none disabled:translate-y-2 disabled:shadow-none disabled:brightness-75">{t.party.objection}</button>
+        <button type="button" disabled={objected} onClick={async () => { setObjected(true); if (!(await party.act((link) => link.objection()))) setObjected(false) }}
+          className="grid size-44 place-items-center rounded-full border-4 border-[#ff9aa8] bg-[radial-gradient(circle_at_35%_25%,#ff5a6e,#8c1230_80%)] font-display text-2xl font-extrabold shadow-[0_10px_0_#4d0a1c] transition active:translate-y-2 active:shadow-none disabled:translate-y-2 disabled:shadow-none disabled:opacity-60 disabled:grayscale">{objected ? t.party.objectionUsed : t.party.objection}</button>
       )}
     </>
   )

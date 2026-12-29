@@ -8,11 +8,14 @@ export const CATEGORIES = [
 ] as const
 export type Category = (typeof CATEGORIES)[number]
 
-export type Phase = 'lobby' | 'countdown' | 'question' | 'reveal' | 'trial' | 'jury' | 'verdict' | 'leaderboard' | 'finished'
+export type Phase = 'lobby' | 'countdown' | 'question' | 'reveal' | 'trial' | 'jury' | 'verdict' | 'writing' | 'guessing' | 'unmasking' | 'leaderboard' | 'finished'
 
-/** quiz: guess the stereotype. room: vote for one of the players. adult: the same, with 18+ questions. */
-export type PartyMode = 'quiz' | 'room' | 'adult'
-export const MIN_PLAYERS: Record<PartyMode, number> = { quiz: 2, room: 3, adult: 3 }
+/** quiz: guess the stereotype. room: vote for one of the players. adult: the same, with 18+ questions.
+ * seat: one player tells the truth, the others lie in their name. */
+export type PartyMode = 'quiz' | 'room' | 'adult' | 'seat'
+export const isVoteMode = (mode: PartyMode) => mode === 'room' || mode === 'adult'
+export const MIN_PLAYERS: Record<PartyMode, number> = { quiz: 2, room: 3, adult: 3, seat: 3 }
+export const MAX_LINE = 80
 export const MAX_OWN_QUESTIONS = 5
 
 export interface OwnQuestion {
@@ -64,11 +67,40 @@ export interface RoomPlayer {
   isCorrect?: boolean
   /** After a vote game: every question the room answered with this player. */
   record?: string[]
+  /** In the hot seat: how many times a lie of theirs was believed. */
+  fooled?: number
+  /** Once the game is over. */
+  stats?: PlayerStats
+}
+
+export interface PlayerStats {
+  answered: number
+  averageMs: number | null
+  votesAgainst: number
+  objections: number
+  /** Friends who missed this player's truth in the hot seat. */
+  kept: number
+  /** Lies this player believed. */
+  fellFor: number
+}
+
+/** A line the caller wrote. `slot` is the option it became, `free` means it was the truth by accident. */
+export interface MyLine {
+  text: string
+  slot: number | null
+  free: boolean
+}
+
+export interface BestLie {
+  question: string
+  text: string
+  author: string
+  fooled: number
 }
 
 export interface RoomQuestion {
   text: string
-  category: Category | 'Who in This Room?' | 'Who in This Room? 18+'
+  category: Category | 'Who in This Room?' | 'Who in This Room? 18+' | 'The Hot Seat'
   options: string[]
   /** Only sent once the question is over. */
   correct?: number
@@ -79,6 +111,9 @@ export interface RoomQuestion {
   /** In a vote, once it is over: votes per option, and the most-voted options. */
   votes?: number[]
   winners?: number[]
+  /** In the hot seat: who it is about, and once it is over, who wrote each option. Nobody means the game did. */
+  seat?: string
+  authors?: string[][]
 }
 
 /** The room as the server describes it. Browsers display it and never change it. */
@@ -91,6 +126,8 @@ export interface RoomState {
   phase: Phase
   gameNo: number
   position: number
+  /** How many questions this game has. */
+  rounds: number
   startsAt: number | null
   endsAt: number | null
   settings: RoomSettings
@@ -99,6 +136,8 @@ export interface RoomState {
   question: RoomQuestion | null
   /** The trials of this game so far, the current one last. */
   trials: Trial[]
+  /** After a hot seat game: the lies that fooled the most. */
+  bestLies: BestLie[]
   players: RoomPlayer[]
 }
 
@@ -107,6 +146,7 @@ export interface RoomReply extends RoomState {
   serverNow: number
   myChoice: number | null
   myQuestions: OwnQuestion[]
+  myLine: MyLine | null
 }
 
 export const PARTY_ERRORS = [
@@ -127,6 +167,8 @@ export const PARTY_ERRORS = [
   'NOT_ENOUGH_QUESTIONS',
   'BAD_SETTINGS',
   'BAD_ANSWER',
+  'BAD_LINE',
+  'OWN_ANSWER',
   'BAD_PLAYER',
   'TOO_EARLY',
   'TOO_LATE',

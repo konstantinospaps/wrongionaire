@@ -44,6 +44,9 @@ describe('defend yourself', () => {
     expect(await code(cy.link.judge(true))).toBe('TOO_LATE')
     await Promise.all([cy.link.objection(), cy.link.objection(), di.link.objection()])
     await until(() => current(bo).objections === 2) // the double tap counts once
+    await cy.link.objection().catch(() => {})
+    await cy.link.sync()
+    expect(current(cy).objections).toBe(2) // and so does a later one
 
     await skip(ana)
     await allIn(players, 'jury', 2)

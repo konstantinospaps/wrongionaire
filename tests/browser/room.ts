@@ -33,3 +33,11 @@ export async function reach(pages: Page[], code: string, phase: string, position
   await Promise.all(pages.map((p) => p.locator(at).waitFor()))
   clearTimeout(pause)
 }
+/** The game is over: past the titles, to the scores. */
+export async function finish(pages: Page[]) {
+  await Promise.all(pages.map(async (p) => {
+    await p.locator('[data-ceremony]').waitFor()
+    await p.getByRole('button', { name: 'Skip to the scores' }).click()
+    await p.locator('[data-phase=finished]').waitFor()
+  }))
+}

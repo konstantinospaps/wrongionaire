@@ -20,6 +20,8 @@ export interface DealtQuestion {
   difficulty: Difficulty
   text: string
   options: string[]
+  /** Which answer of the original question each option is. */
+  order: number[]
   correct: number
   explanation: string
 }

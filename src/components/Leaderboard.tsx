@@ -33,7 +33,7 @@ function Score({ value }: { value: number }) {
  * With `fromPrevious`, opens on the standings before this question, then the
  * points land and the rows slide to their new places.
  */
-export function Leaderboard({ players, myId, asked, crimes = {}, fromPrevious = false }: { players: RoomPlayer[]; crimes?: Record<string, string>; myId: string; asked: number; fromPrevious?: boolean }) {
+export function Leaderboard({ players, myId, asked, crimes = {}, fromPrevious = false, tally }: { tally?: (p: RoomPlayer) => string;  players: RoomPlayer[]; crimes?: Record<string, string>; myId: string; asked: number; fromPrevious?: boolean }) {
   const [settled, setSettled] = useState(!fromPrevious)
   useEffect(() => {
     if (settled) return
@@ -50,7 +50,7 @@ export function Leaderboard({ players, myId, asked, crimes = {}, fromPrevious = 
           <Avatar name={p.name} avatar={p.avatar} dim={!p.connected} className="size-10 text-sm" />
           <span className="min-w-0">
             <b className="block truncate">{p.name}{p.id === myId && <span className="font-normal text-haze"> ({t.party.you})</span>}</b>
-            <span className="text-sm text-haze">{p.left ? t.party.left : t.party.correctCount(p.correct, asked)}</span>
+            <span className="text-sm text-haze">{p.left ? t.party.left : (tally ? tally(p) : t.party.correctCount(p.correct, asked))}</span>
           </span>
           <span className="flex items-baseline gap-2 text-right">
             {fromPrevious && p.points! > 0 && <span className="animate-pop text-sm font-bold text-hit">{t.party.gotIt(p.points!)}</span>}

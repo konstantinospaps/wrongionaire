@@ -10,6 +10,7 @@ import { useAnswerKeys } from '../../lib/hooks'
 import { sound } from '../../lib/sound'
 import type { RoomView } from '../../party/RoomConnection'
 import { crimesOf } from '../../party/trials'
+import { isVoteMode } from '../../party/types'
 import type { Party } from '../../party/useParty'
 
 export function Countdown({ endsAt, now }: { endsAt: number; now: () => number }) {
@@ -50,7 +51,7 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
     sound.play(me.isCorrect ? 'correct' : 'wrong')
   }, [revealed, me.isCorrect])
 
-  const isVote = room.settings.mode !== 'quiz'
+  const isVote = isVoteMode(room.settings.mode)
   const crimes = crimesOf(room)
   const right = question.winners ?? [question.correct]
   const lookOf = (i: number): AnswerLook => {
@@ -62,7 +63,7 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
     const names = question.winners!.map((i) => question.options[i]!)
     return names.length === 0 ? t.party.noMajority : names.length === 1 ? t.party.ownPunchline(names[0]!) : t.party.voteTie(names)
   }
-  const progress = t.party.question(room.position, room.settings.questionCount)
+  const progress = t.party.question(room.position, room.rounds)
   const waitingFor = room.players.filter((p) => p.connected || p.answered)
 
   return (
@@ -72,7 +73,7 @@ export function PartyRound({ view, party }: { view: RoomView; party: Party }) {
         <Timer key={room.position} hidden={revealed} endsAt={room.endsAt!} total={room.settings.seconds} now={party.now} quiet={revealed || mine !== null} />
         <p className="text-right font-display text-2xl font-bold text-gold tabular-nums">{t.number(me.score)}</p>
       </div>
-      <Bulbs total={room.settings.questionCount} current={room.position - 1} label={progress} />
+      <Bulbs total={room.rounds} current={room.position - 1} label={progress} />
       {!isOpen ? <div className="grid flex-1 place-items-center"><p className="gold-text animate-pop py-2 font-display text-5xl font-extrabold">{progress}</p></div> : (
         <>
           <div className="flex flex-1 items-center justify-center py-1"><QuestionCard category={question.own ? t.party.ownCategory : t.categories[question.category]} text={question.text} /></div>
@@ -129,9 +130,9 @@ export function Standings({ view }: { view: RoomView }) {
   }, [])
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center gap-5 py-4" data-phase="leaderboard" data-position={room.position}>
-      <Bulbs total={room.settings.questionCount} current={room.position} label={t.party.question(room.position, room.settings.questionCount)} />
+      <Bulbs total={room.rounds} current={room.position} label={t.party.question(room.position, room.rounds)} />
       <h1 className="text-center font-display text-4xl font-extrabold">{t.party.leaderboard}</h1>
-      <Leaderboard players={room.players} myId={myId} asked={room.position} crimes={crimesOf(room)} fromPrevious />
+      <Leaderboard players={room.players} myId={myId} asked={room.position} crimes={crimesOf(room)} fromPrevious tally={room.settings.mode === 'seat' ? (p) => t.party.foundCount(p.correct, p.fooled ?? 0) : undefined} />
     </div>
   )
 }

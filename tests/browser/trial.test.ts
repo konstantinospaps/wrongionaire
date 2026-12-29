@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, expect, it } from 'vitest'
 import type { Page } from 'playwright-core'
 import { openTheatre, overflows } from './helpers'
-import { openRoomIn, reach, skip } from './room'
+import { finish, openRoomIn, reach, skip } from './room'
 
 let theatre: Awaited<ReturnType<typeof openTheatre>>
 beforeAll(async () => { theatre = await openTheatre() }, 30_000)
@@ -78,7 +78,7 @@ it('puts a guest on trial, convicts them, and shares the criminal records', asyn
     await Promise.all(pages.map((p) => p.locator(`[data-phase=reveal][data-position="${n}"]`).waitFor({ timeout: 5000 })))
   }
   await skip(code)
-  await Promise.all(pages.map((p) => p.locator('[data-phase=finished]').waitFor()))
+  await finish(pages)
   expect(await host.locator('[data-record=Wolfeschlegelst]').getAttribute('data-charges')).toBe('1')
   expect(await host.locator('[data-record=Bo]').getAttribute('data-charges')).toBe('2')
   await fits()

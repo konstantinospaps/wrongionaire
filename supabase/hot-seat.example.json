@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sample-hot-001",
+    "question": "What does {name} always forget to bring?",
+    "lies": [
+      "The wallet. Every time",
+      "Phone charger, so I take yours",
+      "An apology"
+    ]
+  },
+  {
+    "id": "sample-hot-002",
+    "question": "What would {name} save from the fridge in a power cut?",
+    "lies": [
+      "The cheese",
+      "The beer, obviously",
+      "The cake with somebody else’s name on it"
+    ]
+  },
+  {
+    "id": "sample-hot-003",
+    "question": "What does {name} do in the first hour of a holiday?",
+    "lies": [
+      "Complains about the room",
+      "Finds out who snores",
+      "Loses the key"
+    ]
+  },
+  {
+    "id": "sample-hot-004",
+    "question": "How does {name} react to a surprise party?",
+    "lies": [
+      "Asks who’s paying",
+      "Cries, then checks the cake",
+      "Knew about it for weeks"
+    ]
+  },
+  {
+    "id": "sample-hot-005",
+    "question": "What does {name} say after breaking something?",
+    "lies": [
+      "“It was like that”",
+      "“Who put it there?”",
+      "Nothing, I just leave"
+    ]
+  },
+  {
+    "id": "sample-hot-006",
+    "question": "What’s {name}’s real talent at a wedding?",
+    "lies": [
+      "Reaching the buffet first",
+      "Dancing with everybody’s aunt",
+      "Being in every photo"
+    ]
+  },
+  {
+    "id": "sample-hot-007",
+    "question": "What does {name} do when the bill comes?",
+    "lies": [
+      "Goes for a phone call",
+      "Checks it like a detective",
+      "“I only had water”"
+    ]
+  },
+  {
+    "id": "sample-hot-008",
+    "question": "What did {name} want to be at the age of eight?",
+    "lies": [
+      "Famous",
+      "A vet, until I met a horse",
+      "Retired"
+    ]
+  },
+  {
+    "id": "sample-hot-009",
+    "question": "Why was {name} really late last time?",
+    "lies": [
+      "I hadn’t left yet",
+      "I sat on the bed in a towel",
+      "I’d forgotten all of you"
+    ]
+  },
+  {
+    "id": "sample-hot-010",
+    "question": "What does {name} do with an unknown number?",
+    "lies": [
+      "Lets it ring and googles it",
+      "Answers in a different voice",
+      "Blocks it, it was the dentist"
+    ]
+  },
+  {
+    "id": "sample-hot-011",
+    "question": "What would {name} buy first after winning the lottery?",
+    "lies": [
+      "A new number",
+      "A house with no guest room",
+      "Your silence"
+    ]
+  },
+  {
+    "id": "sample-hot-012",
+    "question": "What’s the rudest thing {name} thinks in a queue?",
+    "lies": [
+      "“Does she need to tell him her life story?”",
+      "“I was here first, in spirit”",
+      "“Coins? Really?”"
+    ]
+  }
+]

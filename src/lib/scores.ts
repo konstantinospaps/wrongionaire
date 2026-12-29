@@ -3,6 +3,8 @@ import { storage } from './storage'
 export interface HighScore {
   cleared: number
   prize: number
+  /** Missing for games from before there were points. */
+  points?: number
   /** Milliseconds since 1970. */
   at: number
 }
@@ -23,7 +25,8 @@ export function highScores(): HighScore[] {
 export function saveScore(score: HighScore): boolean {
   if (score.cleared === 0) return false
   const before = highScores()
-  const isBest = score.prize > (before[0]?.prize ?? 0)
-  storage.write('scores', [...before, score].sort((a, b) => b.prize - a.prize || a.at - b.at).slice(0, KEEP))
+  const better = (a: HighScore, b: HighScore) => (b.points ?? 0) - (a.points ?? 0) || b.prize - a.prize || a.at - b.at
+  const isBest = !before[0] || better(score, { ...before[0], at: 0 }) < 0
+  storage.write('scores', [...before, score].sort(better).slice(0, KEEP))
   return isBest
 }

@@ -12,12 +12,12 @@ const FRAMED = import.meta.env.VITE_FRAMED === 'true'
 export function ShareDialog({ card, text, onClose }: { card: CardContent; text: string; onClose: () => void }) {
   const [image, setImage] = useState<{ file: File; url: string } | 'failed' | null>(null)
   const [copied, flashCopied] = useFlash()
-  const { heading, big, line } = card
+  const { heading, big, line, rows } = card
 
   useEffect(() => {
     let live = true
     let url = ''
-    drawShareCard({ heading, big, line })
+    drawShareCard({ heading, big, line, rows })
       .then((blob) => {
         if (!live) return
         url = URL.createObjectURL(blob)
@@ -28,7 +28,7 @@ export function ShareDialog({ card, text, onClose }: { card: CardContent; text: 
       live = false
       if (url) URL.revokeObjectURL(url)
     }
-  }, [heading, big, line])
+  }, [heading, big, line, rows])
 
   const ready = image !== null && image !== 'failed' ? image : null
   const link = FRAMED ? '' : location.origin + location.pathname
